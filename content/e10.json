@@ -1,0 +1,486 @@
+[
+  {
+    "id": "e10a",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "阅读理解",
+    "title": "数字消费中的包邮门槛",
+    "intro": "跟着一笔网购订单算清凑单的真实成本，练习辨认比较对象、还原隐含条件和判断作者态度。",
+    "tags": [
+      "数字消费",
+      "细节定位",
+      "条件推理",
+      "作者态度"
+    ],
+    "minutes": 24,
+    "passage": "When Nina put a desk lamp in her online shopping basket, the price was 32 dollars. Delivery would cost another five. Orders of 40 dollars or more qualified for free delivery. A green bar appeared above the lamp. “Only eight dollars to go!” Below it was a row of small items, including a nine-dollar pack of cable clips. Nina had a drawer full of clips. Still, she was tempted to add a pack.\n\nConsider what the bar had done. A moment earlier Nina had been deciding whether a lamp was worth 37 dollars to her. Now she was looking for the cheapest way to fill an eight-dollar gap. The bar gave an accurate account of the store’s offer. What it left out was the cost of taking it up.\n\nWith the clips, Nina would pay 41 dollars. In effect, the store was offering her another pack for four dollars, the difference between the two totals. If a clerk had offered her the same deal at the counter, would she have accepted it? Put that way, the question gives the clips a price she can weigh against their usefulness.\n\nChange one detail and the decision may change. Suppose Nina needs an eight-dollar box of washing powder next week. She would otherwise buy it at the same price on her regular trip to the supermarket. If the powder counts toward free delivery, ordering it with the lamp cuts her combined bill from 45 dollars to 40. Looking only at today’s payment would hide that saving.\n\nAn online shop could display two totals beside each suggested item. Shoppers could see what they would pay for the current basket, delivery included, alongside what they would pay after adding the item. This would still leave customers to judge whether they wanted the goods. It would also leave the store free to promote larger orders. The question for shoppers would shift from “How close am I to a reward?” to “What would I pay to get it?”",
+    "glossary": [
+      {
+        "word": "qualify for",
+        "meaning": "v. 符合享受某项优惠的条件"
+      },
+      {
+        "word": "cable clip",
+        "meaning": "n. 固线夹，理线夹"
+      },
+      {
+        "word": "be tempted to do",
+        "meaning": "很想做某事，有做某事的冲动"
+      },
+      {
+        "word": "give an accurate account of",
+        "meaning": "准确说明，准确描述"
+      },
+      {
+        "word": "take up an offer",
+        "meaning": "接受提议，利用优惠"
+      },
+      {
+        "word": "in effect",
+        "meaning": "实际上，实质上"
+      },
+      {
+        "word": "weigh A against B",
+        "meaning": "权衡 A 与 B，比较两者的得失"
+      },
+      {
+        "word": "otherwise",
+        "meaning": "adv. 否则，若不这样做"
+      },
+      {
+        "word": "count toward",
+        "meaning": "v. 计入达到某一目标所需的总额"
+      },
+      {
+        "word": "combined bill",
+        "meaning": "n. 合计支出"
+      },
+      {
+        "word": "alongside",
+        "meaning": "prep. 与……并排，与……放在一起"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先看购物目标怎么变了",
+        "body": "第一段像一道算术题，读到 Still 先停一下。妮娜抽屉里已有许多理线夹，按常理没有添购需求，她却动了凑单的念头。这里的反常行为正是第二段要解释的问题。\n\n把 A moment earlier 和 Now 后面的动作并排读。先前她在判断这盏灯值不值得花37美元，后来她在找填补8美元差额的最便宜办法。两次都关心价格，判断的对象却换了。选项若说她突然发现理线夹有用，原文没有给出这个原因。"
+      },
+      {
+        "title": "例题 · 多买一包到底多付多少",
+        "body": "问 How much extra would Nina pay for the clips? 先圈 extra，确定参照项是保持原订单。只买台灯，32美元加5美元运费，结账合计37美元。加购标价9美元的理线夹，商品总额达到41美元，免运费。两笔实付相减，41减37得4美元。\n\n依据句是第三段的 In effect, the store was offering her another pack for four dollars, the difference between the two totals. 逗号后的同位语解释4美元从何而来。8美元是距门槛的差额，9美元是标价，5美元是省去的运费。题干换一个词，答案就可能换。"
+      },
+      {
+        "title": "读懂洗衣粉这个反例",
+        "body": "第四段用 Suppose 引入新情形。otherwise 补出另一条路径，假如这次不加购，妮娜下周本来就要按同样的价格买洗衣粉。先写清两条路径最终都买到台灯和洗衣粉，再比较总支出。\n\n分开买要花37加8，共45美元。合并买需32加8，共40美元。今天多付3美元，下周少花8美元，合计节省5美元。若原本没有这笔未来支出，便不能拿45美元当参照。"
+      },
+      {
+        "title": "长句精读 · 两个金额如何对应",
+        "body": "第五段 Shoppers could see 后面有两个 what 引导的名词性从句。第一个作 see 的宾语，第二个跟在 alongside 后面。插入的 delivery included 说明第一个金额已含运费。\n\n整句可译为“购物者可以并排看到两笔金额，一笔是当前购物车含运费的实付总额，另一笔是加购该商品后的实付总额”。据此能判断，作者的建议会改变信息的呈现方式，顾客仍要自己判断商品是否有用。"
+      },
+      {
+        "title": "易错点 · 准确也可能遗漏信息",
+        "body": "第二段 accurate 肯定进度条上的数字属实，left out 指出接受优惠的代价没有显示。遇到 falsely reports 一类措辞，要检查原文批评的是虚报还是遗漏。末段仍允许商店鼓励大额订单，因此“要求取消包邮促销”也超出了作者立场。\n\n做态度题时，把作者肯定的事实、指出的缺口和提出的办法分别写下。能同时容纳这三点的选项才算贴合全文。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "文中 be tempted to add a pack 能否证明妮娜已经下单？",
+        "back": "不能。它只表示动了加购的念头，是否完成购买仍不确定。"
+      },
+      {
+        "front": "What it left out was the cost of taking it up. 中两个 it 各指什么？",
+        "back": "第一个指进度条，第二个指商店的优惠。take up an offer 表示接受一项提议或优惠。"
+      },
+      {
+        "front": "购物题中的额外支出应怎样计算？",
+        "back": "用加购后的含运费实付总额减去不加购时的含运费实付总额。两边要使用相同的比较范围。"
+      },
+      {
+        "front": "She would otherwise buy it ... 中 otherwise 提示怎样的阅读动作？",
+        "back": "补出假设的另一种情形。这里指如果今天不随台灯一起买，她下周仍会买这盒洗衣粉。"
+      },
+      {
+        "front": "weigh the price against the item’s usefulness 怎样理解？",
+        "back": "把价格与物品的用处放在一起权衡，判断值不值得购买。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What effect did the green bar have on Nina?",
+        "options": [
+          "It made her question the quality of the lamp.",
+          "It led her to check the price at another store.",
+          "It turned her attention to reaching the delivery threshold.",
+          "It reminded her to replace the clips in her drawer."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第二段依据句为“Now she was looking for the cheapest way to fill an eight-dollar gap.” 填补差额就是凑到包邮门槛。D 借用了抽屉里的理线夹，但原文没有说它们需要更换。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What does the second “it” in “What it left out was the cost of taking it up” refer to?",
+        "options": [
+          "The store’s offer.",
+          "The green bar.",
+          "The price of the lamp.",
+          "The eight-dollar gap."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第二段前句为“The bar gave an accurate account of the store’s offer.” 代回短语 taking the store’s offer up，意思是接受商店的优惠。B 对应的是 left out 的主语，即第一个 it。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What does the four-dollar figure in Paragraph 3 represent?",
+        "options": [
+          "The discount on the listed price of the lamp.",
+          "The amount still needed to qualify for free delivery.",
+          "The delivery fee charged on the larger order.",
+          "The increase in the total payment if Nina adds the clips."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第三段写道“In effect, the store was offering her another pack for four dollars, the difference between the two totals.” 加购后付41美元，原先含运费付37美元，相差4美元。B 所说的门槛差额为8美元。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author imagine a clerk offering Nina the same deal at a counter?",
+        "options": [
+          "To explain why physical shops charge less for small goods.",
+          "To help Nina judge whether the clips are worth the extra payment.",
+          "To suggest that a clerk could waive the delivery fee.",
+          "To show how customers can negotiate a lower price."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第三段反问后的依据句为“Put that way, the question gives the clips a price she can weigh against their usefulness.” 柜台情境把优惠转成“愿不愿为理线夹多付4美元”的判断。文中没有议价过程，D 缺乏依据。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which assumption helps explain why buying the washing powder with the lamp saves Nina money?",
+        "options": [
+          "The supermarket will soon raise the price of the powder.",
+          "The online store will offer a discount on the powder next week.",
+          "Nina would buy the powder at the same price even without this offer.",
+          "Nina would make a special trip just to buy the powder."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第四段依据句为“She would otherwise buy it at the same price on her regular trip to the supermarket.” 这8美元原本就会支出，合并购买后省下运费。regular trip 表明是例行采购，D 中的专程出行没有依据。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In Paragraph 4, what would a comparison limited to today’s payments show?",
+        "options": [
+          "Buying the powder with the lamp costs three dollars more today.",
+          "Buying the powder with the lamp saves five dollars today.",
+          "The two orders cost the same once delivery is included.",
+          "Adding the powder increases today’s payment by eight dollars."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。依据句为“Looking only at today’s payment would hide that saving.” 当天只买台灯要付37美元，连洗衣粉一起买要付40美元，多付3美元。B 把包括下周采购在内的净节省算到了今天，D 忽略了运费的变化。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which pair of figures would appear beside the suggested pack of clips under the author’s proposal?",
+        "options": [
+          "The listed price of the lamp and the price of a pack of clips.",
+          "The current total including delivery and the new total after adding the clips.",
+          "The amount needed for free delivery and the value of the delivery fee.",
+          "The cost of the enlarged order and its price at a rival shop."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第五段依据句为“Shoppers could see what they would pay for the current basket, delivery included, alongside what they would pay after adding the item.” 两个金额分别对应维持现状与加购后的实付。C 只列门槛差额和运费，仍需顾客自己算总价。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which statement best describes the author’s view of the store’s promotion?",
+        "options": [
+          "It should be withdrawn because the amount shown is inaccurate.",
+          "It works well enough as long as the delivery fee is low.",
+          "It should be limited to goods that shoppers buy regularly.",
+          "It can be kept while making the extra cost clearer."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。末段写道“It would also leave the store free to promote larger orders.” 作者接受促销，同时建议把加购前后的金额并列展示。第二段的 accurate 明确排除了 A 所说的数字失实。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which title best captures the argument of the passage?",
+        "options": [
+          "How Shops Set Their Delivery Fees",
+          "Why Household Goods Sell Well Online",
+          "Free Delivery at What Extra Cost?",
+          "Can Local Stores Win Back Online Shoppers?"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。末段把核心问题落在“What would I pay to get it?” 理线夹和洗衣粉两个情形都在比较获得包邮所需的实际代价。A 需要解释商家如何制定运费，全文没有讨论定价机制。",
+        "difficulty": 2
+      },
+      {
+        "stem": "假设妮娜下周本来只需花6美元就能在超市买到同样的洗衣粉。网店售价仍为8美元，包邮规则不变。用中文算出合并购买与分开购买的总支出，并解释原文哪一处假设发生了变化。",
+        "solution": "合并买，台灯32美元加洗衣粉8美元，达到包邮门槛，共40美元。分开买，台灯32美元加运费5美元，再加下周的洗衣粉6美元，共43美元。合并购买仍省3美元。原文假设超市与网店同价，现改为超市便宜2美元，抵消了部分运费节省。",
+        "explain": "共5分。两种总支出各1分，比较方向和差额正确得1分，指出第四段 at the same price 这一假设得1分，说明2美元价差如何影响净节省得1分。只照抄原文的5美元会漏掉两个渠道之间的价差。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e10b",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "阅读理解",
+    "title": "新闻更新与读者判断",
+    "intro": "追踪一篇公交线路报道的两次阅读，区分事实变动与报道纠错，练习定位指代和概括作者建议。",
+    "tags": [
+      "新闻阅读",
+      "指代关系",
+      "论证结构",
+      "推断边界"
+    ],
+    "minutes": 25,
+    "passage": "On Monday evening, Sam saw a story about a proposed bus route while waiting for his train. He read the first few lines, saved the link and sent it to a neighbour. On Tuesday morning she replied, “Where did you see that the bus would stop at the hospital?” Sam opened the link again. The hospital had vanished.\n\nIn this imagined case, neither reader has made a mistake. On Monday the local paper had reported a route shown on a map supplied by the town council. Later that night the council sent a revised map. The editors replaced the original list of stops and updated the time stamp at the top of the page. Anyone opening the page for the first time saw the latest plan.\n\nFor Sam, however, the page had to do a second job. He needed to know what had become of a detail he remembered. The time at the top told him that something had changed. It offered no clue as to whether the council had changed its plans, the reporter had misread the map or Sam had confused two stories.\n\nOne solution would be to keep every draft online. That might suit a researcher tracing the history of a decision. But few passengers planning a trip would want to compare six nearly identical accounts to find the one line that mattered. Besides, a change in spelling and a change in the route would each produce another version.\n\nA short note beside the list could have done the job. “The council issued a new map on Monday night. The hospital stop on the earlier map is no longer included.” Such a note would be worth adding whenever a revision alters what readers might reasonably do on the strength of a story. A paper need not record every comma it moves. It should help returning readers tell which of yesterday’s conclusions they can still rely on.",
+    "glossary": [
+      {
+        "word": "proposed",
+        "meaning": "adj. 拟议中的，尚在提议阶段的"
+      },
+      {
+        "word": "vanish",
+        "meaning": "v. 消失，不见"
+      },
+      {
+        "word": "town council",
+        "meaning": "n. 镇议会"
+      },
+      {
+        "word": "revised",
+        "meaning": "adj. 修订过的，经过修改的"
+      },
+      {
+        "word": "what has become of ...",
+        "meaning": "……后来怎么样了，……如今下落如何"
+      },
+      {
+        "word": "offer no clue as to",
+        "meaning": "对……没有提供任何线索"
+      },
+      {
+        "word": "trace",
+        "meaning": "v. 追溯，追踪"
+      },
+      {
+        "word": "account",
+        "meaning": "n. 叙述，报道"
+      },
+      {
+        "word": "on the strength of",
+        "meaning": "prep. 根据，凭借"
+      },
+      {
+        "word": "tell",
+        "meaning": "v. 辨别，判断"
+      },
+      {
+        "word": "rely on",
+        "meaning": "v. 依靠，信赖"
+      }
+    ],
+    "sections": [
+      {
+        "title": "按时间复原同一个链接",
+        "body": "先在第一段找出两次阅读的时间。周一晚，山姆读到一条拟议中的公交线路会经停医院。周二早，邻居在同一链接里找不到这一站。The hospital had vanished. 用一句短话制造疑问。结合前面的 stop at the hospital，可知消失的是报道里的医院站。\n\n第二段补上两次阅读之间的事件。镇议会发来修订地图，编辑替换站点列表并标出新的更新时间。原文说的是 proposed bus route，线路仍在规划中。不能据此宣布一条已经运营的公交线路取消了医院站。"
+      },
+      {
+        "title": "例题 · 哪一方知道变动原因",
+        "body": "问 What could Sam learn from the time at the top of the page? 圈住 from the time，把依据限制在时间标记提供的信息内。第三段写道 The time at the top told him that something had changed. 因而只能推出页面有过改动。\n\n第二段明明交代了议会发来新图，为什么不能选“山姆知道议会改了计划”？作者向我们补充了事件经过，山姆眼前却只有更新后的网页。把“作者告诉读者的事实”和“故事人物当时能看到的线索”分开，便能排除这一干扰项。"
+      },
+      {
+        "title": "三个可能原因如何并列",
+        "body": "第三段末句的 It 承接页面顶部的时间。as to 表示“关于”，后面的 whether 引出三个并列的可能情况。依次找主语 the council、the reporter、Sam，就能把长句拆成三块。\n\n整句可译为“单看这个时间，他无从判断究竟是议会改了计划、记者看错了地图，还是自己把两篇报道记混了”。三个情况都在 no clue 的作用范围内，不能把其中一项直接当成作者指责记者的证据。"
+      },
+      {
+        "title": "从备选办法推到作者建议",
+        "body": "第四段先提出保留每一稿。That 回指整套做法。研究决策过程的人可能需要完整记录，赶着安排行程的乘客却要在多篇近似报道中寻找关键差别。Besides 再补一层困难，改拼写和改线路都会产生新版本，版本数量体现不出变动的重要程度。\n\n末段建议在站点列表旁加简短说明，交代消息来源和具体变化。判断标准藏在 whenever 后面，看改动会不会影响读者依据报道可能采取的合理行动。"
+      },
+      {
+        "title": "易错点 · 小改动也可能很重要",
+        "body": "A paper need not record every comma it moves. 表示没有必要逐一登记标点调整。若出发时间由七点变为九点，即使只改一个数字，也可能让人改变行程，值得说明。做迁移题时先设想读者下一步会做什么，再判断新信息能否改变那一步，别按修改字数作答。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "a proposed bus route 与 a bus route in operation 有何区别？",
+        "back": "前者是拟议中的公交线路，后者是已经运营的公交线路。拟议站点被移除不能证明现有服务停运。"
+      },
+      {
+        "front": "What had become of a detail he remembered? 在文中想追问什么？",
+        "back": "他记得的那个细节后来怎么样了？这里追问的是原先列出的医院站为何不见了。"
+      },
+      {
+        "front": "It offered no clue as to whether ... 中如何找出并列的可能情况？",
+        "back": "先确定 It 指时间标记，再沿 whether 后的三个主语定位各自的动作，最后用 or 串起三种可能。"
+      },
+      {
+        "front": "on the strength of a story 在本文中怎样翻译？",
+        "back": "根据一篇报道，依据报道提供的信息。这里的 strength 不表示文章的感染力。"
+      },
+      {
+        "front": "怎样区分新闻的更新时间和更新说明？",
+        "back": "时间标记告诉读者何时有过改动。更新说明可以交代改了什么、为什么改，以及原先哪些判断需要调整。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What had vanished when Sam opened the link on Tuesday?",
+        "options": [
+          "The link he had sent to his neighbour.",
+          "The reference to a stop at the hospital.",
+          "The local paper’s entire transport section.",
+          "The name of the reporter who wrote the story."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第一段邻居问“Where did you see that the bus would stop at the hospital?” 末段说明“The hospital stop on the earlier map is no longer included.” 消失的是医院站这一信息。山姆能再次打开链接，排除 A。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author say that neither reader made a mistake?",
+        "options": [
+          "They had checked the plan with the town council.",
+          "They had looked at maps for two different towns.",
+          "The editors had left two lists of stops on the page.",
+          "The same page showed different lists at different times."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第二段依据句为“The editors replaced the original list of stops and updated the time stamp at the top of the page.” 两次阅读之间发生了替换，两个人看到的内容都符合当时页面。C 中的同时保留两份名单与 replaced 不符。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What could Sam tell from the time at the top of the page alone?",
+        "options": [
+          "The story had been updated.",
+          "The council had withdrawn the whole proposal.",
+          "The reporter had read the first map incorrectly.",
+          "The hospital stop had been removed at the council’s request."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第三段写道“The time at the top told him that something had changed.” 时间标记只能说明有变化。D 给出了具体内容与原因，这些都无法单凭时间得出。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What does “That” in “That might suit a researcher” refer to?",
+        "options": [
+          "Sending the latest map to passengers.",
+          "Replacing the first list with a revised one.",
+          "Making all versions of the story available online.",
+          "Adding the time of the latest change to the page."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第四段上句为“One solution would be to keep every draft online.” That 概括了上句提出的整套做法。B、D 都是编辑已经做过的事，没有保留完整修改过程。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author mention a change in spelling in Paragraph 4?",
+        "options": [
+          "To argue that passengers pay close attention to spelling.",
+          "To show that minor edits can produce versions just as route changes do.",
+          "To explain how the hospital came to be left off the first map.",
+          "To suggest that maps are easier to check than written reports."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。依据句为“Besides, a change in spelling and a change in the route would each produce another version.” 小改动和影响出行的改动都会生成新版本，读者仍需自行区分轻重。C 连时间顺序也颠倒了，最初的地图上有医院站。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which expression is closest in meaning to “on the strength of” in the last paragraph?",
+        "options": [
+          "In spite of",
+          "In search of",
+          "For the benefit of",
+          "On the basis of"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。末段依据句为“Such a note would be worth adding whenever a revision alters what readers might reasonably do on the strength of a story.” 读者依据报道作出出行决定，故选 on the basis of。A 表示“尽管”，会将依据关系改成让步关系。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which revision would most clearly call for a note under the author’s rule?",
+        "options": [
+          "A photo of a theatre is replaced with a sharper copy.",
+          "A quotation is moved to a separate paragraph.",
+          "The closing time for ticket sales is brought forward by a day.",
+          "An extra space is removed from a performer’s name."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。末段依据是“whenever a revision alters what readers might reasonably do on the strength of a story”。售票截止时间提前一天，按旧时间购票的人就可能错过。其余改动没有给出足以影响行动的信息变化。",
+        "difficulty": 3
+      },
+      {
+        "stem": "What is the main purpose of the passage?",
+        "options": [
+          "To argue for brief explanations of updates that could affect readers’ decisions.",
+          "To show why local papers should wait for final plans before reporting them.",
+          "To encourage passengers to keep copies of transport stories for later use.",
+          "To recommend that editors publish a separate page for every version of a story."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。末段先说“A short note beside the list could have done the job.” 再以读者是否需要调整判断作为标准。D 对应第四段讨论的备选方案，作者随即指出让乘客逐稿比对的负担。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which conclusion about the bus service is supported by the passage?",
+        "options": [
+          "An existing hospital service ended on Monday night.",
+          "The hospital was on an earlier plan for the proposed route.",
+          "The revised route began operating on Tuesday morning.",
+          "The council gave the paper its reasons for dropping the stop."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。首段说的是“a proposed bus route”，末段写道“The hospital stop on the earlier map is no longer included.” 能确定的是方案前后有变化。A、C 把规划当成已经执行的安排，D 把发布新图误读成解释决策动机。",
+        "difficulty": 2
+      },
+      {
+        "stem": "把末段的句子译成中文，并结合山姆的经历说明其中 which 引导的部分指向什么问题。It should help returning readers tell which of yesterday’s conclusions they can still rely on.",
+        "solution": "报纸应当帮助再次阅读报道的人判断，昨天得出的结论中，哪些现在仍然可以信赖。山姆要确认的是，自己根据旧报道得出的“拟议线路会经停医院”这一判断是否仍然成立。新地图已不再列出医院站，因此不能继续按旧判断安排行程。",
+        "explain": "共5分。It 译出报纸或报社得1分，returning readers 译出再次阅读的人得1分，help ... tell 译出帮助辨别得1分，which 从句译出旧结论在现在是否仍可信得1分，结合医院站说明旧判断如何变化得1分。tell 在此处表示判断。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

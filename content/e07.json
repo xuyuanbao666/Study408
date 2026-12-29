@@ -1,0 +1,256 @@
+[
+  {
+    "id": "e07a",
+    "subject": "en",
+    "track": ["1"],
+    "group": "阅读理解",
+    "title": "报修算法与排队公平",
+    "intro": "从一座虚构城市的报修队列入手，辨析预测准确、平均提速和分配公平三个不同的判断。",
+    "tags": ["技术伦理", "论证结构", "让步转折", "推断题", "长难句"],
+    "minutes": 28,
+    "passage": "Imagine that a city, anxious to shorten the queue for housing repairs, introduces a program that ranks requests by the likelihood that a second visit will be needed. Jobs expected to take a single visit go to the front. Within months the average time taken to close a case has fallen. At a public meeting, the director offers this figure as evidence that the new system is fairer. There is no need to dispute the figure in order to question the adjective.\n\nA leaking roof in an old block may require a visit from a surveyor before a builder can be sent. Each morning, a fresh batch of loose door handles can slip ahead of it. The computer need make no mistake about either job for the tenant upstairs to wait through another shower. Indeed, the better it gets at identifying quick repairs, the more faithfully it will reproduce the priority it was given.\n\nThat priority has a respectable defense. If there is no immediate danger and the work is otherwise comparable, it seems perverse to keep ten households waiting for the sake of one. To give every job equal weight, however, is already to make a judgment about what matters. Somebody has decided to count the doors fixed rather than the nights spent putting buckets under a ceiling.\n\nThe director might point to a right of appeal. Suppose that a tenant may have a case reconsidered by calling between nine and eleven on a weekday. The right exists on paper. Who can exercise it depends, in part, on who may leave a shop floor to make a call. A low rate of appeals would tell us little unless we knew what it cost to lodge one.\n\nI would keep the program for a more modest task. Once staff have grouped requests by urgency and set a limit on the time any job may wait, let it sort the jobs that remain interchangeable. And when the director next reports an average, let her bring along the ten oldest requests still open. A queue can look quite different when viewed from the back.",
+    "glossary": [
+      {"word": "rank", "meaning": "v. 给……排序，确定优先次序"},
+      {"word": "close a case", "meaning": "办结一宗事项，本文指完成一次报修处理"},
+      {"word": "dispute", "meaning": "v. 质疑，对……提出异议"},
+      {"word": "surveyor", "meaning": "n. 房屋查勘员"},
+      {"word": "shower", "meaning": "n. 阵雨，本文指屋顶漏雨时又下的一场雨"},
+      {"word": "priority", "meaning": "n. 优先考虑的事项，优先次序"},
+      {"word": "perverse", "meaning": "adj. 有悖常理的，不合情理的"},
+      {"word": "comparable", "meaning": "adj. 相似到可以比较的"},
+      {"word": "exercise a right", "meaning": "行使权利"},
+      {"word": "shop floor", "meaning": "n. 工厂车间，生产一线"},
+      {"word": "lodge an appeal", "meaning": "正式提出申诉"},
+      {"word": "interchangeable", "meaning": "adj. 可以互换的，本文指先后次序可以调换的"}
+    ],
+    "sections": [
+      {
+        "title": "把事实和评价分开读",
+        "body": "第一段先让你设想一套报修排序程序。先圈出排序依据 a second visit，再标出结果 the average time taken to close a case has fallen。前者回答谁排在前面，后者回答办结平均用时怎样变化。到 fairer 才出现主管的价值判断。\n\n末句里的 the figure 回指平均用时下降这项数据，the adjective 回指比较级 fairer。作者允许数据成立，同时追问它能否支持主管的结论。遇到指代题，先找词性吻合的候选词，再代回句子看逻辑是否连贯。"
+      },
+      {
+        "title": "例题 · 预测全对还会出问题吗",
+        "body": "试判断“屋顶维修一再推迟，说明程序误判了工时”能否推出。先把两种报修代入规则。屋顶可能要先查勘再施工，门把手一次上门就能修好。第一天门把手排在前面，第二天又有新的门把手报修。重复这一过程，屋顶就可能一直等下去。\n\n依据句是 The computer need make no mistake about either job for the tenant upstairs to wait through another shower. 这里 need 作情态动词，后接 make。整句可译为“即使电脑对两项工作都判断无误，楼上的住户仍可能再挨一场雨”。例题把一种可能后果误当成了预测出错的证据。"
+      },
+      {
+        "title": "找出让步的适用条件",
+        "body": "第三段开头的 respectable 表明作者承认先处理耗时短的工单有道理。立刻圈出 if 管辖的两项条件，即没有迫在眉睫的危险，其他方面也相近。在这个范围内，少让十户人等候确实值得考虑。\n\n读到 however，要重新审视“每单权重相同”的含义。门把手按修好几扇门计，漏雨按住户接了多少夜的水计。前者重工作量，后者重等待造成的负担。选项若删去前提，声称作者始终赞成先修小问题，就扩大了让步范围。"
+      },
+      {
+        "title": "易错点 · 申诉少能说明满意吗",
+        "body": "第四段的 on paper 和 exercise it 分别落在制度规定和实际使用两个层面。想象两名同样着急的住户，一人上班时能打电话，另一人必须守在生产线上。即使都想申诉，登记表里也可能只有一人。\n\n读 unless 从句时，先问解释申诉率还缺哪条信息。what it cost 在这里包括请假、离岗等代价。原文提示了一种干扰因素，既不足以证明大家都满意，也不足以断言大家都不满。"
+      },
+      {
+        "title": "从结尾还原作者的方案",
+        "body": "末段按行动者整理。工作人员先按紧急程度分组并设定最长等待时间，程序再处理先后可互换的工单。主管公布平均数时，还要带上积压最久的十单。still open 是筛选条件，读成“耗时最长的十件已办结工单”就换了统计对象。\n\n最后的 from the back 让读者站到队尾。概括主旨时要同时照顾这群人的处境和程序仍可承担的有限任务。"
+      }
+    ],
+    "cards": [
+      {"front": "question the adjective 在报修文中质疑什么？", "back": "质疑 fairer 这一评价是否有充分依据。question 作动词，意为质疑。"},
+      {"front": "The computer need make no mistake 中 need 后为何直接接 make？", "back": "need 是情态动词，后接动词原形。no mistake 表示没有犯错。"},
+      {"front": "the better …, the more faithfully … 表示什么关系？", "back": "越擅长识别快修工单，就越忠实地执行既定优先规则。比较结构表达同向变化。"},
+      {"front": "on paper 与 exercise a right 分别强调什么？", "back": "前者强调制度上有此规定，后者强调实际行使权利。"},
+      {"front": "what it cost to lodge an appeal 中 cost 除了金钱还能指什么？", "back": "正式提出申诉所需的时间、离岗机会和其他代价。"},
+      {"front": "the ten oldest requests still open 筛选的是哪些报修？", "back": "先限于尚未办结的报修，再从中取提交时间最早的十件。"}
+    ],
+    "questions": [
+      {
+        "stem": "What does the author question at the end of Paragraph 1?",
+        "options": ["Whether the program can estimate the number of visits", "Whether the reported improvement establishes greater fairness", "Whether the director has used the correct formula for an average", "Whether residents wanted shorter waiting times in the first place"],
+        "answer": [1],
+        "explain": "B 正确。第一段末句把 dispute the figure 与 question the adjective 分开，形容词 fairer 正是主管从平均用时下降推出的结论。C 把对推论的质疑移到了平均数的计算方法上。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why might the roof in Paragraph 2 remain unrepaired?",
+        "options": ["The tenant has filed several requests for the same job.", "The program treats a survey as a completed repair.", "Builders are permitted to work only on newer blocks.", "New jobs requiring just one visit may repeatedly take precedence."],
+        "answer": [3],
+        "explain": "D 正确。第二段 Each morning, a fresh batch of loose door handles can slip ahead of it. 表明新来的小修可以不断插到前面。屋顶先要查勘，但文中没有说查勘会被记为完工，B 多加了一条规则。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is implied by the comparison beginning with “the better it gets” in Paragraph 2?",
+        "options": ["Accurate forecasts can reinforce a questionable priority.", "Greater accuracy makes a waiting limit unnecessary.", "The program gradually develops preferences of its own.", "Frequent delays make the program better at predicting repair times."],
+        "answer": [0],
+        "explain": "A 正确。第二段的 the more faithfully it will reproduce the priority it was given 说明识别越准，既定排序规则执行得越彻底。C 忽视了 it was given，优先规则由外部赋予。D 倒置了文中讨论的关系。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In Paragraph 3, the word “perverse” is closest in meaning to ____.",
+        "options": ["expensive", "unavoidable", "unreasonable", "unusual"],
+        "answer": [2],
+        "explain": "C 正确。第三段先说这种排序 has a respectable defense，再设想条件相近时为一户让十户等待。作者在判断此举是否合乎情理。D 只表示少见，缺少这里的负面评价。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is the purpose of contrasting fixed doors with nights spent under a leaking ceiling?",
+        "options": ["To show that residents disagree about the causes of delays", "To expose a choice between counting output and attending to hardship", "To explain how staff convert hours of labor into financial costs", "To argue that door repairs usually take longer than expected"],
+        "answer": [1],
+        "explain": "B 正确。第三段的 count the doors fixed 和 the nights spent putting buckets under a ceiling 分别指完成的工作量与住户承担的困扰。前句 a judgment about what matters 点明对照意图。C 中的财务换算没有依据。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which finding would most directly support the author’s concern about the appeal procedure?",
+        "options": ["Workers unable to call during a shift file more appeals when an evening line opens.", "Many residents correctly recall the telephone number of the repairs office.", "Most successful appeals concern repairs requiring more than one visit.", "The average call takes less time after more operators are hired."],
+        "answer": [0],
+        "explain": "A 正确。第四段的 who may leave a shop floor to make a call 指向工作时段的限制。增加晚间渠道后，原先无法离岗的人申诉增多，直接支持这一解释。D 只涉及接通后的通话时长，难以说明谁有机会拨打。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Why does the author want the director to bring the ten oldest open requests?",
+        "options": ["To determine how many completed cases required a second visit", "To check whether the earliest applicants gave accurate addresses", "To identify the ten most expensive repairs in the city", "To draw attention to prolonged waits that the reported average may conceal"],
+        "answer": [3],
+        "explain": "D 正确。末段把 an average 与 the ten oldest requests still open 放在一起。尚未办结的积压事项可能无法从办结平均用时看出。A 把 still open 换成了 completed，C 又把等待时间换成费用。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which arrangement best matches the author’s proposed use of the program?",
+        "options": ["Staff review urgent cases only after the program has closed the easy ones.", "The program sets a deadline for each job according to its predicted duration.", "Staff establish urgency groups and waiting limits before the program orders comparable jobs.", "Staff handle the queue by arrival date and reserve the program for appeals."],
+        "answer": [2],
+        "explain": "C 正确。末段 Once staff have grouped requests by urgency and set a limit … 明确了先后顺序和责任人，后面 let it sort 才轮到程序。B 把设限交给了程序，D 把程序的任务换成了处理申诉。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which title best captures the argument of the passage?",
+        "options": ["How a Second Visit Became the Main Cost of Housing Repairs", "A Faster Queue, but Fairer for Whom?", "Why City Repair Offices Should Replace Telephone Appeals", "The Case for Giving Every Repair Exactly the Same Weight"],
+        "answer": [1],
+        "explain": "B 正确。首段将平均提速与 fairer 并置，末句 A queue can look quite different when viewed from the back. 回到排队者遭遇的差别。C 只覆盖第四段，D 恰把作者要求审视的做法写成了主张。",
+        "difficulty": 2
+      },
+      {
+        "stem": "将第四段末句 “A low rate of appeals would tell us little unless we knew what it cost to lodge one.” 译成中文，并说明 one 的指代和 would 在这里的作用。",
+        "solution": "参考译文为“如果不了解提出一次申诉要付出什么代价，那么申诉率低也说明不了多少问题”。one 代指一次申诉，即 an appeal。would 与 unless 从句里的 knew 呼应，在假设条件下讨论这项数据能说明多少问题。",
+        "explain": "共 5 分。准确表达 unless 引出的条件得 1 分，译出 tell us little 的否定倾向得 1 分，译出申诉所需代价得 1 分，说明 one 和 would 各得 1 分。若把 little 译成“告诉我们一点好消息”，就改变了作者对证据力度的判断。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e07b",
+    "subject": "en",
+    "track": ["1"],
+    "group": "阅读理解",
+    "title": "装箱单里的叙述视角",
+    "intro": "精读一篇为虚构小说写的短评，追踪同一件物品的两次出现，区分叙述者的判断与评论者的态度。",
+    "tags": ["文学评论", "叙述视角", "态度题", "细节照应", "证据边界"],
+    "minutes": 30,
+    "passage": "The heading of the last chapter of The Ferry Ledger makes a generous promise. After two hundred pages in the company of Ruth, who has explained at length why the family sold its island house, we come, with some relief, to “Anna Speaks”. At last, we think, we shall hear from the sister who objected to the sale. We get a packing list.\n\nSome readers will feel cheated. I did, until I turned back to the first chapter. There Ruth tells us that Anna had packed “a few things of no use to anybody”. The list, in Anna’s hand, begins with a brass key, a spool of blue thread and the paper pattern for a child’s coat. One may differ about the value of these articles. What becomes harder to accept is Ruth’s easy “anybody”.\n\nThe thread, for instance, has appeared before. In a passage remarkable for its tenderness, Ruth recalls how, on winter evenings, Anna would mend the fishermen’s shirts with thread she had bought cheaply in bulk. A whole row of men, she writes, went out to sea “buttoned up in the same improbable blue”. It is Ruth herself who has supplied the best objection to her verdict.\n\nIt would be tempting to promote Anna, on the strength of this scrap of paper, to the position of reliable witness. But a list is wonderfully reticent about motives. A key may be kept out of affection, from habit, or in the hope of coming back. We still have no idea what terms Anna would have accepted for the house.\n\nMy quarrel is with the chapter heading. Its little flourish suggests that Anna has at last been allowed the floor. The list achieves something both smaller and more interesting. It sends us back through a familiar story, alert now to those moments when a woman who thinks she is settling a question has quietly furnished us with the means of reopening it.",
+    "glossary": [
+      {"word": "heading", "meaning": "n. 标题，本文指章名"},
+      {"word": "at length", "meaning": "详尽地，长时间地"},
+      {"word": "object to", "meaning": "反对，to 是介词"},
+      {"word": "in Anna’s hand", "meaning": "出自安娜的笔迹，由安娜亲笔写成"},
+      {"word": "a spool of thread", "meaning": "一轴缝纫线"},
+      {"word": "paper pattern", "meaning": "n. 制衣用的纸样"},
+      {"word": "in bulk", "meaning": "成批地，大量地"},
+      {"word": "verdict", "meaning": "n. 判断，定论"},
+      {"word": "on the strength of", "meaning": "依据，凭借"},
+      {"word": "reticent", "meaning": "adj. 寡言的，不愿透露的"},
+      {"word": "terms", "meaning": "n. 交易条件，条款"},
+      {"word": "flourish", "meaning": "n. 引人注目的修饰，本文略带揶揄"},
+      {"word": "be allowed the floor", "meaning": "获准发言，得到陈述意见的机会"},
+      {"word": "furnish sb with sth", "meaning": "向某人提供某物"}
+    ],
+    "sections": [
+      {
+        "title": "先在页边记下谁在说话",
+        "body": "这篇短评和其中的小说均为练习虚构。文中有三种声音。露丝讲述家里卖掉海岛房屋的经过，安娜反对出售并亲笔写了装箱单，评论者以 I 说出阅读体验。第一段的 we 邀请读者一起期待安娜开口。\n\n圈出最后一章的标题 Anna Speaks，再看紧接期待而来的短句 We get a packing list. 前面用了大半段积累期待，这里几个词就让期待落空。若题目问短句的作用，回答“告诉我们行李内容”就漏掉了句子与前文的关系。"
+      },
+      {
+        "title": "例题 · 谁反驳了露丝",
+        "body": "题目若问“评论者为何重提渔民的衬衫”，先找被质疑的原话。第二段露丝说几件东西对谁都没用。再找清单和回忆中重复的名词 thread。安娜曾用廉价蓝线为渔民缝补衬衫，这段回忆让读者看见蓝线与岛上生活的联系。\n\n第三段末句 It is Ruth herself who has supplied the best objection to her verdict. 是强调句。去掉 It is 和 who，保留 Ruth herself has supplied …，即可看出反驳材料恰由露丝本人提供。这里可以质疑她断言的范围，却推不出她故意撒谎。"
+      },
+      {
+        "title": "沿着转折追踪阅读体验",
+        "body": "第二段的 I did 补全为 I did feel cheated。until 给这种感受设了终点，评论者翻回第一章后开始改观。末段的 My quarrel is with the chapter heading. 把批评落在章名上，more interesting 则把肯定留给清单的实际效果。\n\n做态度题时，把评价词分别连到对象上。若选项说评论者对清单始终失望，回到 until 就能排除。若选项说评论者完全赞同章名，quarrel 又构成直接反证。"
+      },
+      {
+        "title": "易错点 · 亲笔记录能证明多少",
+        "body": "第四段先用 tempting 写出一种诱人的解读，随后用 But 限制这一解读。钥匙可以因眷恋、习惯或想回去而保留。作者并列三种解释，意在展示一件物品可以容纳多种动机。\n\n把证据分层。清单支持“安娜列出了钥匙”，前文交代“安娜反对卖房”，两条合并仍无法确定她愿意接受怎样的交易条件。把 may 改成 must，或从反对这笔交易推到拒绝任何交易，都会越过原文。"
+      },
+      {
+        "title": "拆开结尾的两层修饰",
+        "body": "末句先读主干 It sends us back through a familiar story. 句首 It 指装箱单，alert now … 描写重读时读者的状态。when 引出值得留意的时刻，who thinks … 嵌在里面修饰 a woman，指露丝。\n\n最后对读 settling a question 和 reopening it。露丝以为自己已下定论，叙述中的细节却让读者有机会重审此事。句末 it 回指 a question，和句首 It 指向不同。"
+      }
+    ],
+    "cards": [
+      {"front": "“Some readers will feel cheated. I did …” 中 did 代替什么？", "back": "代替 felt cheated，补全为 I did feel cheated，意为“我起初确实也有受骗的感觉”。"},
+      {"front": "the list, in Anna’s hand 中 hand 指什么？", "back": "指笔迹。清单由安娜亲笔写成。"},
+      {"front": "It is Ruth herself who … 强调了哪一层反差？", "back": "为质疑露丝的定论提供材料的，恰好是露丝本人。"},
+      {"front": "on the strength of this scrap of paper 怎样理解？", "back": "意为“凭这张小纸片提供的证据”。strength 在这里指依据的支持作用。"},
+      {"front": "a list is reticent about motives 使用了什么手法？", "back": "拟人。清单像个寡言的人，只列物品，很少透露打包者的动机。"},
+      {"front": "be allowed the floor 在书评中是什么意思？", "back": "获得发言机会。章名让人期待安娜亲自陈述自己的看法。"}
+    ],
+    "questions": [
+      {
+        "stem": "Why do readers approach “Anna Speaks” with “some relief”?",
+        "options": ["They expect a shorter account of the island’s history.", "They hope to learn how much money the house brought in.", "They anticipate a view other than the one Ruth has given at length.", "They believe the sisters have finally agreed on the sale."],
+        "answer": [2],
+        "explain": "C 正确。第一段 After two hundred pages in the company of Ruth 与 we shall hear from the sister who objected to the sale 形成对照。读者期待另一方的声音。B 所说的成交金额没有出现在这段期待中。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What effect does the short sentence “We get a packing list” have in Paragraph 1?",
+        "options": ["It abruptly deflates an expectation built up by the chapter heading.", "It confirms that Anna will give a detailed defense of her position.", "It shifts the narration of the review from the critic to Ruth.", "It identifies the practical problem that led the family to sell."],
+        "answer": [0],
+        "explain": "A 正确。前句 At last, we think, we shall hear from the sister … 吊起期待，短句只交出一张清单。第二段 Some readers will feel cheated. 进一步印证落差。C 混淆了评论者与小说叙述者。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What did the reviewer do just before beginning to reconsider the initial disappointment?",
+        "options": ["Compare Anna’s handwriting with Ruth’s", "Look up the market price of the listed objects", "Read an account written by one of the fishermen", "Return to the novel’s opening chapter"],
+        "answer": [3],
+        "explain": "D 正确。第二段 I did, until I turned back to the first chapter. 交代了感受变化的节点。A 利用了 in Anna’s hand 这个细节，但文中没有比对两人的笔迹。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What troubles the reviewer about Ruth’s use of “anybody”?",
+        "options": ["It conceals the names of the buyers of the island house.", "It extends a judgment about usefulness to everyone too readily.", "It implies that all the objects belonged to the fishermen.", "It leaves the identity of the person who packed the objects unclear."],
+        "answer": [1],
+        "explain": "B 正确。第二段先用 One may differ about the value of these articles. 承认人们的看法可以不同，随后质疑 Ruth’s easy “anybody”。问题在于露丝轻易替所有人判断了物品的用处。D 误把 anybody 当成装箱者，原句已明确是 Anna had packed。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why is the recollection of the fishermen especially effective as evidence?",
+        "options": ["It records the fishermen’s own views on the sale.", "It establishes the current price of the blue thread.", "It comes from the very narrator whose judgment it calls into question.", "It shows that Anna wrote the list before the shirts were mended."],
+        "answer": [2],
+        "explain": "C 正确。第三段 It is Ruth herself who has supplied the best objection to her verdict. 强调材料来源与被质疑者是同一人。A 把露丝对渔民的回忆变成了渔民本人对卖房的意见，D 则凭空确定了清单的写作时间。",
+        "difficulty": 2
+      },
+      {
+        "stem": "By calling the list “wonderfully reticent about motives”, the reviewer suggests that it ____.",
+        "options": ["offers little basis for choosing among possible reasons for keeping an object", "deliberately misleads readers about the terms of the sale", "quietly confirms that Anna planned to return to the island", "explains Anna’s intentions more plainly than a conversation could"],
+        "answer": [0],
+        "explain": "A 正确。第四段 A key may be kept out of affection, from habit, or in the hope of coming back. 把三种原因并列，说明清单无从判定究竟是哪一种。C 将其中一种可能升级成了已证实的计划。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which statement about Anna is supported by the passage?",
+        "options": ["She would have agreed to the sale at a higher price.", "She wrote the list to correct Ruth’s version of events.", "She regarded the key as the most valuable item she owned.", "She opposed the sale, though the terms she might have accepted remain unknown."],
+        "answer": [3],
+        "explain": "D 正确。第一段 the sister who objected to the sale 交代立场，第四段 We still have no idea what terms Anna would have accepted for the house. 限定可知范围。A 把未知的条件缩成价格，B 给清单安上了未获证实的写作意图。",
+        "difficulty": 2
+      },
+      {
+        "stem": "How does the reviewer assess the final chapter?",
+        "options": ["The heading and the list both succeed in presenting Anna’s full account.", "The heading promises too much, but the list rewards a second reading of Ruth’s narrative.", "The heading is well chosen, but the list distracts from an otherwise convincing account.", "Both the heading and the list disappoint because neither settles the family dispute."],
+        "answer": [1],
+        "explain": "B 正确。末段 My quarrel is with the chapter heading. 明确批评对象，The list achieves something both smaller and more interesting. 则肯定清单催生的重读。D 将第一遍的失望当成评论者最后的态度。",
+        "difficulty": 3
+      },
+      {
+        "stem": "In the last sentence, what does the reviewer mean by “reopening” a question?",
+        "options": ["Inviting readers to reconsider conclusions through details Ruth herself supplies", "Allowing Anna to negotiate a new sale agreement with the buyers", "Giving the fishermen a chance to dispute the cost of the repairs", "Encouraging readers to work out which sister wrote the final chapter heading"],
+        "answer": [0],
+        "explain": "A 正确。末句的 settling a question 和 reopening it 形成对照，前面的 It sends us back through a familiar story 表明重审发生在阅读过程中。B 把重新思考叙述判断误解成重启房产交易。",
+        "difficulty": 3
+      },
+      {
+        "stem": "用中文说明评论者为什么既质疑露丝的判断，又不把安娜当作完全可靠的证人。请分别使用蓝线和钥匙两处细节作为依据。",
+        "solution": "露丝断言打包的几件东西对谁都没用，自己却记得安娜曾用蓝线给渔民补衬衫。这段回忆让读者有理由重审她过于笼统的定论。安娜的清单虽列出钥匙，却无法说明保留钥匙出于眷恋、习惯还是想回来。它不足以揭示安娜会接受怎样的卖房条件，因而也不足以把她奉为可靠证人。",
+        "explain": "共 5 分。写出露丝的笼统判断得 1 分，指出补衬衫的回忆也来自露丝得 1 分，说明该回忆使判断受到质疑得 1 分，给出至少两种保留钥匙的可能动机得 1 分，说明清单无法确定安娜的立场细节或交易条件得 1 分。把某种可能动机写成已确定的事实不能获得对应分。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

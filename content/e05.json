@@ -1,0 +1,471 @@
+[
+  {
+    "id": "e05a",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "完形填空",
+    "title": "博物馆展签与语篇衔接",
+    "intro": "跟着一块展签的几次改写，学会用参观者的动作、前后句的对照和固定搭配确定空缺词。",
+    "tags": [
+      "上下文复现",
+      "对照关系",
+      "固定搭配",
+      "证据强弱"
+    ],
+    "minutes": 24,
+    "sections": [
+      {
+        "title": "先找展签改变了什么",
+        "body": "第一遍先跳过空格，读到每段末尾就问自己，谁做了什么，接着发生了什么？这篇文章里，展签的文字在变，参观者的动作也在变。把每次改写和紧随其后的动作配成一对。即使不熟悉展品名称，也可以靠这些动作判断改写有没有效果。\n\n特别留意句子里分别评价了什么。文字是否准确、读者是否愿意看、看完后能否发现细节，是三个不同的问题。前一句肯定其中一项，后一句仍可以指出另一项的不足。"
+      },
+      {
+        "title": "例题 · 从动作推回评价",
+        "body": "The new map was smaller. It was also easier to _____. Visitors who had once turned it upside down now found the exit in seconds. 备选词为 print、follow、fold、replace。\n\n先看空前。四个动词接在 to 后都合乎语法，地图也确实可以印刷、折叠或更换。再看后句，过去有人把图拿反，现在几秒钟就能找到出口。变化发生在使用者看图辨路的环节，所以选 follow，表示看懂并按图行进。smaller 容易让人想到 fold，但小地图好不好折，无法解释辨路速度的变化。"
+      },
+      {
+        "title": "判断连接词时先确定比较对象",
+        "body": "把空格两边各缩成一个短句，保留主语和核心动作。若是同一件展品引来两种偏好，就看两种偏好怎样并列或对照。若是两种提问引出两种反应，就要把问题和反应一起比较。别只看相邻两个名词是否属于同类。\n\n可以把候选连接词换成中文读一遍。选“例如”时，后句必须能举例说明前面的概括。选“因此”时，要能讲清前一事实怎样导致后一结果。\n\n遇到两句都带引号的问话，可暂时把引语分别替换成“问法甲”和“问法乙”，只读它们后面的谓语部分。这样更容易听出作者在比较哪两种反应。"
+      },
+      {
+        "title": "易错点 · 观察和推测有多大距离",
+        "body": "读到磨痕、照片一类线索时，分清眼前能看到的事实和人物给出的解释。假设一个杯口有缺口，可以确认杯口受过损伤。即使另有一张相似杯子摔落的照片，也只能说明摔落有可能造成这种缺口。照片中是哪只杯子，仍然要核对。\n\n回填动词后检查宾语。提出猜想、记下猜想、验证猜想需要的条件各不相同。若下一句提到还缺什么材料，就用它反推上句是哪一步尚未完成。"
+      }
+    ],
+    "passage": "At the Mill Street Museum, two steel ticket punches lay side by side in a glass case. One had a wooden handle and the other a metal one. The label gave the date and maker of each tool. It was perfectly accurate, yet it went largely (1) _____. Most visitors walked straight past without reading a word.\n\nThe museum's first response was to add a paragraph on the history of bus travel. This made the label longer but did little to (2) _____ anyone's attention. A teacher who brought her class to the museum suggested the (3) _____ approach. She covered the text with a slip of paper bearing just six words. “Which handle would you rather hold?”\n\nChildren who had hurried past the case now stopped to compare the handles. Some preferred the feel of wood, (4) _____ others thought metal would be easier to clean. One boy noticed that the wood was worn smooth on just one side. Was that where the conductor's thumb had rested? The mark alone was not enough to (5) _____ his guess. For that, the class would need more evidence.\n\nA week later, a pupil brought in a photograph from a family album. It showed a conductor holding a similar punch, his thumb exactly where the boy had imagined it. The museum put a copy beside the tools, taking (6) _____ to describe the photograph as a clue, not proof.\n\nThe staff then tried questions in other rooms. Some fell (7) _____. “What can you tell us about this bowl?” produced little more than silence. (8) _____, “Where has the blue paint worn away?” prompted visitors to point to the rim and discuss how the bowl had been used.\n\nThe staff now judge a question (9) _____ what people do after reading it. If visitors turn from the words to take a second look at the (10) _____ itself, the label has done its job.",
+    "glossary": [
+      {
+        "word": "ticket punch",
+        "meaning": "n. 车票打孔钳"
+      },
+      {
+        "word": "label",
+        "meaning": "n. 展签，展品说明牌"
+      },
+      {
+        "word": "a slip of paper",
+        "meaning": "一张小纸条"
+      },
+      {
+        "word": "conductor",
+        "meaning": "n. 公共汽车售票员"
+      },
+      {
+        "word": "wear away",
+        "meaning": "逐渐磨损，磨掉"
+      },
+      {
+        "word": "rim",
+        "meaning": "n. 碗、杯等的边缘"
+      }
+    ],
+    "cards": [
+      {
+        "front": "go largely unnoticed 中的 go 和 largely 分别起什么作用？",
+        "back": "go 作系动词，后接表示状态的分词。largely 表示“在很大程度上”。全短语意为“几乎没有引起注意”。"
+      },
+      {
+        "front": "do little to improve the situation 怎样翻译？",
+        "back": "对改善状况几乎没有帮助。little 本身带有否定意味，别漏译。"
+      },
+      {
+        "front": "while 和 whereas 怎样连接两种不同的看法？",
+        "back": "两边各接一个分句，表示“而”。while 还可表时间，whereas 主要表对照。"
+      },
+      {
+        "front": "take care to do 和 take care of 有什么区别？",
+        "back": "前者表示留心或谨慎地做某事，后者接名词或代词，表示照顾或处理。"
+      },
+      {
+        "front": "用英语说“根据实际效果判断一项改变”。",
+        "back": "Judge a change by its actual effects. 介词 by 引出判断依据。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "第 1 空 · It was perfectly accurate, yet it went largely _____.",
+        "options": [
+          "unchanged",
+          "unpublished",
+          "unread",
+          "unfinished"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。下一句的 without reading a word 直接解释了 unread，整句说展签准确却几乎无人读。unchanged 指内容没变，后文没有用修改前后的版本来解释这个空。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 2 空 · This made the label longer but did little to _____ anyone's attention.",
+        "options": [
+          "attract",
+          "divide",
+          "reward",
+          "escape"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。attract anyone's attention 意为吸引别人的注意。前文的问题是参观者径直走过，增加一段文字也几乎没能吸引他们。escape one's attention 是没有被某人注意到，放在 did little to 后意思反了。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 3 空 · A teacher ... suggested the _____ approach.",
+        "options": [
+          "usual",
+          "costly",
+          "gradual",
+          "opposite"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。馆方加了一整段历史介绍，老师却用只有六个词的纸条盖住原文，一增一减构成相反的做法。gradual 指逐步改变，文中是一次替换。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 4 空 · Some preferred the feel of wood, _____ others thought metal would be easier to clean.",
+        "options": [
+          "unless",
+          "whereas",
+          "because",
+          "once"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。some 和 others 分别引出两组孩子，一组看重木材的手感，另一组看重金属容易清洁。whereas 表对照。because 会把第二组的判断误写成第一组偏爱木材的原因。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 5 空 · The mark alone was not enough to _____ his guess.",
+        "options": [
+          "record",
+          "repeat",
+          "confirm",
+          "express"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。下一句说还需要更多证据，由此可知磨痕不足以证实猜想。男孩已经用问句表达了猜想，express 所指的动作并不需要新证据。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 6 空 · ... taking _____ to describe the photograph as a clue, not proof.",
+        "options": [
+          "charge",
+          "notice",
+          "pride",
+          "care"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。take care to do 表示特意留心做某事。照片里是相似的打孔钳，馆方谨慎地称它为线索。take pride in doing 表示以做某事为荣，介词和含义都不合适。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 7 空 · Some fell _____.",
+        "options": [
+          "flat",
+          "apart",
+          "behind",
+          "asleep"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。Some 指前句中的一些问题。fall flat 可指提问、笑话等没有达到预期效果，后面的沉默就是例证。fall apart 常表示散架或崩溃，不能准确描述听众毫无反应。",
+        "difficulty": 3
+      },
+      {
+        "stem": "第 8 空 · _____, “Where has the blue paint worn away?” prompted visitors to point to the rim ...",
+        "options": [
+          "For example",
+          "By contrast",
+          "In other words",
+          "Likewise"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。宽泛的问题只引来沉默，具体的问题却让人指着碗沿讨论。By contrast 突出反应不同。For example 会把成功的第二问也当成冷场的例子。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 9 空 · The staff now judge a question _____ what people do after reading it.",
+        "options": [
+          "among",
+          "beyond",
+          "by",
+          "despite"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。judge A by B 表示根据 B 评判 A。这里 what 引导的从句整体作介词宾语，给出馆员的评价依据。despite 表示尽管，与下句用实际行为说明评价标准不符。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 10 空 · ... take a second look at the _____ itself, the label has done its job.",
+        "options": [
+          "object",
+          "wording",
+          "photographer",
+          "visitor"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。孩子比较把手，后来参观者查看碗沿，两处动作的共同对象是展品。wording 指措辞，与前面的 turn from the words 冲突。",
+        "difficulty": 2
+      },
+      {
+        "stem": "用中文说明馆方为什么只把照片称为线索，并依据末段的标准，为那只碗另写一个能引导观察的英文问题。",
+        "solution": "照片里售票员拇指的位置和男孩的推测吻合，支持了这种握法的可能性。但照片中只有一把相似的钳子，无法确定展柜里那把钳子的磨痕就是由拇指造成的。可问 “Is the blue paint equally worn all the way around the rim?” 参观者要沿着碗口比较磨损程度才能回答。",
+        "explain": "共 4 分。说明拇指位置吻合得 1 分，指出相似工具无法证明本件磨痕的成因得 1 分。英文问题指向可见细节得 1 分，能引导新的观察或比较且表达清楚得 1 分。其他合理问法也可，直接照抄原问题不得后两分。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e05b",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "完形填空",
+    "title": "职场邮件与语境推断",
+    "intro": "从一封没写明谁来回复的邮件入手，理清同事各自的假设，借助时间线、语气和搭配还原文意。",
+    "tags": [
+      "人物视角",
+      "逻辑副词",
+      "介词搭配",
+      "语气判断",
+      "职场沟通"
+    ],
+    "minutes": 25,
+    "sections": [
+      {
+        "title": "按人物拆开同一封邮件",
+        "body": "读多人参与的故事时，可以在草稿上给每个人留一行，分别写下他看到了什么、以为别人会做什么、自己实际做了什么。若某一格没有证据，先空着。这样处理能看清，同一段沉默在不同人眼中可能有完全不同的含义。\n\n尤其注意 assume、expect、think 后的内容。这些动词引出人物当时的判断。把它们暂时圈起来，读完下一段再检查判断是否成立。答题时若把某人的预期直接当作已经发生的事实，就容易选错连接词。\n\n第二遍再找时间标记，把收到消息、发现问题、说出问题三个时刻分别标出来。发现和说出之间隔了多久，往往正是作者接下来想解释的事。"
+      },
+      {
+        "title": "例题 · 还原一次等待",
+        "body": "Jill expected a call from Ben before lunch. Ben, _____, was waiting for Jill to send the file. Neither had made contact by noon. 备选词为 therefore、meanwhile、otherwise、for example。\n\n先给两个动作标上时间。吉尔午饭前在等电话，本在等文件，直到中午双方都没有联系。两种等待占用了同一段时间，视角从吉尔切换到本，选 meanwhile，意为“与此同时”。若选 therefore，就要证明吉尔期盼电话直接导致本等待文件，文中没有这种因果关系。"
+      },
+      {
+        "title": "用阈值和后果判断方向",
+        "body": "遇到 limit、rate、price 等词，先把数量关系换成容易算的例子。假设某档邮费最多允许寄二百克，邮件重一百九十九克，离上限还差一克。若邮件重二百零一克，就超过上限一克，可能要按更高一档收费。\n\n此时把下句的后果代回来。若作者担心每份都要多付钱，哪一种情形能解释这笔支出？just 接在表示位置的介词前可以强调差距很小，差距的方向仍由介词决定。例子中的克数仅用来帮助推理。"
+      },
+      {
+        "title": "易错点 · 否定的答复也算答复",
+        "body": "比较 Please reply only if you disagree 和 Please reply even if you disagree。第一句把回复限制在有异议的情况下，第二句把有异议的情况也包括进来。读到 if 前面的空格时，可以分别假设对方同意和不同意，看看两种情况下各要做什么。\n\n再回看发信人先前遇到的麻烦。若他需要知道每个人是否已经检查过，允许某种结果不回复，就可能再次分不清“已经检查过”和“还没读邮件”。这个检验比只凭语感选副词更可靠。"
+      }
+    ],
+    "passage": "At a small design firm, Maya had to choose the paper for a client's annual report. On Monday she sent two samples to six colleagues with a short email asking, “Any thoughts?” By Wednesday only Leo had replied. He liked the thicker sheet. Maya took everyone else's silence (1) _____ a sign of agreement and placed the order.\n\nOn Thursday, Priya stopped by Maya's desk. The thicker paper would push the weight of each report just (2) _____ the limit for the cheapest postage rate. Even a small increase in postage per copy would add up over several thousand copies. Priya had spotted the problem on Monday. Why, (3) _____, had she said nothing?\n\nShe had assumed the samples were for the designers to compare. As the person responsible for shipping, she was waiting for someone to ask about costs. Two designers, (4) _____, had been waiting for Priya's figures before recommending either sheet.\n\nThe printer could still change the order, but the episode made Maya look again at her message. The word “any” seemed to leave the door open to everyone. In practice, it left each person free to assume that a reply was someone else's (5) _____.\n\nOn the next job Maya tried an experiment. She put the decision to be made in the subject line. Then she (6) _____ each question to a particular colleague. “Priya, will either sheet increase postage? Please let me know by noon on Tuesday, (7) _____ if the answer is no.” She explained that the printer had agreed to (8) _____ the quoted price only until Tuesday afternoon.\n\nPriya replied in one line. One designer sent a longer note explaining why small print was harder to read on one of the samples. Maya had expected more messages to mean more work. (9) _____, she spent less time on email because she rarely had to chase replies. With one name beside each question, she could tell at a (10) _____ whose advice was still missing.",
+    "glossary": [
+      {
+        "word": "annual report",
+        "meaning": "n. 年度报告，年报"
+      },
+      {
+        "word": "postage rate",
+        "meaning": "n. 邮资费率"
+      },
+      {
+        "word": "add up",
+        "meaning": "逐渐累积成可观的数目"
+      },
+      {
+        "word": "figures",
+        "meaning": "n. 数字，此处指邮费测算结果"
+      },
+      {
+        "word": "subject line",
+        "meaning": "n. 电子邮件的主题栏"
+      },
+      {
+        "word": "chase replies",
+        "meaning": "催促他人回复"
+      }
+    ],
+    "cards": [
+      {
+        "front": "take A as B 在描述人的判断时是什么意思？",
+        "back": "把 A 视为 B。I took her smile as a yes. 我把她的微笑理解为同意。"
+      },
+      {
+        "front": "Why, then, ...? 中的 then 怎样理解？",
+        "back": "常表示“既然如此，那么……”，承接上文提出疑问。它在这里用来推论。"
+      },
+      {
+        "front": "meanwhile 常怎样帮助叙事切换视角？",
+        "back": "它表示与此同时，可把镜头转向同一时段里另一个人正在做的事。"
+      },
+      {
+        "front": "by noon 与 until noon 在时间要求上有什么区别？",
+        "back": "by noon 要求最迟在中午完成某事。until noon 强调某种动作或状态持续到中午。"
+      },
+      {
+        "front": "only if 与 even if 有什么区别？",
+        "back": "only if 引出必要条件，意为“只有……才”。even if 表示“即使……也”，强调这种情况同样适用。"
+      },
+      {
+        "front": "怎样用英语表达“一眼就能看出差别”？",
+        "back": "You can tell the difference at a glance. at a glance 表示看一眼就能判断。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "第 1 空 · Maya took everyone else's silence _____ a sign of agreement ...",
+        "options": [
+          "by",
+          "as",
+          "with",
+          "from"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。take A as B 表示把 A 理解为 B。玛雅把同事的沉默理解为赞同，因而下单。from 会把 a sign of agreement 变成来源，无法表达她对沉默的解释。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 2 空 · ... push the weight of each report just _____ the limit for the cheapest postage rate.",
+        "options": [
+          "below",
+          "within",
+          "under",
+          "over"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。just over the limit 表示刚刚超出上限，所以每份年报都可能多付邮费。below、within 和 under 都会让重量仍处在最低资费允许的范围内，无法解释下句的额外支出。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 3 空 · Priya had spotted the problem on Monday. Why, _____, had she said nothing?",
+        "options": [
+          "then",
+          "instead",
+          "otherwise",
+          "too"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。then 在这里承接前句推论，意思是“既然周一就发现了问题，那她为什么没说？” otherwise 往往要求先设想另一个条件，与此处基于已知事实追问原因的语境不符。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 4 空 · Two designers, _____, had been waiting for Priya's figures ...",
+        "options": [
+          "otherwise",
+          "for example",
+          "meanwhile",
+          "in short"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。普里娅等别人询问邮费，两位设计师同时在等她提供数字。meanwhile 切换到同一时段的另一方。in short 用于总结前文，这里补充了设计师一方的新情况。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 5 空 · ... assume that a reply was someone else's _____.",
+        "options": [
+          "permission",
+          "responsibility",
+          "preference",
+          "property"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。前面几个人都在等对方先行动，后面玛雅又给每个问题指定了答复人，可见问题在于谁负责回复。preference 指偏好，容易被前文的纸张选择干扰，却无法解释后文为何要指定人选。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 6 空 · Then she _____ each question to a particular colleague.",
+        "options": [
+          "directed",
+          "compared",
+          "admitted",
+          "reduced"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。direct a question to someone 意为把问题提给某个明确的人。后面玛雅直接点名询问普里娅，给出了例子。compare A to B 也接 to，但表示将两者相比，此处不涉及把问题与同事作比较。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 7 空 · Please let me know by noon on Tuesday, _____ if the answer is no.",
+        "options": [
+          "only",
+          "as",
+          "except",
+          "even"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。even if the answer is no 表示即使邮费不会增加也要回复。这样才能区分“核算后没有增加”和“还没有答复”。only if 会变成只有不涨价才回复，反而会漏掉最需要报告的情况。",
+        "difficulty": 3
+      },
+      {
+        "stem": "第 8 空 · ... the printer had agreed to _____ the quoted price only until Tuesday afternoon.",
+        "options": [
+          "calculate",
+          "publish",
+          "hold",
+          "predict"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。hold the quoted price 表示维持已经报出的价格，until 给出维持的期限。calculate 表示计算，价格已经报出，且计算这一动作无法解释为什么需要在报价到期前作决定。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 9 空 · Maya had expected more messages to mean more work. _____, she spent less time on email because she rarely had to chase replies.",
+        "options": [
+          "Instead",
+          "Similarly",
+          "For instance",
+          "To that end"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。预期是工作量增加，实际却因很少需要催回复而减少了处理邮件的时间。Instead 引出与预期相反的情况。To that end 会把增加工作量当作玛雅想实现的目标。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 10 空 · ... she could tell at a _____ whose advice was still missing.",
+        "options": [
+          "loss",
+          "glance",
+          "stretch",
+          "time"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。每个问题旁边有姓名，看一眼就能知道还缺谁的意见。at a glance 是一眼就能看出的意思。at a time 表示每次，通常与 one、two 等数量词连用。",
+        "difficulty": 1
+      },
+      {
+        "stem": "假设你是玛雅，请用两到三句英文改写给普里娅的请求。需写明由谁核查什么、何时前回复、没有增加费用时怎么办，以及设定该期限的原因。",
+        "solution": "Priya, could you check whether either paper would increase postage? Please reply by noon on Tuesday even if neither would cost more to mail. The printer's quote is valid only until Tuesday afternoon.",
+        "explain": "共 5 分。点名普里娅得 1 分，询问两种纸张是否会增加邮费得 1 分，明确最迟周二中午回复得 1 分，说明不涨价也要回复得 1 分，解释印刷商报价只保留至周二下午得 1 分。可用其他自然表达。注意区分回复截止时间和报价有效期。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

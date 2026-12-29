@@ -1,0 +1,386 @@
+[
+  {
+    "id": "e19a",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "写作",
+    "title": "动态图表的趋势描写",
+    "intro": "把折线上的数字串成有起伏的英文段落，写准变化幅度，再用一个可验证的解释展开评论。",
+    "tags": [
+      "趋势概括",
+      "转折与持平",
+      "变化幅度",
+      "图表作文",
+      "自评改写"
+    ],
+    "minutes": 38,
+    "sections": [
+      {
+        "title": "先给纵轴写一句中文注释",
+        "body": "看到折线，先问纵轴究竟数的是什么。假设某校修车铺的折线图记录每年完成的自行车维修次数，横轴为2020至2024年，五个点依次为1200、1800、1800、1500、2400。全课图表数字均为虚构教学数据。\n\n同一个学生一年可以来修几次车，不能把维修次数写成学生人数。写草稿时在纸上记下“每年完成的维修次数，单位为次”。英文主语可用 the number of bicycle repairs，后面再用 the annual total 或 the figure 承接。介绍图表内容用 shows，叙述已经结束的年份用一般过去时。"
+      },
+      {
+        "title": "例题 · 怎样压缩五个数据点",
+        "body": "先比首尾。2400除以1200得2，末值是初值的两倍，可写 The annual total doubled over the period. 再找偏离总趋势的年份。2021年升到1800，2022年与之持平，2023年回落，最后一年反弹至全期最高点。因此总述里加 although the increase was uneven，读者就知道中间有波动。\n\n最后一年增加了900次，以2023年的1500次为基数，增幅为900÷1500＝60%。完整写法是 The figure rose by 60% to 2,400 in 2024. 篇幅有限时，选取能说明反弹幅度的一种写法即可。"
+      },
+      {
+        "title": "把原因写成能检查的推测",
+        "body": "给自己的解释追问一句“它怎样改变了纵轴上的数字”。例如，若修车铺延长营业时间，技师每天就可能多完成几单维修。若引入线上预约，课间有空的学生也更容易送修。前者讲服务能力，后者讲使用便利，均可解释维修次数上升。\n\n图中没有营业时间或预约记录，应用 may、might 或 could 保留推测语气。结尾可以提出下一步具体要查的记录。只看完工次数，很难判断学生还要排多久的队。"
+      },
+      {
+        "title": "原创范文 · 校园修车铺",
+        "body": "The line chart shows how many bicycle repairs a campus workshop completed each year from 2020 to 2024. The annual total doubled from 1,200 to 2,400, although the increase was uneven. After climbing to 1,800 in 2021, the figure held steady for a year. It then fell to 1,500 in 2023 before rebounding to a five-year high in 2024. That last increase alone amounted to 900 repairs.\n\nWhat might explain the sharp rise in the final year? One possibility is that the workshop began accepting bookings online. Students who could reserve a time between classes might have found it easier to bring their bikes in. Longer opening hours could also have allowed mechanics to finish more jobs each day.\n\nTo see how well the service meets demand, the workshop could record how long students wait for an appointment. Even a busy workshop may leave some cyclists waiting for weeks."
+      },
+      {
+        "title": "拆解范文 · 哪一句可以删",
+        "body": "第一段既写了全期翻番，又单列末年多修900次，两句的作用不同。前一句给出全貌，后一句引出第二段对反弹的解释。如果字数紧张，可以删掉线上预约的两句，保留营业时间延长这一条理由并讲透。结尾再提出检查预约等候时间，让建议落到可以收集的数据上。"
+      },
+      {
+        "title": "易错点 · 用手指沿线复读",
+        "body": "读到 steadily 就沿折线走一遍。这里有平台和回落，用 rose steadily throughout 会与图冲突。读到 peaked 就比较全期数据，1800只是中途的平台。读到 doubled 再查一次起点，翻一番对应增长100%。\n\n交卷前给每句标上“观察、解释、建议”中的一项。观察句要能指回图上的点，解释句要说明怎样发生，建议句要能说出由谁做什么。若删掉图表后整段评论仍能套在任何话题上，就把空话换成与维修、预约或等候时间有关的细节。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "趋势图上的折线有升有降，首尾仍上升，怎样概括？",
+        "back": "The figure rose overall despite a temporary decline. 若有多次回落，按图改用 despite several declines。"
+      },
+      {
+        "front": "从1500增至2400，from、by、to分别接什么？",
+        "back": "起点用 from 1,500，增量用 by 900 或 by 60%，终点用 to 2,400。"
+      },
+      {
+        "front": "怎样用一句英语写出“2021和2022年均为1800”？",
+        "back": "The figure remained at 1,800 in both 2021 and 2022."
+      },
+      {
+        "front": "维修量翻一番，增长率是多少？",
+        "back": "增长100%，末值是初值的200%。可写 The number of repairs doubled."
+      },
+      {
+        "front": "怎样把“延长营业时间”写成与维修量有关的推测？",
+        "back": "Longer opening hours may have allowed mechanics to complete more repairs each day. 情态动词保留不确定性，后半句解释数量怎样变化。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "某校折线图纵轴为 Annual visits to the reading room，同一人每次入馆都计入。哪一句准确介绍该图？",
+        "options": [
+          "The chart shows how many students joined the reading club each year.",
+          "The chart shows how many visits were made to the reading room each year.",
+          "The chart shows how many different students used the reading room each year.",
+          "The chart shows how much time students spent in the reading room each year."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 对应每年的入馆人次。一个人去十次就贡献十次记录，C 只算一名学生。A 写入会人数，D 写停留时间，图上都没有这些信息。",
+        "difficulty": 1
+      },
+      {
+        "stem": "某展馆2021至2024年的年参观人次依次为4000、5500、5000、7000。哪一句最适合概括全期趋势？",
+        "options": [
+          "Attendance fell steadily throughout the period.",
+          "Attendance rose every year and finally doubled.",
+          "Attendance peaked in 2022 and then declined.",
+          "Attendance increased overall despite a dip in 2023."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 同时抓住首尾上升和2023年的短暂回落。2024年才是最高点，7000也没有达到初值4000的两倍。",
+        "difficulty": 1
+      },
+      {
+        "stem": "某工作室的年订单数从750增至1050。选择数值和介词都准确的句子。",
+        "options": [
+          "The number of orders rose by 40% to 1,050.",
+          "The number of orders rose to 40% by 1,050.",
+          "The number of orders rose by 30% to 1,050.",
+          "The number of orders rose by 140% to 1,050."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。增量是300，用300除以原值750得40%。by 接变化幅度，to 接终值。140%是末值占初值的比例。",
+        "difficulty": 2
+      },
+      {
+        "stem": "某食堂一月至三月的日均早餐销量分别为800、800、680份。哪一句准确呈现先后关系？",
+        "options": [
+          "Sales fell to 680 in February and then leveled off.",
+          "Sales remained at 800 throughout the three months.",
+          "Sales held steady at 800 in February before falling to 680 in March.",
+          "Sales rose from 680 to 800 between February and March."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 先把二月与一月比较，写出持平，再用 before 引出三月下降。A 把下降提前了一个月，B 忽略末值，D 把方向写反了。",
+        "difficulty": 1
+      },
+      {
+        "stem": "图中各年均已结束。请为句子选词。The number of parcels collected at the station ___ from 600 in 2021 to 950 in 2023.",
+        "options": [
+          "have risen",
+          "rose",
+          "raised",
+          "were rising"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 的 rose 是 rise 的过去式，可直接接 from 和 to。主语中心词为单数 number，A、D 的助动词不合适。raise 在此义下是及物动词，通常需要宾语。",
+        "difficulty": 1
+      },
+      {
+        "stem": "某校夜间自习座位的使用率从40%升到50%。哪句正确表达变化幅度？",
+        "options": [
+          "The occupancy rate rose by 10%.",
+          "The occupancy rate rose by 25 percentage points.",
+          "The occupancy rate rose by 50%.",
+          "The occupancy rate rose by 10 percentage points."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。两个百分数相减得到10个百分点。若用相对增幅，须用差值10除以原来的40，得到25%。B 把相对增幅错写成了百分点。",
+        "difficulty": 2
+      },
+      {
+        "stem": "图中只给出校内共享单车的日均骑行次数，末年明显上升。哪句评论既有解释力，又尊重证据范围？",
+        "options": [
+          "The rise proves that every student now prefers cycling.",
+          "The chart confirms that the university built five new bike lanes.",
+          "More convenient parking may have encouraged students to cycle between classes.",
+          "Cycling will certainly replace all campus buses next year."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 用 may have 表示一种可能，并交代停车便利怎样影响骑行选择。其余选项分别断言全体学生的偏好、具体建设事实和未来结果，均超出了图中信息。",
+        "difficulty": 2
+      },
+      {
+        "stem": "甲、乙两个站点三年的日均借车次数分别为甲120、180、220，乙200、190、210。哪句准确比较两条线？",
+        "options": [
+          "Station A started below Station B but ended slightly ahead of it.",
+          "Station A remained ahead of Station B throughout the period.",
+          "Station B fell steadily while Station A rose.",
+          "Station A overtook Station B in the second year."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。甲最初少80次，第二年仍少10次，末年多10次。乙先降后升，无法用 fell steadily 描述。按年度数据，首次观察到甲超过乙是在第三年。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写练习。某社团2022至2024年的成员人数分别为200、180、270。原句为 The club grew steadily by 270 members over three years. 找出两处数据表述错误，用一句英文写出中间的变化和最后一年的增幅。",
+        "solution": "示例为 The club’s membership fell from 200 in 2022 to 180 in 2023 before rising by 50% to 270 in 2024.\n\n第一处错误是 steadily，第二年先降了20人。第二处是 by 270，270为末值，全期净增70人。末年净增90人，90÷180＝50%。",
+        "explain": "自评共4分。指出中途下降得1分，分清净增与末值得1分，算出末年增幅50%得1分，用完整英文句子写对年份、顺序和介词得1分。",
+        "difficulty": 2
+      },
+      {
+        "stem": "大作文自评。虚构折线图展示某市博物馆每年举办的学校团体导览场次。2019至2023年依次为80、110、140、120、180。请用约150个英文单词概括趋势和关键变化，解释末年的反弹，并给博物馆一条具体建议。",
+        "solution": "The line chart shows the annual number of guided tours that a city museum offered to school groups between 2019 and 2023. The museum ran 80 tours in 2019 and added 30 tours in each of the next two years. After slipping from 140 to 120 in 2022, the total jumped by 50% to 180 in 2023, the highest figure in the five years shown.\n\nWhy might the museum have been able to offer so many more tours in the final year? It may have trained volunteers to lead small groups. With more guides available, the museum could have welcomed several classes at the same time, even on popular dates near the end of term.\n\nBefore recruiting more guides, the museum could ask teachers which dates they wanted but could not book during the school year. These replies would help staff decide when to arrange extra tours for schools.",
+        "explain": "训练自评共10分，供练习使用。对象、单位与年份准确得2分，写清总体上升、中间回落和末年反弹得2分，解释有合理机制且保留推测语气得2分，建议能回应导览安排得2分，段落衔接及用词、时态、主谓一致各检查后共得2分。复核末年增幅时用60除以120，不能把场次写成到访学校数。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e19b",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "写作",
+    "title": "静态图表的比例对比",
+    "intro": "从一张饼图或两组百分比中找出值得写的差异，分清占比、人数与百分点，写出有依据的评论。",
+    "tags": [
+      "饼图与柱状图",
+      "分母",
+      "百分点",
+      "分组比较",
+      "大作文自评"
+    ],
+    "minutes": 40,
+    "sections": [
+      {
+        "title": "看清每个百分数的分母",
+        "body": "设某校请400名学生各选一项最希望在户外阅读区看到的改善。饼图显示，增加遮阴占42%，减少噪声占28%，增设座椅占20%，改善无线网络占10%。本课调查与数字均为虚构教学素材。\n\n在草稿上补全“谁占谁的多少”。这里42%指受访学生中选择遮阴的人所占比例，不能写成阅读区有42%的面积需要遮阴。每人只选一项，四类回答互斥，合计为100%。若题目允许多选，同一人可能被重复计入，合并两类时就要知道重叠人数。"
+      },
+      {
+        "title": "例题 · 让比较带出重点",
+        "body": "先点出最大项。400×42%＝168人，虽在四项中排第一，仍不到全体的一半。可写 More students chose extra shade than any other option. 用 a majority 会误报为过半。\n\n再选一组能帮助读者理解排序的比较。遮阴比降噪高14个百分点，相对高出14÷28＝50%。若想突出共同需求，可合并遮阴和降噪，两者共占70%，即280人。座椅与网络的占比为20%和10%，一句 Twice as many students chose more seats as chose better Wi-Fi. 就能收住次要信息。"
+      },
+      {
+        "title": "把偏好转成具体建议",
+        "body": "写评论前，先想学生在阅读区会遇到什么。强光照在书页上时，有空座也可能坐不久。这能解释为什么遮阴比增加座椅更受欢迎。还可提出小范围试验，例如先给现有的一排长椅遮阴，观察同一时段学生停留的时间有无变化。\n\n只凭一轮偏好调查，不能断言学校过去几年一直忽视遮阴，也不能保证花钱搭棚后使用率一定上升。让读者看出哪些是调查结果，哪些是你的判断。"
+      },
+      {
+        "title": "原创范文 · 户外阅读区",
+        "body": "A campus survey asked 400 students to choose one improvement to an outdoor reading area. More shade was the most popular choice, selected by 42% of respondents. A quieter setting came next at 28%, fourteen percentage points behind shade. Together, these two options attracted seven out of ten votes. Extra seating accounted for 20% of the votes, twice the share for better Wi-Fi.\n\nWhy might shade matter more than an empty seat? On a sunny afternoon, light reflected from a page can make reading uncomfortable. A student may leave after a few minutes even when several benches are free. Adding more benches in the same sunny spot would do little to help.\n\nThe university could start by putting a temporary canopy over one row of benches. By comparing how long students stay there and at nearby uncovered benches on similar afternoons, staff could judge whether a larger investment would be worthwhile."
+      },
+      {
+        "title": "拆解范文 · 为什么合并前两项",
+        "body": "第一段把前两项合写成每十票有七票，用一句话交代学生对现有阅读环境的关注。第二段只展开遮阴这一项，用“明明有空座，学生为何仍会离开”的场景解释排名。写自己的文章时，先决定评论要回答哪个问题，再回到首段检查有没有提供读者需要的对比。"
+      },
+      {
+        "title": "易错点 · 两组并排时先还原人数",
+        "body": "假设甲组有100人，60%选遮阴，乙组有200人，45%选遮阴。甲占比高15个百分点，实际人数却是60比90。合并后共有150人选择遮阴，占300人的50%。把60%和45%直接平均会得到52.5%，这样算忽略了组别人数差异。\n\n两组若代表同一年的不同年级，应写 The share was higher in Group A. 写 rose from 45% to 60% 就把人群差异写成了时间变化。读到 respectively 时，逐一对齐前面的组名与后面的数字，防止顺序颠倒。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "某项占42%，在四个选项中居首，如何准确表达？",
+        "back": "It was the most popular option, chosen by 42% of respondents. 用 a majority 通常要求超过一半。"
+      },
+      {
+        "front": "A占42%，B占28%。A比B高多少个百分点，相对高多少？",
+        "back": "高14个百分点，或相对高50%。前者直接相减，后者还要除以B的28%。"
+      },
+      {
+        "front": "怎样用 account for 说“网络改善占选票的10%”？",
+        "back": "Better Wi-Fi accounted for 10% of the votes. 主语写选项，of 后写总量。"
+      },
+      {
+        "front": "两组样本大小不一，如何求合并占比？",
+        "back": "各组人数乘本组占比，还原选中人数。把各组选中人数相加，再除以各组总人数之和。"
+      },
+      {
+        "front": "多选调查中，能直接相加两个选项的比例求至少选一项的比例吗？",
+        "back": "只有确认两项没有重叠时才可直接相加。若有重叠，须在相加后扣去同时选择两项的比例。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "某校让学生在四种活动中单选一项，徒步、游泳、球类、瑜伽的得票率分别为38%、30%、20%、12%。哪句结论最准确？",
+        "options": [
+          "A majority of students chose hiking.",
+          "Swimming was the least popular activity.",
+          "Hiking attracted the largest share of votes.",
+          "Hiking received more votes than all other activities combined."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 准确说明徒步的38%排第一。其余三项合计62%，所以徒步既没有过半，也没有超过其他项目之和。得票率最低的是瑜伽。",
+        "difficulty": 1
+      },
+      {
+        "stem": "某次单选调查中，阅读纸质书和听有声书的学生分别占36%和24%。前者比后者高多少个百分点？",
+        "options": [
+          "12个百分点",
+          "33个百分点",
+          "50个百分点",
+          "60个百分点"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。36减24得到12个百分点。若改问纸质书的占比相对有声书高出百分之几，则用12除以24得50%。两种问法使用的单位不同。",
+        "difficulty": 1
+      },
+      {
+        "stem": "某书店全年销售额中，童书占30%，旅行书占10%。哪句英语同时写对了比较对象和倍数？",
+        "options": [
+          "Travel books brought in three times as much revenue as children’s books.",
+          "The store sold three times as many copies of children’s books as travel books.",
+          "Children’s books accounted for three percentage points more revenue than travel books.",
+          "Revenue from children’s books was three times that from travel books."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。两项的分母都是全年总销售额，30÷10＝3。单价可能不同，无法像 B 那样推断册数。两项之差为20个百分点。",
+        "difficulty": 2
+      },
+      {
+        "stem": "图中甲班有50人，乙班有80人。分别有60%和45%的同学首选小组讨论。哪个判断成立？",
+        "options": [
+          "甲班选择人数比乙班多15人。",
+          "乙班选择人数比甲班多6人。",
+          "两班选择人数相同。",
+          "两班合计有52.5%的同学选择小组讨论。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。甲班有50×60%＝30人，乙班有80×45%＝36人。合计66人，占130人的约50.8%。D 直接平均了两组百分数。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在同一次调查中，大一、大二、大三学生中选择骑车通勤的比例依次为25%、35%、40%。哪句正确使用了 respectively？",
+        "options": [
+          "The shares for first-, second- and third-year students were 25%, 35% and 40%, respectively.",
+          "The shares for third-, second- and first-year students were 25%, 35% and 40%, respectively.",
+          "The shares for first-, third- and second-year students were 25%, 35% and 40%, respectively.",
+          "The shares for first-, second- and third-year students were 40%, 35% and 25%, respectively."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 中三个年级与三个比例按顺序逐一对应。B 和 D 颠倒了大一与大三的对应关系，C 则调换了大二与大三。",
+        "difficulty": 1
+      },
+      {
+        "stem": "一项允许多选的调查中，55%的人用词典软件，40%的人用背词软件，20%的人两种都用。使用其中至少一种软件的受访者占多少？",
+        "options": [
+          "95%",
+          "35%",
+          "75%",
+          "60%"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。直接相加得95%，其中同时使用两种软件的人算了两遍。扣掉重复的20个百分点，得到75%。也可算成只用词典的35%、只用背词软件的20%与两者都用的20%之和。",
+        "difficulty": 2
+      },
+      {
+        "stem": "某年同一月份，校内住宿生中有65%常在食堂吃午餐，校外住宿生中该比例为40%。图中没有往年数据。哪句最严谨？",
+        "options": [
+          "The share rose from 40% to 65% in one month.",
+          "The share was 25 percentage points higher among students living on campus.",
+          "Moving onto campus made students eat at the canteen more often.",
+          "Exactly 25 more students living on campus ate at the canteen."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 描述同一时期两组占比的差异。A 凭空加入了时间先后，C 将观察到的差异解释为确定的因果关系，D 在未知两组人数时推断人数之差。",
+        "difficulty": 2
+      },
+      {
+        "stem": "某调查只公布按整百分数四舍五入后的单选比例，三类结果依次为34%、33%、34%。写作时怎样处理合计101%的情况最稳妥？",
+        "options": [
+          "把最后一项改为33%，使合计为100%。",
+          "断言至少1%的受访者选择了两项。",
+          "认定第一项获得了严格多于第三项的票数。",
+          "按公布数据说三项各占约三分之一，合计偏差可由舍入造成。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。比如实际占比33.6%、32.8%、33.6%合计100%，分别四舍五入后就显示为34%、33%、34%。不能擅改数字，也无法据此确定两个34%的真实大小关系。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写练习。2024年一项调查中，120名本科生有45%偏好电子书，80名研究生中该比例为60%。原句为 The proportion rose from 45% to 60%, so more graduate students preferred e-books. 请写两句英文，比较占比与实际人数。",
+        "solution": "The share of students who preferred e-books was 15 percentage points higher among graduate students than among undergraduates. In absolute numbers, however, 54 undergraduates preferred e-books, compared with 48 graduate students.\n\n本科生为120×45%＝54人，研究生为80×60%＝48人。两组调查时间相同，不能用 rose 描写先后变化。",
+        "explain": "自评共4分。正确表述同期组间比较得1分，写准15个百分点及方向得1分，算对两组人数得1分，明确指出人数排序相反且英文表达完整得1分。",
+        "difficulty": 2
+      },
+      {
+        "stem": "大作文自评。虚构分组柱状图展示某大学300名大一学生与200名毕业年级学生到图书馆的首要目的，每人只选一项。按“独自学习、小组协作、借书”的顺序，大一学生为40%、35%、25%，毕业年级学生为50%、20%、30%。请用约150个英文单词比较两组，至少写一处人数与占比的对照，解释一项差异，并提出空间安排建议。",
+        "solution": "A survey asked 300 first-year students and 200 final-year students why they visited the university library. Each chose one main reason. Studying alone ranked first in both groups, at 40% and 50% respectively. Yet more first-year students chose this option in absolute terms (120 compared with 100) because their group was larger. Group work showed the widest gap, attracting 35% of first-year students and 20% of final-year students. The remaining 25% and 30% visited mainly to borrow books.\n\nOne possible explanation is that students in their first year often need a place to meet new classmates for shared assignments. Those in their final year may spend more time working independently on individual projects.\n\nThe library could set aside a quiet floor for individual study and provide rooms that groups can reserve. Keeping these rooms away from silent areas would let students discuss their work without disturbing nearby readers.",
+        "explain": "训练自评共10分，供练习使用。交代两组人数、调查对象和单选口径得2分，找出共同首位与小组协作相差15个百分点得2分，算对独自学习的120人和100人并说明人数与比例排序相反得2分，提出有依据的可能解释及具体建议各得1分，分组与数字对应准确、段落连贯各得1分。也可换用其他合理解释和建议。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

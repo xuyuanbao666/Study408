@@ -1,0 +1,536 @@
+[
+  {
+    "id": "e06a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "城市更新中的去留问题",
+    "intro": "从滨河公园的一份问卷入手，追踪调查对象如何变化，分清受益情况和搬迁原因各需要什么证据。",
+    "tags": [
+      "城市更新",
+      "细节定位",
+      "让步转折",
+      "作者态度",
+      "推理判断"
+    ],
+    "minutes": 30,
+    "passage": "When the council in Millhaven turned a row of warehouses into a riverside park, it promised to give the people of East Bank somewhere to spend a Sunday afternoon. A year after the opening, officials had encouraging news. Nearly three quarters of the households surveyed in East Bank used the park at least once a month. It seemed a pity to spoil the celebration by asking a question about the mailing list.\n\nThe list had been drawn up the week before the survey. Anyone who had moved out of East Bank since the park was announced had, quite properly, been left off a register of current residents. But the promise had been made to people living there at the time of the announcement. The two groups overlapped considerably. They were hardly interchangeable.\n\nConsider a tenant whose lease expired while the paths were being laid. Faced with a steep rent increase, she took a flat two bus rides away. Her old flat went to a couple attracted by the prospect of a morning run beside the river. In the survey, their enthusiasm would be recorded in precisely the place where her absence ought to have raised a question.\n\nIt would be rash to charge the park with every departure. Rents had been climbing across Millhaven, and some tenants would have moved anyway. Yet the difficulty of establishing why people left scarcely excuses a failure to find out where they went. One can ask former residents how often they visit the river without first settling what drove them away.\n\nFor its next project the council could invite a sample of households to stay in touch from the day plans are published. Following them would cost more than sending letters to a fresh set of addresses each year. Keep the annual survey, by all means. It tells the parks department whom it serves today. Give the people who heard the original promise a chance to say whether it was kept.",
+    "glossary": [
+      {
+        "word": "council",
+        "meaning": "n. 地方议会，市政当局"
+      },
+      {
+        "word": "warehouse",
+        "meaning": "n. 仓库"
+      },
+      {
+        "word": "household",
+        "meaning": "n. 家庭，住户（以户为单位）"
+      },
+      {
+        "word": "mailing list",
+        "meaning": "n. 邮寄名单"
+      },
+      {
+        "word": "draw up",
+        "meaning": "v. 拟定，编制"
+      },
+      {
+        "word": "register",
+        "meaning": "n. 登记册，名册"
+      },
+      {
+        "word": "overlap",
+        "meaning": "v. 部分重合"
+      },
+      {
+        "word": "interchangeable",
+        "meaning": "adj. 可以互换的"
+      },
+      {
+        "word": "tenant",
+        "meaning": "n. 租户"
+      },
+      {
+        "word": "lease",
+        "meaning": "n. 租约"
+      },
+      {
+        "word": "expire",
+        "meaning": "v. 到期，失效"
+      },
+      {
+        "word": "prospect",
+        "meaning": "n. 可能性，前景"
+      },
+      {
+        "word": "rash",
+        "meaning": "adj. 轻率的，草率的"
+      },
+      {
+        "word": "charge A with B",
+        "meaning": "把 B 归咎于 A，指责 A 应对 B 负责"
+      },
+      {
+        "word": "departure",
+        "meaning": "n. 离开，文中指迁出"
+      },
+      {
+        "word": "scarcely",
+        "meaning": "adv. 几乎不，很难说"
+      },
+      {
+        "word": "sample",
+        "meaning": "n. 样本，抽取的一部分对象"
+      },
+      {
+        "word": "by all means",
+        "meaning": "当然可以，尽管去做"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先给承诺和问卷各画一条时间线",
+        "body": "这篇原创评论把场景设在虚构的米尔黑文市。首段先写市政当局承诺给东岸居民一个周日休闲的去处，公园开放一年后，官员拿出月使用率。读到这里先记下两个问题。承诺作出时，谁住在东岸？寄问卷时，谁还住在东岸？\n\n第二段的 since the park was announced 标出迁出的起点，the week before the survey 指向名册编制的时间。两组人部分重合。后来搬入者能被问到，一部分当初听到承诺的人却已经离开。"
+      },
+      {
+        "title": "例题 · 给比例补上分母",
+        "body": "判断这句话能否从第一段推出。“当初听到承诺的住户中，近四分之三每月至少去一次公园。”\n\n第一步，圈出 nearly three quarters 后的 of 短语。分母是 the households surveyed in East Bank，即东岸受访住户。第二步，回到第二段查名单，现住户名册排除了已迁出者。第三步，对照题干，发现它把分母换成了项目公布时的住户。因此该说法证据不足。比例本身可以抄得很准，错处常藏在比例后面的名词里。"
+      },
+      {
+        "title": "用同一套房串起两户人",
+        "body": "第三段以 Consider 开头，请读者设想一位租客的经历。旧租约到期，租金上涨，她搬到要坐两趟公交车的地方。新住户看中河边晨跑的机会，接手了原来的公寓。\n\n读末句时给 their 和 her 各画一条箭头。前者指新住户夫妇，后者指迁走的租客。地址没变，回答问题的人已经变了。这个例子说明问卷会漏掉谁，无法告诉我们全市有多少人因涨租搬家。"
+      },
+      {
+        "title": "拆开让步句中的两层否定",
+        "body": "第四段先用 rash 警告读者别把每一次迁出都归咎于公园。遇到 Yet，先提取主干 the difficulty ... scarcely excuses a failure ...，即“有困难也很难成为不去做某事的理由”。\n\n再把 why 和 where 放回去。查明搬迁原因有难度，追踪搬去了哪里仍可进行。后一句把追踪的用途说得更具体，访问老住户就能了解他们现在还去不去河边。"
+      },
+      {
+        "title": "易错点 · 分清作者赞成保留什么",
+        "body": "开头的 pity 带有反讽，作者偏偏要追问会扫兴的名单问题。结尾的 by all means 则是真心赞同保留年度调查，紧接着就交代了它的用途。判断语气时，看下文究竟给出了支持理由，还是揭开了问题。\n\n末段的两种调查各答一问。年度问卷看公园如今服务谁，跟踪原住户看承诺兑现得怎样。只抓一端的标题很容易漏掉全文的重点。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "读到“近四分之三”这类比例，先圈什么？",
+        "back": "先圈 of 后的对象及限定语，再核对抽样时间。本文分母是调查时在东岸受访的住户。"
+      },
+      {
+        "front": "had been drawn up 表示什么时间关系？",
+        "back": "过去完成时的被动语态。以调查为过去的参照点，名单在此前已经编好。"
+      },
+      {
+        "front": "They were hardly interchangeable. 怎样译？",
+        "back": "这两组人很难视为可以互相替代。hardly 带否定意味。"
+      },
+      {
+        "front": "some tenants would have moved anyway 暗含什么条件？",
+        "back": "即便没有这个公园项目，有些租户也会搬走。anyway 在这里意为“无论如何都”。"
+      },
+      {
+        "front": "scarcely excuses a failure to do sth. 怎样译得顺？",
+        "back": "很难成为不做某事的理由。先处理 scarcely 的否定，再处理 failure to do 表示的“没有做”。"
+      },
+      {
+        "front": "by all means 和 by no means 的语气各是什么？",
+        "back": "前者表示“当然可以，尽管做”，后者表示“绝不，决不”。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What did the council’s survey establish about the park?",
+        "options": [
+          "It attracted most of its visitors on Sunday afternoons.",
+          "It served a similar share of old and new residents.",
+          "It was used at least monthly by most households surveyed in East Bank.",
+          "It drew nearly three quarters of its visitors from East Bank."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "第1段依据句 “Nearly three quarters of the households surveyed in East Bank used the park at least once a month.” C 正确。近四分之三属于多数，at least monthly 对应每月至少一次。D 把“受访住户中有多少使用公园”倒置为“公园访客中有多少来自东岸”。A 把承诺中的周日下午当成了实际客流高峰。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author mention spoiling the celebration in Paragraph 1?",
+        "options": [
+          "To hint that the good news deserves closer examination.",
+          "To suggest that the opening should have been postponed.",
+          "To express regret over the timing of the survey.",
+          "To accuse officials of excluding critics from an event."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "第1段依据句 “It seemed a pity to spoil the celebration by asking a question about the mailing list.” A 正确。作者说追问名单会扫兴，下一段却立刻追问名单的编制方式，借这一反差引出质疑。D 把修辞性的庆祝写成了有意排斥批评者的活动，文中没有这个情节。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What does “quite properly” in Paragraph 2 imply about the omission of former residents?",
+        "options": [
+          "It protected respondents from unwanted contact.",
+          "It made the annual figures comparable over time.",
+          "It showed that the original promise had expired.",
+          "It followed naturally from the stated purpose of the register."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "第2段依据句 “Anyone who had moved out of East Bank since the park was announced had, quite properly, been left off a register of current residents.” D 正确。名册登记的是现住户，迁走的人自然不在其列。问题出在用这份名册检验旧承诺的做法上。B 提到跨年可比性，原句没有讨论这一点。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What does the example of the rented flat in Paragraph 3 illustrate?",
+        "options": [
+          "A change of tenants can reduce the cost of a survey.",
+          "An unchanged address can conceal a change in whose experience is reported.",
+          "A preference for exercise can explain a rise in local rents.",
+          "A longer journey can discourage a former tenant from visiting the park."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "第3段依据句 “In the survey, their enthusiasm would be recorded in precisely the place where her absence ought to have raised a question.” B 正确。原租户搬走，问卷记录的是住进同一套房的新住户的热情。D 看似符合常理，文中却没有交代原租户后来是否减少了来访。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which claim would the author consider premature?",
+        "options": [
+          "The park caused every move out of East Bank after the announcement.",
+          "Some tenants might have left even without the park.",
+          "Rent increases extended beyond East Bank.",
+          "The council could learn about former residents’ visits."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "第4段依据句 “It would be rash to charge the park with every departure.” A 正确。premature 在题中指证据尚不足便下结论，呼应 rash。全市租金都在涨，作者保留了其他搬迁原因。B 恰好是作者主动提出的可能性。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The word “settling” in Paragraph 4 most nearly means",
+        "options": [
+          "paying for",
+          "adjusting to",
+          "determining",
+          "accepting"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "第4段依据句 “One can ask former residents how often they visit the river without first settling what drove them away.” C 正确。settling 后接“什么促使他们离开”这一待解问题，前文 establishing why people left 也给出近义表达。A 适合 settle a bill 一类搭配，D 会把原因写成已知事实。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which procedure best follows the author’s advice for a future park project?",
+        "options": [
+          "Survey only households that remain near the park throughout construction.",
+          "Interview visitors each year about where they lived before the opening.",
+          "Send questionnaires to the same buildings each year, whoever lives there.",
+          "Recruit households when plans appear and follow them alongside the annual survey."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "第5段依据句 “For its next project the council could invite a sample of households to stay in touch from the day plans are published.” D 正确。另见 “Keep the annual survey, by all means.” 跟踪从计划公布时开始，年度调查同时保留。C 只固定楼址，第三段的换租问题依然存在。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which title best captures the author’s central concern?",
+        "options": [
+          "How a New Park Set Off a Citywide Rise in Rents",
+          "Who Counts When a City Checks a Promise?",
+          "Why Former Residents Prefer Other Sunday Activities",
+          "Can a Parks Department Afford an Annual Survey?"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "第5段依据句 “Give the people who heard the original promise a chance to say whether it was kept.” B 正确。开头问名单，结尾让当初听到承诺的人发声，贯穿全文的是评估时把谁算进去。A 断言公园引起全市涨租，超出第四段证据。D 放大了仅用于说明跟踪成本的一处细节。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将第4段这句话译成中文，注意 why、where 和 scarcely 的作用。Yet the difficulty of establishing why people left scarcely excuses a failure to find out where they went.",
+        "solution": "然而，即使很难查明人们为什么搬走，也很难以此为由，连他们搬去了哪里都不去了解。",
+        "explain": "依据句即题干原句，共4分。译出 Yet 的转折得1分，准确区分搬迁原因与去向得1分，scarcely excuses 译成“很难成为理由”得1分，a failure to find out 译出“没有去查明”得1分。若把 scarcely 只理解为“很少调查”，会把作者的评价错译为调查频次。",
+        "difficulty": 3
+      },
+      {
+        "stem": "请用中文提出一条能补充年度问卷的访问问题，说明应向谁提问，以及所得答案为何还不足以证明公园导致了搬迁。",
+        "solution": "联系项目公布时住在东岸、后来迁出的住户，询问“过去一个月，您去过这座滨河公园几次？”这样能了解迁出者现在是否仍使用公园。访问次数无法说明他们为什么搬走，全市租金上涨等因素也可能影响搬迁。",
+        "explain": "第4段依据句 “One can ask former residents how often they visit the river without first settling what drove them away.” 共4分。找对迁出者、提出可回答的使用频次问题、区分使用与搬迁原因、给出一种其他可能原因各1分。只询问现住户仍会漏掉已迁出的群体。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e06b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "学术评价中的隐形贡献",
+    "intro": "从论文里消失的一张图读出研究者的贡献，辨别作者怎样权衡分类表、自述和有证据的个案。",
+    "tags": [
+      "学术评价",
+      "例证作用",
+      "词义辨析",
+      "观点归属",
+      "主旨判断"
+    ],
+    "minutes": 30,
+    "passage": "At a meeting to fill a research post, a committee came across an unusual entry on a candidate’s list of publications. Under the title of a paper bearing twelve names, she had written, “I persuaded the team to leave out Figure 4.” One member of the committee wondered whether the candidate had much else to offer. Another asked to see the missing figure.\n\nThe graph showed a striking improvement in the performance of a new material. The candidate had noticed that the old material had been tested on one instrument and the new one on its replacement. When both materials were tested on the same equipment, the advantage all but disappeared. The paper that eventually appeared made a modest claim about durability. A reader of the published article could hardly have guessed how much work had gone into keeping it modest.\n\nUniversities increasingly ask applicants to describe their part in joint work. The request sounds straightforward until one tries to answer it. “Analysed data” would cover what the candidate did. It would also cover the work of a colleague who ran a routine calculation. A longer list of categories might distinguish between the two today. Tomorrow a researcher will do something equally valuable that falls between the boxes.\n\nThere is a temptation to give applicants a page on which to tell the story in their own words. That would give a gifted storyteller quite an advantage. It would also leave a panel with a hundred small autobiographies to read and few practical means of checking them.\n\nA narrower invitation might be more useful. Ask each applicant to identify one decision that altered the course of a project and to supply a piece of evidence, perhaps an early draft or a note from a collaborator. A single episode can bear only so much weight in an appointment. But it can give an interviewer a question worth asking. In the case of Figure 4, I should like to know what first made the candidate suspicious.",
+    "glossary": [
+      {
+        "word": "fill a post",
+        "meaning": "填补职位空缺，招聘人选"
+      },
+      {
+        "word": "entry",
+        "meaning": "n. 条目，记录"
+      },
+      {
+        "word": "bear",
+        "meaning": "v. 带有，载有；承受，承担"
+      },
+      {
+        "word": "leave out",
+        "meaning": "v. 省去，删去"
+      },
+      {
+        "word": "striking",
+        "meaning": "adj. 显著的，引人注目的"
+      },
+      {
+        "word": "instrument",
+        "meaning": "n. 仪器"
+      },
+      {
+        "word": "replacement",
+        "meaning": "n. 替代物，此处指新换的仪器"
+      },
+      {
+        "word": "all but",
+        "meaning": "adv. 几乎，差不多"
+      },
+      {
+        "word": "modest",
+        "meaning": "adj. 有限的，保守的"
+      },
+      {
+        "word": "durability",
+        "meaning": "n. 耐用性"
+      },
+      {
+        "word": "straightforward",
+        "meaning": "adj. 简单明了的"
+      },
+      {
+        "word": "routine",
+        "meaning": "adj. 常规的，例行的"
+      },
+      {
+        "word": "category",
+        "meaning": "n. 类别"
+      },
+      {
+        "word": "panel",
+        "meaning": "n. 评审小组"
+      },
+      {
+        "word": "means",
+        "meaning": "n. 手段，方法"
+      },
+      {
+        "word": "collaborator",
+        "meaning": "n. 合作者"
+      },
+      {
+        "word": "episode",
+        "meaning": "n. 一段经历，片段"
+      },
+      {
+        "word": "appointment",
+        "meaning": "n. 任用，聘任"
+      }
+    ],
+    "sections": [
+      {
+        "title": "读开场时先标明谁在说话",
+        "body": "这篇原创评论以一次虚构的招聘讨论开场。一位应聘者给十二人署名的论文加了说明，说自己劝团队删掉了图4。第一位委员怀疑她还能拿出什么成绩，另一位委员想看看被删的图。看到 One member 和 Another，先把两种反应分开记。\n\n作者到末句才亲口提出想问的问题。回看首段，第二位委员与作者都想追究删图的缘由。首位委员的怀疑起到制造悬念的作用，不能直接当成作者结论。"
+      },
+      {
+        "title": "例题 · 为什么删图也算贡献",
+        "body": "试判断“删图让新材料失去了原有优势”是否准确。先按事件顺序还原第二段。原图显示性能有明显改善，接着应聘者发现两种材料用的仪器不同。改用同一设备复测后，原先看到的优势几乎消失，文章最终对耐用性只作了有限的断言。\n\n题干把“复测时观察到差异变小”写成“删图造成性能变化”，因果关系错位。删图的价值在于避免把尚未得到公平比较支持的优势写进论文。原文也没有断定哪台仪器出了故障。"
+      },
+      {
+        "title": "从两个 modest 看懂作者评价",
+        "body": "第二段结尾，a modest claim 中的 modest 修饰结论，表示措辞克制、主张有限。下一句的 keeping it modest 呼应前面的 a modest claim，译成“让论文在下结论时保持克制”更自然。\n\n抓住 how much work 与 modest 的反差。发表出来的结论看上去很普通，读者却难以从成稿猜到背后投入了多少核查工作。这处反差把材料实验的故事引向第三段的评价难题。"
+      },
+      {
+        "title": "按办法、好处、遗漏来读中间两段",
+        "body": "第三段讨论分类表。“分析数据”既能描述发现比较条件有问题，也能描述完成例行计算。增加类别或许能区分眼前这两项工作，下一项有价值的贡献仍可能无处填写。today 和 Tomorrow 形成对照，注意作者给改良办法留了多少余地。\n\n第四段换成自由自述。它给人讲清细节的空间，也可能使擅长讲故事的人占优。评审还得读大量材料，且缺少核实手段。这几条批评各有对象，做题时别和分类表的局限混在一起。"
+      },
+      {
+        "title": "易错点 · 给末段建议划定用途",
+        "body": "末段让应聘者选一个改变项目走向的决定，附上初稿或合作者的说明。only so much weight 表示分量有限，后面的 But 引出它最有把握的用途，即帮面试官找到值得追问的问题。\n\n若选项把“一次经历能帮助提问”改成“凭一次经历就能决定聘用”，即使 decision、evidence 等原词都在，也要排除。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "a paper bearing twelve names 如何理解？",
+        "back": "一篇有十二人署名的论文。bearing 引出的短语修饰 paper，相当于 that bears twelve names。"
+      },
+      {
+        "front": "The advantage all but disappeared. 怎样译？",
+        "back": "这种优势几乎消失了。all but 后接动词时，这里表示 almost，仍留有一丝余地。"
+      },
+      {
+        "front": "keep it modest 在本文中表达什么？",
+        "back": "让论文在下结论时保持克制。keep 后接宾语和形容词，modest 描述要保持的状态。"
+      },
+      {
+        "front": "falls between the boxes 在分类表语境中是什么意思？",
+        "back": "落在现有类别之间，找不到合适的选项来准确描述。boxes 指表格中供人勾选的类别。"
+      },
+      {
+        "front": "few practical means of checking them 应怎样断句？",
+        "back": "few practical means 指“几乎没有切实可行的办法”。means 表示“方法”时单复数同形，这里是复数。of checking them 说明办法的用途，them 指前面那些个人自述。"
+      },
+      {
+        "front": "can bear only so much weight 怎样理解？",
+        "back": "能承担的分量有限。本文意为单个事例在聘任决定中只能占有限的比重。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What made the candidate’s publication entry unusual?",
+        "options": [
+          "It listed a paper that the committee had rejected.",
+          "It presented the removal of a figure as a personal contribution.",
+          "It gave the names of everyone who had tested the material.",
+          "It challenged the order in which the authors were listed."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "第1段依据句 “I persuaded the team to leave out Figure 4.” B 正确。应聘者特地将自己说服团队删图写入成果清单。C 把论文有十二人署名误解成她另列了一份实验人员名单，D 则凭空加入了署名顺序争议。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which feature of the original tests made the apparent improvement questionable?",
+        "options": [
+          "The team had omitted an earlier durability test.",
+          "Both materials had been tested on a faulty instrument.",
+          "The graph covered only the first half of the study.",
+          "The equipment used for one material differed from that used for the other."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "第2段依据句 “The candidate had noticed that the old material had been tested on one instrument and the new one on its replacement.” D 正确。its replacement 指替换原仪器的另一台设备。B 同时误读了仪器数量和质量，原文只说设备不同，未说设备损坏。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The phrase “all but disappeared” in Paragraph 2 suggests that the advantage",
+        "options": [
+          "was barely detectable in the new comparison.",
+          "could be seen in every test except one.",
+          "grew more obvious with repeated testing.",
+          "was left out of the graph by mistake."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "第2段依据句 “When both materials were tested on the same equipment, the advantage all but disappeared.” A 正确。all but 在此修饰 disappeared，表示几乎消失，barely detectable 也表示几乎察觉不到。B 把 all but 当成“除一个外全部”，这里并没有接数量。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is the point of the final sentence of Paragraph 2?",
+        "options": [
+          "Technical papers should describe every stage of a study.",
+          "Readers are likely to underestimate the strength of new materials.",
+          "A cautious conclusion can hide the effort needed to reach it.",
+          "The committee lacked the expertise to assess a durability claim."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "第2段依据句 “A reader of the published article could hardly have guessed how much work had gone into keeping it modest.” C 正确。hardly have guessed 写读者看不见的部分，how much work 写投入，modest 写结论的限度。A 将这种观察扩大成了论文必须记录所有步骤的规范。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why is the colleague who performed a routine calculation mentioned?",
+        "options": [
+          "To show why data analysis should be assigned to specialists.",
+          "To suggest that the candidate relied on a colleague’s discovery.",
+          "To question whether the colleague deserved to be an author.",
+          "To show how a single label can cover different kinds of judgment."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "第3段依据句 「“Analysed data” would cover what the candidate did. It would also cover the work of a colleague who ran a routine calculation.」 D 正确。两个 cover 共用同一标签，发现比较条件有问题和执行常规计算都能填入该项。C 讨论署名资格，偏离了如何描述贡献这一段落主题。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What reservation does the author have about adding more categories?",
+        "options": [
+          "The existing list already describes routine tasks in excessive detail.",
+          "Later contributions may still escape the revised classification.",
+          "Applicants may refuse to choose among several relevant categories.",
+          "Committees may treat newly added categories as more prestigious."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "第3段依据句 “Tomorrow a researcher will do something equally valuable that falls between the boxes.” B 正确。falls between the boxes 指无法准确归类。前一句承认细化分类可能解决眼前的问题，作者担心的是将来仍有遗漏。A 的“已经过细”没有原文支持。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What risk does the author see in a page of unrestricted personal narrative?",
+        "options": [
+          "Applicants might disclose the names of confidential reviewers.",
+          "Committees might give too much credit to routine calculations.",
+          "Skill in telling a story might influence the assessment of research.",
+          "Applicants might be unable to describe joint projects within a page."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "第4段依据句 “That would give a gifted storyteller quite an advantage.” C 正确。That 回指让应聘者自由讲述自己经历的做法。作者担心叙事能力左右评价，另提到评委阅读与核验的负担。D 将评委负担改成了应聘者篇幅不够。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which use of a documented episode best fits the author’s proposal?",
+        "options": [
+          "Developing a focused interview question about the applicant’s reasoning.",
+          "Ranking applicants by the number of decisions their teams adopted.",
+          "Asking collaborators to make the final choice between candidates.",
+          "Inferring an applicant’s overall ability from one well-supported account."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "第5段依据句 “But it can give an interviewer a question worth asking.” A 正确。末句示范了有针对性的追问，即什么迹象最先引起了应聘者的怀疑。D 虽然保留了证据要求，却忽略了前一句中 only so much weight 对单个事例分量的限制。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将第2段这句话译成中文，注意 could hardly have guessed 和 keeping it modest。A reader of the published article could hardly have guessed how much work had gone into keeping it modest.",
+        "solution": "读者读到发表出来的论文时，恐怕很难想到，为了让论文的结论如此克制，研究人员付出了多少努力。",
+        "explain": "依据句即题干原句，共4分。交代读者面对的是已发表的论文得1分，译出“很难想到”得1分，把 how much work had gone into 译出“为此投入了多少工作”得1分，将 modest 译成结论克制或审慎得1分。将 modest 译为“研究人员谦虚”会改变修饰对象。",
+        "difficulty": 3
+      },
+      {
+        "stem": "请用中文为图4的案例设计一项可核查的应聘材料和一个面试追问，并说明为什么不能据此直接作出录用决定。",
+        "solution": "可提交带有本人修改批注的论文初稿，标出原图4及建议统一测试设备的意见。面试时追问“你最先从哪一处记录发现两种材料使用了不同仪器？”这能帮助了解应聘者判断证据的过程，但单次经历只体现部分能力，还需结合其他工作表现。",
+        "explain": "第5段依据句 “Ask each applicant to identify one decision that altered the course of a project and to supply a piece of evidence, perhaps an early draft or a note from a collaborator.” 另见 “A single episode can bear only so much weight in an appointment.” 共4分。提出可核查的材料、材料能反映本人决策、追问判断过程、说明个案局限各1分。也可用合作者的说明作证，无须假设初稿已经留存。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

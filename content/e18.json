@@ -1,0 +1,221 @@
+[
+  {
+    "id": "e18a",
+    "subject": "en",
+    "track": ["1"],
+    "group": "写作",
+    "title": "图画细节与寓意提炼",
+    "intro": "从人物动作、画面反差和题注中找证据，写出简洁的英文描述，再把寓意收束成一句能论证的观点。",
+    "tags": ["图画描述", "对比关系", "寓意提炼", "审题"],
+    "minutes": 28,
+    "sections": [
+      {
+        "title": "先把图分成可见事实与个人判断",
+        "body": "看图时在草稿上分两列。左列写旁人也能指认的东西，如谁在做什么、同一物件前后有何变化、标牌上写了什么。右列才写你猜测的原因和态度。图上一个人低头看手机，能确定的是动作。他可能在查路，也可能在打游戏，单凭这个动作无法给他贴上冷漠的标签。\n\n再读写作指令。若要求描述、解释寓意并评论，草稿上就给这三件事各留一个位置。题注可帮你选择细节，照译题注仍欠一层解释。"
+      },
+      {
+        "title": "例题 · 两张餐桌为什么不同",
+        "body": "自拟双幅画。左图一名男生坐在空盘前，手机显示已收藏八十份菜谱。右图一名女生照着一张菜谱尝锅里的汤。两幅画共用题注“晚饭吃什么？”\n\n先找共同点，两人手里都有做饭的方法。再找差异，一人停在收藏这一步，另一人已下锅试味。题注问的是晚饭，把空盘和锅里的汤连在了一起。衣着、桌子颜色可以省去，空盘却要留下，它让读者看出收藏数量和眼前结果的反差。"
+      },
+      {
+        "title": "用两句英文还原关系",
+        "body": "On the left, a student sits before an empty plate, and his phone shows that he has saved eighty recipes. On the right, another student is tasting soup as she follows a single recipe.\n\n一般现在时可以交代画面状态，现在进行时适合突出正在发生的动作。若图中人物性别不明，也可写成 A student with eighty recipes saved on a phone sits before an empty plate, while another tastes soup from a pot. 这里 while 引出对照，两边的主干都是人物加动作。\n\n写完遮住中文图意。只读英文能否画出一边空着盘子、另一边有人试汤的场景？若只剩 Two students have different habits.，就需要把动作补回来。"
+      },
+      {
+        "title": "从图中物件走到可讨论的观点",
+        "body": "把菜谱换成信息，把试味换成尝试和调整，把晚饭换成实际成果。先用中文串起因果，收藏方便以后查找，动手才会暴露火候或调味的问题。再写成英文判断。The contrast suggests that collecting advice can feel like progress even before we have tried to use it.\n\n这句话解释了空盘为何值得注意。下文就能追问，为什么收藏让人产生进步感？怎样让资料真正派上用场？如果换个题目也能原样套上“成功需要努力”，说明观点还可以更具体。"
+      },
+      {
+        "title": "易错点 · 别替作者补剧情",
+        "body": "图中没有交代第一位学生昨天做了什么，也没有证明第二位学生厨艺更好。写 never cooks 或 is an excellent cook 都超出了画面。评价时可用 suggests、may 或 can 留出合理余地。\n\n最后做一次反向检查。若删掉“八十份”和“一张”的数量差异，你的观点是否还同样贴切？若删掉空盘，判断依据又少了什么？能说清这些，才算找到了支撑寓意的细节。"
+      }
+    ],
+    "cards": [
+      {"front": "图画描述和寓意判断的分界在哪里？", "back": "描述写能指认的人物、动作和文字。寓意解释这些细节合起来说明了什么。"},
+      {"front": "双幅对比图怎样选取细节？", "back": "先找共同任务，再找动作或结果的差异。保留能解释这组差异的物件和题注。"},
+      {"front": "怎样用 while 在一句中对照两人的动作？", "back": "One student saves recipes, while the other tastes the soup. 两个分句各有主语和谓语。"},
+      {"front": "怎样写出有分寸的寓意判断？", "back": "用 The contrast suggests that ... 引出可由画面支持的判断。避免把一次动作写成永久习惯。"},
+      {"front": "如何检查一句寓意是否太空泛？", "back": "换一张主题不同的图再读。若仍然完全适用，就补上本图特有的矛盾或因果关系。"}
+    ],
+    "questions": [
+      {
+        "stem": "自拟图中，一名男青年站在公交站牌下，低头看手机，身旁有一只行李箱。哪句只报告画面中可以确认的事实？",
+        "options": ["A young man is ignoring a request for help.", "A young man beside a suitcase is looking at his phone at a bus stop.", "A tourist is using his phone to find a cheaper hotel.", "A passenger has missed his bus because of his phone."],
+        "answer": [1],
+        "explain": "B 交代了人物、地点、物件和动作。A 假定有人求助，C 猜测身份和用途，D 增加了误车的结果和原因，图中都没有相应证据。",
+        "difficulty": 1
+      },
+      {
+        "stem": "左图学生给一天排了十二项任务，晚间十二格全空。右图学生只列三项，晚间三格均已打钩。哪组细节最适合支撑“计划需要切合执行能力”这一解读？",
+        "options": ["两人的座位方向和窗户位置", "清单的纸张大小和书写字体", "两人所用的笔和桌上的钟表", "各自列出的任务数和当晚完成的任务数"],
+        "answer": [3],
+        "explain": "D 把计划规模与实际完成情况配对，直接呈现反差。只看钟表或纸张，很难解释为什么一份计划落空。该图可以引出建议，不能证明三项是人人适用的上限。",
+        "difficulty": 1
+      },
+      {
+        "stem": "请选出能准确表达“一人正在读说明书，另一人正在装椅子”且语法正确的句子。",
+        "options": ["One person is reading the instructions, while the other is assembling a chair.", "One person reading the instructions, while the other is assembling a chair.", "One person is reading the instructions, while the other assembling a chair.", "One person reads the instructions because the other has finished assembling a chair."],
+        "answer": [0],
+        "explain": "A 的两个分句都有完整谓语，while 可表示同时发生的动作。B 主句缺少限定动词，C 从句缺少 is，D 改成了因果关系并把装椅子改成已完成。",
+        "difficulty": 1
+      },
+      {
+        "stem": "画中一位园丁每天把幼苗拔出土检查根长了多少，幼苗已经萎蔫。题注为“每天都要看到进步”。哪句最贴合画面的讽刺意味？",
+        "options": ["Young plants need water every day.", "Measuring progress always guarantees success.", "Checking for progress too often can interfere with growth itself.", "Gardeners should never look at a plant's roots."],
+        "answer": [2],
+        "explain": "C 解释了反常之处，急于检查反而干扰生长。A 引入未画出的浇水问题，B 顺着题注字面走，D 把对过度检查的批评扩展到任何检查。",
+        "difficulty": 2
+      },
+      {
+        "stem": "自拟单幅画中，会议桌旁人人举着写有“倾听”的牌子，却都在对着扩音器讲话。若首段只写了 Everyone is holding a sign that reads “Listen.”，补哪句最能为解释寓意做准备？",
+        "options": ["The signs are easy to carry around.", "Yet every person at the table is speaking into a megaphone.", "The meeting must have lasted all morning.", "The participants have attended many meetings before."],
+        "answer": [1],
+        "explain": "B 用 Yet 并置口号和相反的行动，给后文讨论倾听留下依据。A 的便携性与主题无关，C、D 对时长和经历作了无据推断。",
+        "difficulty": 2
+      },
+      {
+        "stem": "一张画只展示两名跑者在终点相互搀扶。学生写道 The picture proves that competition always destroys friendship. 下面哪种修改既保留解释层次，又能得到画面支持？",
+        "options": ["The scene suggests that rivals can still support each other.", "The scene proves that the two runners have always been close friends.", "Two runners are helping each other at the finish line.", "Competition is the only way to build lasting friendships."],
+        "answer": [0],
+        "explain": "A 由搀扶推到竞争与互助可以共存，can 限定了判断范围。C 是准确的描述，但题目还要求解释。B 增添了过往交情，D 提出了图画无法支持的唯一条件。",
+        "difficulty": 2
+      },
+      {
+        "stem": "画中三个人站在河边，各自手里的短木板都够不到对岸。下一幅里他们把木板连成一座桥。若下段准备讨论“资源怎样通过协作产生新用途”，哪句过渡最合适？",
+        "options": ["Rivers have been important to travelers for centuries.", "The boards in the second picture look much longer than before.", "People who travel alone are unlikely to succeed in life.", "By joining what each of them has, the travelers make a crossing possible."],
+        "answer": [3],
+        "explain": "D 点明拼接零散资源使过河成为可能，能自然过渡到协作。B 把连接后的整体长度误当成单块木板变长，A 转向河流史，C 对独行者作了过度概括。",
+        "difficulty": 2
+      },
+      {
+        "stem": "双幅画第一幅，一个孩子按说明拼好一辆玩具车。第二幅，他把车拆开，用同样的零件做出一架风车。题注为“然后呢？”哪种解读能同时解释两幅画和题注？",
+        "options": ["Children can learn only when adults stop giving instructions.", "A windmill is more useful than a toy car.", "Following a model can give a learner a starting point for creative work.", "A child who takes toys apart has little patience."],
+        "answer": [2],
+        "explain": "C 把照着做和重新创造连成学习过程，回应了题注对下一步的追问。A 否定第一步，B 比较物品用途，D 将探索误解为没耐心。",
+        "difficulty": 3
+      },
+      {
+        "stem": "短写练习。自拟图中，一名学生用五种颜色给整页课文画线。合上书后，面对写着“用一句话概括”的答题纸，纸上仍是一片空白。用英文写两到三句，先描述反差，再给出有分寸的寓意。",
+        "solution": "A student has marked an entire page in five colors. Yet when asked to summarize the text in one sentence with the book closed, the student has written nothing. The contrast suggests that marking a text can give us a false sense of understanding.",
+        "explain": "自评共 6 分。画出整页多色标记和合书后答题纸空白的反差得 2 分，说明标记与理解可能出现落差得 2 分，句子完整、指代清楚得 2 分。也可用 may 来限制判断，不能仅凭此图断言所有画线都没有用。",
+        "difficulty": 2
+      },
+      {
+        "stem": "大作文练习。自拟双幅图的题注为“谁看得懂？”左图，一位校园志愿者在办公室墙上挂起一张标满楼宇代码的地图。右图，一位新生站在同样的地图前，问“图书馆在哪儿？”请用英语写 160 至 200 词，简要描述图画，解释寓意，并就如何改进校园指引发表看法。",
+        "solution": "In the first drawing, a campus volunteer hangs a map on an office wall. Every building has a code. In the second, a new student stands before an identical map and asks where the library is. The map is full of information, yet one simple question remains unanswered.\n\nThe volunteer may know that a certain code stands for the library. A newcomer has no reason to know it. When we design a guide, it is easy to forget how much knowledge we bring to the task. Even an accurate map can leave a visitor lost if reading it requires the very knowledge that the visitor is looking for.\n\nBefore printing more copies, I would invite several newcomers to find the library with the map. I would watch where they hesitate and ask what they expected to see. If they search for names, the volunteer could put common building names beside the codes. A second group could then try the revised map. Their ability to find the library without help would tell us whether the change worked.",
+        "explain": "练习自评共 20 分，供自行检查。描述占 4 分，核对代码、新生和问路。寓意占 5 分，说明制图者熟悉的信息为何会难住新生。评论占 7 分，检查是否提出办法、说明理由并给出验证办法。语言与组织占 4 分，检查分段、指代、语法和词数。范文在改版前后各请一组新生找图书馆，检验新地图能否让人独立找到目的地，若只写“应当关心他人”，应补上新生具体卡在哪里。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e18b",
+    "subject": "en",
+    "track": ["1"],
+    "group": "写作",
+    "title": "图画作文的论证与自评",
+    "intro": "把图画寓意展开成有理由、有例证的评论，学会用具体行动收尾，并按任务逐项检查整篇大作文。",
+    "tags": ["段落论证", "因果解释", "例证", "大作文自评"],
+    "minutes": 35,
+    "sections": [
+      {
+        "title": "给观点补上中间的一步",
+        "body": "自拟画中，两位同学各收到一份写作评语。左边的纸上只有“再努力些”，学生对着原稿发呆。右边的评语问“这笔钱从哪里来？”，学生正在给活动方案补一行预算。\n\n若只写 Specific feedback is useful because it helps people improve.，后半句仍在重复“有用”。追问一句，收到评语后，学生究竟多知道了什么？他知道了读者在哪里产生疑问，也知道下一步该查找哪条信息。这个中间过程才把评语和修改联系起来。\n\n写草稿时试着在两个动作之间插入“于是他就能……”并把句子说完。若中间仍缺信息，就要再补一个理由。比如，知道有疑问之后还要弄清疑问指向哪项开支，才能查到相应的预算。"
+      },
+      {
+        "title": "例题 · 把理由写成一个完整段落",
+        "body": "先给判断，再解释作用，最后让读者看到结果。Specific comments give a writer a place to start. A general request for more effort leaves the writer guessing which part needs work. A question about funding, however, points to a gap in the plan. The writer can now check the budget and explain who will pay for the event.\n\n第一句的 a place to start 提出修改起点。第二句写笼统评语造成的困难，第三、四句用资金问题和查预算的动作补上因果。末句若换成 Therefore, feedback is very important.，读者反倒看不到修改如何发生。"
+      },
+      {
+        "title": "换个情境，检验例子能否支撑观点",
+        "body": "写例子前先定下要证明的那一步。若想说明具体反馈能指明修改方向，可换到口头报告。Suppose a listener asks which year a chart covers. The speaker can add the date to the slide before the next talk. 问题落在年份，修改落在补日期，读者看得出两者如何对应。\n\n若例子只说某位演讲者每天苦练、最终获奖，读者看到的是坚持，具体反馈的作用却消失了。自拟情境可用 Suppose 或 Imagine 明示假设，无需虚构调查、比例或名人引语。"
+      },
+      {
+        "title": "把评论落到一项可检验的行动",
+        "body": "结尾想清三件事，谁来做、做什么、怎样看出改变。针对同伴互评，可写 Before returning a draft, I would mark one sentence that puzzled me and write a question beside it. I could then read the revision to see whether it answers my question.\n\n若篇幅有限，优先写清一条建议的执行过程。让步句也要服务于观点。Encouragement can lift a writer's spirits, but a precise question can guide the next revision. 这里承认鼓励有情绪价值，同时保留对修改方向的讨论。"
+      },
+      {
+        "title": "易错点 · 用倒查法给全文自评",
+        "body": "先从结尾往回读。建议解决的是正文解释过的困难吗？例子改变的恰好是观点中的条件吗？再从开头顺读，核对图画事实、题注和任务动词。若全文只描述两个人的动作，补上原因和自己的判断。\n\n最后圈出每句谓语，查主谓一致和从句是否完整。feedback 表示反馈意见时通常不可数，一条意见可写 a piece of feedback 或 a comment。再核对题目规定的词数。超长时先删重复结论，过短时补中间原因或具体结果。"
+      }
+    ],
+    "cards": [
+      {"front": "怎样判断 because 后面是不是在原地重复？", "back": "若后半句只是换词重说前半句，就追问这个条件改变了谁的哪一步行动。"},
+      {"front": "怎样用一句话检查例子有没有跑题？", "back": "把例子压成“因为发生了什么，所以谁能做什么”，再看能否支撑本段的判断。"},
+      {"front": "没有真实统计资料时，如何引入自拟事例？", "back": "可写 Suppose a reader asks ... 或 Imagine a student who ...，随后交代清楚具体结果。"},
+      {"front": "一条可检验的结尾建议包含什么？", "back": "写清行动者、具体动作和观察成效的方法。例如让新读者试读修改稿，检查原疑问是否消失。"},
+      {"front": "“两条反馈意见”怎样表达？", "back": "可写 two pieces of feedback 或 two comments。feedback 表示反馈意见时通常不可数。"},
+      {"front": "自评时先看内容还是先改语法？", "back": "先核对任务、寓意和推理，再查段落衔接、谓语、指代与词数，避免精修一段准备删掉的内容。"}
+    ],
+    "questions": [
+      {
+        "stem": "主题句为 A clear deadline makes group work easier to organize. 哪句紧接其后最能解释原因？",
+        "options": ["A clear deadline is helpful to any organized group.", "Our classroom has a clock above the door.", "Once members know when the draft is due, they can schedule time to review it together.", "Many students enjoy working in groups on campus."],
+        "answer": [2],
+        "explain": "C 写出明确截止时间后可以安排共同审稿，解释了组织工作如何变容易。A 只是换词重述，B 提到时钟却没解释分工，D 讨论偏好。",
+        "difficulty": 1
+      },
+      {
+        "stem": "为观点 A small trial can reveal problems before a plan is widely adopted. 选择最有力的例证。",
+        "options": ["During a trial with one class, the teacher discovered that the form would not open on phones and fixed it before sending it to the whole school.", "The school announced a plan and asked every class to use it immediately.", "Students in one class discussed why planning was important.", "A popular teacher designed a form in less than an hour."],
+        "answer": [0],
+        "explain": "A 同时具备小范围试用、发现问题和推广前修正三个环节。B 没有试用，C 没有暴露问题，D 说明制作速度，均不能完整支撑观点。",
+        "difficulty": 1
+      },
+      {
+        "stem": "请给下段补一句最自然的衔接。The notice lists every change to the bus routes. _____ A passenger in a hurry may therefore miss the one change that matters.",
+        "options": ["The buses are washed every evening.", "Passengers can quickly spot their own route at the top.", "Most passengers already know about all the changes.", "All the changes appear in one long paragraph without route numbers as headings."],
+        "answer": [3],
+        "explain": "D 说明全部信息挤在一段中，缺乏按线路查找的标记，因此乘客容易漏读。B、C 削弱了后一句的因果关系，A 与信息查找无关。",
+        "difficulty": 2
+      },
+      {
+        "stem": "正文主张“复习时应主动回忆”，同时想承认重读有一定作用。哪句让步后仍清楚地支持主张？",
+        "options": ["Rereading is familiar to students, so they should never test themselves.", "Although rereading can refresh our memory, trying to explain a point without the book reveals what we still cannot recall.", "Active recall is useful because active recall is a useful method.", "Although rereading can help us recognize familiar terms."],
+        "answer": [1],
+        "explain": "B 的让步从句承认重读能唤起记忆，主句解释合书复述为何有价值。A 结论反向，C 循环解释，D 只有从句，缺少主句。",
+        "difficulty": 2
+      },
+      {
+        "stem": "一篇作文解释了学生常因看不懂垃圾桶上的分类文字而投错垃圾。哪句结尾同时提出针对性的行动和检查成效的办法？",
+        "options": ["Everyone should care much more about the environment.", "The school should plant more trees near the bins.", "The school could add pictures of common items and then check whether fewer items end up in the wrong bins.", "Sorting waste is important to the future of every city."],
+        "answer": [2],
+        "explain": "C 用物品图示回应文字难懂，再以错投是否减少检查效果。A、D 只表达态度，B 虽有实际动作，却没有解决分类标识的问题。",
+        "difficulty": 1
+      },
+      {
+        "stem": "没有可核实的调查数据，作者想说明练习讲解可以暴露知识缺口。哪句既诚实地表明例子是假设，又展示了这个过程？",
+        "options": ["Studies show that 93 percent of students learn best by teaching.", "Everyone knows that teaching is always the best way to learn.", "Many great scientists once gave lectures at universities.", "Suppose you try to explain a formula to a friend and realize that you cannot justify the second step."],
+        "answer": [3],
+        "explain": "D 用 Suppose 明示假设，并点出讲到第二步时发现不会解释的瞬间。A 捏造数据，B 断言过强，C 没有呈现发现知识缺口的过程。",
+        "difficulty": 2
+      },
+      {
+        "stem": "修改作文时，哪句符合标准书面英语，且准确表达“两条反馈意见帮助我修改了报告”？",
+        "options": ["Two pieces of feedback helped me revise the report.", "Two feedbacks helped me revise the report.", "Two piece of feedback helped me revise the report.", "Two pieces of feedback helped me revising the report."],
+        "answer": [0],
+        "explain": "A 用 pieces 给不可数的 feedback 计数，helped me 后用动词原形 revise，也可用 to revise。B 误加复数词尾，C 的 piece 应为复数，D 的动词形式不合此处句法。",
+        "difficulty": 1
+      },
+      {
+        "stem": "以下四句要构成一个先提出观点、再展示例子、最后回扣观点的段落。① She then added arrows at those turns. ② Testing a guide with real users can expose gaps its author overlooks. ③ For example, a student watched two visitors take wrong turns while following her written directions. ④ Their mistakes showed her exactly where the guide needed more detail. 哪种排序最符合这一要求，并让末句总结错误提供的线索？",
+        "options": ["③①②④", "②③①④", "②①④③", "④③②①"],
+        "answer": [1],
+        "explain": "B 先用②提出观点，③用 For example 给出访客走错路的情境，①中的 those turns 承接错误转弯处，④总结错误如何暴露指引缺口。C 中①先于③，读者尚不知道 those turns 指什么。",
+        "difficulty": 3
+      },
+      {
+        "stem": "短写练习。原段为 Sharing notes is helpful because it is good for learning. Everyone should share notes. 用三到四句英文重写，说明交换笔记怎样暴露遗漏，加入一个具体例子，并给出可执行的建议。",
+        "solution": "Comparing notes can reveal a step that one student missed. Suppose my notes include a formula but say nothing about when it applies. A classmate's example might show me the missing condition. After class, we could each mark one difference in our notes and check it against the textbook.",
+        "explain": "自评共 6 分。写清比较后才发现遗漏的过程得 2 分，例子写出具体漏项及如何发现得 2 分，建议包含可执行的核对动作得 2 分。若只写同学愿意互相帮助，还缺少交换笔记带来的信息变化。",
+        "difficulty": 2
+      },
+      {
+        "stem": "大作文练习。自拟双幅图题为“都修好了？”左图，两支施工队从小河两岸各修半座人行桥，两段桥面在河中央一高一低，无法相接。右图，两队工人各自举起写着“完工”的牌子。请用英语写 160 至 200 词，描述图画、解释寓意，并结合一次可能的团队任务提出建议。写完后按解析自评。",
+        "solution": "In the first drawing, two teams have built a footbridge from opposite banks of a river. Where the two halves are supposed to meet, one is much higher than the other. In the second drawing, each team holds up a sign that says “Finished.” A pedestrian would have good reason to disagree.\n\nThe builders seem to have judged their work by the length of bridge each team completed. A pedestrian cares about getting across the river. When people divide a project into parts, they can easily lose sight of how those parts must fit together. A problem at the point where they meet can undo weeks of careful work.\n\nImagine a class preparing a presentation. One group might collect figures for a full year while another prepares charts for a single month. The audience might then mistake a particularly busy month for a typical one. I would ask the groups to agree on a common period and produce one sample slide together before dividing the remaining work. That slide would give everyone a chance to spot a mismatch while it was still easy to fix.",
+        "explain": "练习自评共 20 分，以下分值供自查。描述 4 分，桥面错位与两队宣告完工各 2 分。寓意 5 分，指出局部完成与整体可用的区别得 2 分，解释分工为何可能忽略衔接得 3 分。评论 7 分，举出相似任务得 2 分，说明不匹配的后果得 2 分，给出可操作的预防办法得 3 分。表达 4 分，任务词数与段落衔接各 1 分，语法和用词共 2 分。范文把桥面高度换成数据周期，指出听众可能把繁忙月份当成平常月份，再用共同制作一页样稿检验衔接。自改时遮住最后两句，若看不出建议要预防什么问题，就应先补足例子里的后果。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

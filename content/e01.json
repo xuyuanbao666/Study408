@@ -1,0 +1,453 @@
+[
+  {
+    "id": "e01a",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "构词法与词根",
+    "intro": "遇到生词时，先用句法确定词性，再拆词缀、联想同根词，最后用上下文检验推断。",
+    "tags": [
+      "前缀",
+      "后缀",
+      "同根词",
+      "复合词",
+      "转化法",
+      "语境推断"
+    ],
+    "minutes": 25,
+    "sections": [
+      {
+        "title": "先给生词留一个空位",
+        "body": "读到 The reliability of the estimate matters. 时，先遮住 reliability。主句动词是 matters，前面的整个短语作主语。空位前有 the，后有 of the estimate，需要一个名词充当中心词。即使暂时想不起中文，也能先读成“这项估计的某种性质很重要”。\n\n再把熟悉的词放回来。rely on 表示“依靠”，reliable 表示“可靠的”，reliability 就是“可靠性”。按这个顺序读，能避免拿一个熟悉的动词义硬套进名词位置。"
+      },
+      {
+        "title": "从外向内拆，按形成顺序读",
+        "body": "后缀常提示词性。-tion、-ness、-ity 常构成名词，-ive、-able 常构成形容词，-ize 常构成动词。前缀常调整意义，re- 表示再一次，mis- 表示错误，over- 和 under- 可分别表示超过和不足。\n\n以 unpredictability 为例，先认出最外层的名词后缀 -ity，再还原成 unpredictable。按构词顺序，predict 是“预测”，predictable 是“可预测的”，加 un- 得“不可预测的”，最后整体变成名词“不可预测性”。还原时注意 -able 变成 -ability 的拼写变化。"
+      },
+      {
+        "title": "用熟词给词根定位",
+        "body": "同一词根可以串起一组意思相关的词。看到 spect 可以联想“看”，inspect 是仔细查看，spectator 是观看的人，retrospect 则和回头看有关。读 In retrospect, the delay helped us. 时，in retrospect 整体表示“回过头来看”。\n\n再看 port 这条线索。import 和 export 分别涉及向内、向外运送，portable 表示便于携带。词根只给出大致方向，最终选“进口”“导入”还是“引入”，还得看运送的对象是货物、数据还是观念。"
+      },
+      {
+        "title": "找出复合词的中心，留意词性转化",
+        "body": "常见的名词复合词可以从右往左试读。a school library 是一座图书馆，school 说明它服务于哪类机构。a library school 是一所培养图书馆专业人才的学校。调换顺序，中心词随之改变。\n\n有些词换了词性却不改拼写。The team will pilot a new course. 中，will 后要接动词原形，pilot 后又跟课程作宾语，合起来是“团队将试开一门新课”。遇到熟词放在陌生位置，先检查它在句中负责什么。"
+      },
+      {
+        "title": "例题 · 数字怎样帮你验词义",
+        "body": "The logs showed 80 visits, but the summary listed only 50. The team looked into the underreporting of visits. 试译第二句。\n\n第一步，looked into 表示“调查”，其后的 the ... of visits 构成名词短语。第二步，从 report 的“报告、上报”入手，加上 under-，初步猜为“上报不足”。第三步，核对数字，记录有八十次，汇总表只列五十次，少了三十次。全句可译为“团队调查了访问次数少报的情况”。原文没有交代原因，不能擅自译成“故意瞒报”。"
+      },
+      {
+        "title": "易错点 · 字母相同也要看能否拆开",
+        "body": "看到 re 开头就译成“再次”，会把 real 也拆错。看到 -ly 就判副词，也解释不了 a friendly reply 中修饰名词的 friendly。先试着还原成认识的词，再把猜出的词义放回原句。\n\n还有一些词的常用义需要整词记忆。invaluable 通常表示“极有价值的”，可理解为价值高到难以估量。若下文说一份笔记帮作者解开多年疑问，就有证据排除“毫无价值”。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "阅读时推断生词可以依次问哪三个问题？",
+        "back": "它在句中是什么词性？哪些词根或词缀能提供线索？把猜义放回上下文后是否说得通？"
+      },
+      {
+        "front": "怎样由 predict 推到 unpredictability？",
+        "back": "predict 预测 → predictable 可预测的 → unpredictable 不可预测的 → unpredictability 不可预测性。"
+      },
+      {
+        "front": "misread、reread、overestimate、underestimate 各表示什么？",
+        "back": "依次为误读、重读、高估、低估。注意把方向和程度分开。"
+      },
+      {
+        "front": "spect 能把 inspect、spectator 和 in retrospect 怎样串起来？",
+        "back": "共同线索是“看”。inspect 指查看或检查，spectator 指观众，in retrospect 指回过头来看。"
+      },
+      {
+        "front": "a school library 和 a library school 各以哪个词为中心？",
+        "back": "前者以 library 为中心，指学校图书馆。后者以 school 为中心，指图书馆专业学校。"
+      },
+      {
+        "front": "will pilot a course 中的 pilot 是什么词性，怎样翻译？",
+        "back": "是动词原形，表示试开或试行。情态动词 will 和宾语 a course 共同限定了它的用法。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "Choose the best word. The _____ of the data depends on how carefully the samples are labeled.",
+        "options": [
+          "rely",
+          "reliability",
+          "reliably",
+          "reliable"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。The _____ of the data 是主语，空格需要中心名词，reliability 表示“可靠性”。rely 是动词，reliably 是副词，reliable 是形容词。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The interview has been rescheduled from May 3 to May 10. 句中 rescheduled 表示面试发生了什么变化？",
+        "options": [
+          "增加了一轮",
+          "彻底取消了",
+          "更换了地点",
+          "重新安排了日期"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。schedule 作动词表示“安排时间”，re- 提示重新安排。from May 3 to May 10 给出了原日期和新日期，没有说明场地或轮次改变。",
+        "difficulty": 1
+      },
+      {
+        "stem": "A reader mistook the author's joke for a serious proposal. Which phrase best describes what the reader did?",
+        "options": [
+          "misinterpreted the joke",
+          "rewrote the joke",
+          "translated the joke",
+          "repeated the joke"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。mistake A for B 表示“把 A 误当成 B”。mis- 给 interpret 加上了“错误地”这一层意思。rewrote 表示改写，无法说明理解有误。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Before accepting the delivery, Mei carried out a careful inspection of the boxes for damage. What did Mei do?",
+        "options": [
+          "She paid for the boxes.",
+          "She packed the boxes.",
+          "She examined the boxes.",
+          "She stacked the boxes."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。inspection 是 inspect 的名词形式，词根 spect 提示“看”。for damage 说明她要检查箱子有无损坏。付款虽可能出现在收货场景中，却不是这个动作。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The planners expected 900 visitors, but 1,200 came. They _____ attendance by 300.",
+        "options": [
+          "overestimated",
+          "underestimated",
+          "reduced",
+          "increased"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。预计人数比实际人数少三百，说明事先低估了到场人数。overestimate 的方向相反。reduce 和 increase 都会把预测误差说成实际人数发生了变化。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which word has the same grammatical function as friendly in “a friendly reminder”?",
+        "options": [
+          "quietly in “wait quietly”",
+          "rarely in “rarely absent”",
+          "fully in “fully prepared”",
+          "costly in “a costly mistake”"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。friendly 和 costly 都是放在名词前作定语的形容词。其余三个词分别修饰动词、形容词和分词形式，均为副词。词尾 -ly 不能单独决定词性。",
+        "difficulty": 2
+      },
+      {
+        "stem": "A bicycle factory opened next to a factory shop. Which statement correctly identifies the two places?",
+        "options": [
+          "The first is a factory and the second is a shop.",
+          "Both places are bicycle shops.",
+          "The first is a shop and the second is a factory.",
+          "Both places are factories."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。这两组名词都可先看右端的中心词。bicycle factory 是生产自行车的工厂，factory shop 是工厂商店。第二个地点具体卖什么，原句没有交代。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The archive will house a collection of letters donated by local families. What does house mean here?",
+        "options": [
+          "to build homes for",
+          "to send away",
+          "to store",
+          "to write about"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。will 后的 house 是动词。主语为档案馆，宾语为一批信件，合起来表示“收藏、存放”。A 保留了“房屋”的表面联想，却不适合信件这一宾语。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The handwritten index proved invaluable. Without it, the editors could never have found the missing entries. Which phrase best replaces invaluable?",
+        "options": [
+          "impossible to read",
+          "of little practical use",
+          "too expensive to buy",
+          "extremely useful"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。后句说明若没有索引，编辑就不可能找回缺失的条目，这证明索引极有用。B 是把 in- 机械理解成否定后产生的误选。文中也没有谈及购买价格。",
+        "difficulty": 2
+      },
+      {
+        "stem": "A survey classified 40 of 100 part-time workers as full-time workers. All 100 appeared in the database. Which description identifies the error most precisely?",
+        "options": [
+          "Forty workers were unregistered.",
+          "Forty workers were misclassified.",
+          "Forty workers were counted twice.",
+          "Forty workers were newly employed."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。classify 表示归类，mis- 说明类别分错了。所有人都在数据库里，排除没有登记。文中也没有重复计数或新入职的证据。",
+        "difficulty": 3
+      },
+      {
+        "stem": "The reclassification of several expenses changed the totals for each category, but the overall cost stayed the same. 写出 reclassification 的构词过程，并翻译全句。",
+        "solution": "classify（分类）加 re- 得 reclassify（重新分类），再变为名词 reclassification（重新分类这一行为）。参考译文为“几笔支出重新归类后，各类支出的合计数变了，但总费用保持不变。”",
+        "explain": "共 5 分。写出 classify 的基本义、re- 的含义、名词形式各得 1 分。译出各类别合计数有变得 1 分，保留总费用不变这一转折得 1 分。不要把重新归类误译成重复收费。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The box is unlockable with a spare key. In fact, I opened it this morning. 结合两句解释 unlockable 在此处的构词层次和含义，再说明若按 un- 加 lockable 理解，会得到什么不同含义。",
+        "solution": "原句先由 lock 构成 unlock（开锁），再加 -able，得到“可以打开锁的”。可译为“用备用钥匙就能把这个箱子打开。事实上，我今天早上就打开过它。”若先构成 lockable（能锁上的），再加否定前缀 un-，则为“无法锁上的”。",
+        "explain": "共 5 分。两种构词层次各 1 分，两种含义各 1 分。指出 with a spare key 说明开锁的工具，后句明确叙述开箱的动作，据此选择第一种读法，再得 1 分。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e01b",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "熟词生义与搭配",
+    "intro": "从词性、宾语、介词和句间关系判断熟词在当前句子中的意思，读准常见搭配并译成自然中文。",
+    "tags": [
+      "一词多义",
+      "动宾搭配",
+      "介词搭配",
+      "语境辨义",
+      "翻译"
+    ],
+    "minutes": 26,
+    "sections": [
+      {
+        "title": "先看词在句中做什么",
+        "body": "看到 address，脑中可能先出现“地址”。读 The report addresses a common concern. 时，主语 the report 之后需要谓语，addresses 带第三人称单数词尾，后面还接了宾语。此处应读作动词，整句可译为“报告回应了一个普遍关切”。\n\n把同一个词放进 Please address the audience directly.，宾语变成听众，动作就成了“直接向听众讲话”。记单词时可以把宾语留在卡片上，用 address a concern 和 address an audience 分开复习。"
+      },
+      {
+        "title": "沿着宾语找动词的意思",
+        "body": "draw a map 是画地图，draw a conclusion 是得出结论，draw attention to a risk 是让人注意到某项风险。后两组若逐词译成“画”，句子就读不通。遇到抽象宾语，可以先想中文里常用什么动词和它搭配。\n\n再看 meet。meet a colleague 表示与同事见面，meet a deadline 是按期完成，meet a requirement 是符合要求。复习时遮住动词，只看三个宾语回想搭配，能同时练习阅读和写作。"
+      },
+      {
+        "title": "把介词和后面的成分一起读",
+        "body": "account for 有两个高频用法。Online orders account for half of all sales. 中，后面给出份额，译为“线上订单占全部销售额的一半”。What accounts for the decline? 问的是下降的原因，可译为“是什么导致了下降？”\n\n如果看到 What accounts for the 20 percent decline?，别被数字带偏。百分之二十在这里修饰 decline，整个宾语仍是一个需要解释的现象。判断的关键是后面说的是整体中的份额，还是某件事为什么发生。"
+      },
+      {
+        "title": "例题 · 译文要保留动作的程度",
+        "body": "The committee raised the issue of noise at its first meeting. It has yet to address the problem. 试译这两句。\n\n第一步，raise 的宾语是 issue，表示“提出问题”。第二步，it 指委员会，has yet to do 表示“到现在还没有做”。第三步，前面已经提出了问题，后面说尚未采取行动，address 在这里可译为“着手处理”。\n\n合译为“委员会在第一次会议上提出了噪声问题，至今尚未着手处理。”若把 address 译成“彻底解决”，就把原文没有承诺的结果也加了进去。"
+      },
+      {
+        "title": "易错点 · 短语只差一个词",
+        "body": "in light of the evidence 表示“鉴于这些证据”，说明作出判断的依据。shed light on the cause 表示“有助于解释原因”，说明新信息带来了什么认识。前者常引出依据，后者本身包含一个动作。\n\nbe subject to change 表示“可能变动”，be subject to approval 表示“须经批准”。两句都含 subject to，前者提示可能性，后者说明生效条件。翻译前先看 to 后面究竟是变化还是审批程序。"
+      },
+      {
+        "title": "用一句话检验你选的义项",
+        "body": "The proposal was tabled, and the members moved on without discussing it. 若单看 table a proposal，英美用法可能有别。后半句说明大家没有讨论就进入下一项，因此这里译成“提案被暂时搁置”。\n\n做题时给自己的答案找一处可以划出来的证据。若两个选项都像中文常用说法，就比较它们谁多加了原文未说明的原因、态度或结果。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "address a concern 与 address an audience 分别怎样译？",
+        "back": "前者是回应关切或处理相关问题，后者是向听众讲话。address 本身不保证问题已经解决。"
+      },
+      {
+        "front": "draw a conclusion 和 draw attention to an issue 怎么译？",
+        "back": "前者是得出结论，后者是引起人们对某个问题的注意。"
+      },
+      {
+        "front": "用 meet 表达“符合要求”和“按期完成”。",
+        "back": "meet a requirement 表示符合一项要求，meet a deadline 表示在截止时间前完成。"
+      },
+      {
+        "front": "account for 30% of sales 和 account for a 30% drop in sales 各是什么意思？",
+        "back": "前者是占销售额的三成，后者是解释销售额下降三成的原因，或导致销售额下降三成。"
+      },
+      {
+        "front": "raise an issue、address an issue、resolve an issue 在动作上有什么区别？",
+        "back": "依次为提出问题、处理或回应问题、解决问题。前两个动作都不保证问题已经解决。"
+      },
+      {
+        "front": "be subject to change 和 be subject to approval 怎样区分？",
+        "back": "前者表示可能发生变动，后者表示须经批准。根据 to 后面的名词判断是可能性还是条件。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The opening chapter addresses the question of why some cities grow faster than others. What does addresses mean here?",
+        "options": [
+          "writes the location of",
+          "sends a letter about",
+          "discusses",
+          "finally settles"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。主语是章节，宾语是一个研究问题，address 在此表示探讨。D 多加了“最终解决”的结果，原句只说该章讨论了这个问题。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The team worked through the weekend so that it could submit its report on time. Which verb expresses this goal in the phrase “_____ the deadline”?",
+        "options": [
+          "meet",
+          "extend",
+          "set",
+          "miss"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。meet the deadline 表示“按期完成”，与 submit its report on time 一致。extend 意为延长时限，set 是设定期限，miss 是错过期限。四个动词都可以搭配 deadline，只有 meet 符合团队加班的目的。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Sales of used books account for a quarter of the shop's revenue. Which statement matches the sentence?",
+        "options": [
+          "Used books cost the shop a quarter of its revenue.",
+          "Revenue from used books fell by 25%.",
+          "The shop sells a quarter of its books secondhand.",
+          "Used books bring in 25% of the shop's revenue."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。a quarter of the shop's revenue 给出的是收入份额。B 把占比误作降幅，C 把收入的比例换成了图书数量的比例。",
+        "difficulty": 1
+      },
+      {
+        "stem": "A change in the bus route may account for the 15 percent drop in museum visits. Which interpretation is most accurate?",
+        "options": [
+          "公交线路调整占全部参观次数的百分之十五。",
+          "公交线路调整可能是博物馆参观人次下降百分之十五的原因。",
+          "公交线路调整已被证实导致参观人次减少。",
+          "博物馆参观人次下降迫使公交线路调整。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。account for 后面的中心词是 drop，百分之十五说明降幅。may 保留了推测语气，C 把推测说成证实，D 颠倒了可能的因果方向。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The two studies used different methods, so it is difficult to draw a firm conclusion from their results. Which phrase is closest to draw a firm conclusion?",
+        "options": [
+          "illustrate a method",
+          "repeat a study",
+          "reach a definite judgment",
+          "design a detailed chart"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。draw 与 conclusion 搭配表示“得出”，firm 在此说明结论明确、有把握。A 和 D 把 draw 的绘画义带入了推理语境。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The figures in this draft are subject to change as more responses come in. What does the writer mean?",
+        "options": [
+          "The figures may be revised.",
+          "The figures must be deleted.",
+          "The figures have already been approved.",
+          "The figures will certainly rise."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。subject to change 提醒读者数据仍可能变动。新增回复没有限定上升还是下降，也没有保证一定变化，所以 D 过于绝对。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In light of the new evidence, the editors withdrew the claim. What role does the new evidence play?",
+        "options": [
+          "It is a claim that the editors withdrew.",
+          "It is a result of withdrawing the claim.",
+          "It is a detail the editors ignored.",
+          "It is the basis for the editors' decision."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。in light of 在这里表示“鉴于、考虑到”，引出撤回说法的依据。B 颠倒了证据和决定的先后关系，C 则与“考虑到”相反。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The new timetable has yet to win approval, although the board discussed it twice. Which statement is supported?",
+        "options": [
+          "The board has never discussed it.",
+          "It has not been approved so far.",
+          "It was approved at the second meeting.",
+          "It has been permanently rejected."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。has yet to win approval 表示“迄今尚未获批”。讨论过两次并不等于已经通过，也不能据此断定以后不会获批。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The publisher agreed to bear the cost of printing, while the writers would cover travel expenses. What did the publisher agree to do?",
+        "options": [
+          "Pay for printing.",
+          "Estimate travel expenses.",
+          "Reduce the number of copies.",
+          "Ask the writers to pay for printing."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。bear the cost 表示“承担费用”。后半句 cover travel expenses 也表示支付费用，两部分并列说明不同开支由谁承担。D 把付款方换成了作者。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The report takes issue with the claim that longer opening hours always attract more readers. What is the report's position?",
+        "options": [
+          "It treats the claim as proven.",
+          "It avoids discussing the claim.",
+          "It challenges the claim.",
+          "It insists that longer hours always reduce readership."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。take issue with 表示“对……提出异议”。质疑“延长开放时间总能吸引更多读者”，并不意味着断言“延长开放时间总会减少读者”。D 把质疑扩大成了相反的绝对判断。",
+        "difficulty": 3
+      },
+      {
+        "stem": "The survey raised questions about the new schedule but shed little light on why attendance had fallen. 翻译全句，并指出两个动词搭配各自表达了什么。",
+        "solution": "参考译文为“这项调查引发了人们对新时间表的疑问，却几乎没能解释出席人数为何下降。”raise questions about 表示引发对某事的疑问，shed light on 表示帮助解释或阐明。little 修饰 light，说明调查能提供的解释很有限。",
+        "explain": "共 5 分。两个搭配各 1 分，正确译出 little 的近否定含义得 1 分，保留转折和出席人数下降各得 1 分。原句没有认定新时间表就是人数下降的原因。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Online orders accounted for nearly half of all orders last year. That shift alone, however, cannot account for the fall in delivery costs. 翻译两句，并说明两处 account for 的判断依据。",
+        "solution": "参考译文为“去年，线上订单占全部订单的近一半。然而，单凭这一变化无法解释配送成本为何下降。”第一处后接 nearly half of all orders，表示部分在整体中所占的比例。第二处后接 the fall in delivery costs，表达对成本下降这一现象的解释。",
+        "explain": "共 6 分。两处 account for 的译义及各自判断依据共 4 分。译出“近一半”得 1 分，译出“单凭这一变化无法解释”得 1 分。cannot 与 alone 连用，说明这一因素不足以单独解释现象，仍可能有一定作用。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

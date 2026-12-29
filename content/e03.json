@@ -1,0 +1,244 @@
+[
+  {
+    "id": "e03a",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "词汇与句法",
+    "title": "非谓语动词与独立主格",
+    "intro": "遇到一句里连着几个动词，先找主干，再判断每个动作由谁发出、谁承受，以及动作的先后。",
+    "tags": ["不定式", "动名词", "分词", "逻辑主语", "独立主格"],
+    "minutes": 25,
+    "sections": [
+      {
+        "title": "先圈出能撑起分句的谓语",
+        "body": "Tracking changes in rainfall requires patience. 句中 tracking 和 requires 都有动作含义。把整个 Tracking changes in rainfall 换成 This，得到 This requires patience. 由此看出，requires 是谓语，前面的动名词短语整体作主语。全句译为“追踪降雨量的变化需要耐心”。\n\n读长句时先按连词和关系词划分分句，再逐个找带时态或情态的谓语。尤其要把助动词和后面的动词连起来看。The plan has been revised. 中 has been revised 合起来才是完整的谓语。"
+      },
+      {
+        "title": "根据位置寻找动作的发出者",
+        "body": "名词后紧跟分词短语，试着在中间补关系词。teams testing the device 可展开为 teams that are testing the device，小组在测试。devices tested by the team 可展开为 devices that were tested by the team，设备接受测试。\n\n不定式的逻辑主语也要结合结构来找。We asked Li to check the dates. 中核对日期的是宾语 Li。To check the dates, we opened the log. 中句首不定式说明目的，核对日期的是主句主语 we。"
+      },
+      {
+        "title": "分开判断语态和时间",
+        "body": "遇到分词，先问中心名词与动作是什么关系，再找表明时间的线索。the bridge being repaired 指正在维修的桥，the bridge to be repaired next week 指下周要维修的桥。两处的 bridge 都是动作的承受者，时间却不同。\n\nHaving checked the figures, Li signed the form. 完成式 having checked 突出核对在签字之前。若主语承受先发生的动作，可用 having been done，如 Having been revised twice, the plan was approved. 译成“方案经过两次修改后获批”。"
+      },
+      {
+        "title": "独立主格有自己的逻辑主语",
+        "body": "The last train having left, we shared a taxi. 先把逗号前后分开。发车的是 the last train，拼车的是 we。前一部分自带名词作逻辑主语，却没有限定谓语，这里可展开为 Because the last train had left。\n\n独立主格还可由名词加形容词或介词短语构成，如 He stood there, his hands in his pockets. 译为“他双手插兜，站在那里”。遇到 with 加宾语和补足语，也可用同样的思路判断内部关系，如 with the door locked 表示门锁着。"
+      },
+      {
+        "title": "例题 · 把三个附加动作放回主干",
+        "body": "The interviews completed, the researchers returned to the office to check the dates recorded by volunteers.\n\n第一步，找到过去式 returned，读出“研究人员回到办公室”。第二步，访谈是被完成的，句首独立主格交代时间，可展开为 After the interviews had been completed。第三步，to check 说明回去的目的，recorded by volunteers 紧跟 dates，说明日期由谁记录。\n\n合译为“访谈结束后，研究人员回到办公室，核对志愿者记录的日期”。译完再对照原句，确认记录者和核对者没有互换。"
+      },
+      {
+        "title": "易错点 · 警惕悬垂分词",
+        "body": "Reading the report, several errors became clear. 句首没有另给阅读者，按常规要让主句主语 several errors 来读报告，语义说不通。可改为 Reading the report, I noticed several errors. 如果想保留原主句，就把前半句写全，改成 As I read the report, several errors became clear.\n\n还有一种误读来自词形。fallen leaves 中树叶自己落下，过去分词表达完成后的状态。看到过去分词时，先看动词能否带宾语，再决定是否译出被动。"
+      }
+    ],
+    "cards": [
+      {"front": "怎样验证句首的动名词短语是否作主语？", "back": "把整段换成 This，再检查剩下的谓语和其他成分能否组成完整句子。"},
+      {"front": "students interviewing teachers 和 students interviewed by teachers 中，谁在提问？", "back": "前者是学生采访老师，后者是老师采访学生。先判断 students 与 interview 的主被动关系。"},
+      {"front": "We advised Chen to rest. 中谁需要休息？", "back": "Chen。advise sb. to do sth. 中，宾语是后面不定式的逻辑主语。"},
+      {"front": "分词状语 having done 和 having been done 有何区别？", "back": "两者都突出动作先于主句谓语动作发生。前者表示逻辑主语主动完成，后者表示逻辑主语先承受了动作。"},
+      {"front": "Weather permitting, we will sail. 可以怎样展开？", "back": "If the weather permits, we will sail. 天气是 permitting 的逻辑主语，整个独立主格表示条件。"},
+      {"front": "怎样发现句首的分词可能悬垂？", "back": "若分词没有自带逻辑主语，先把主句主语代进去，检查它能否合理地发出或承受该动作。"}
+    ],
+    "questions": [
+      {
+        "stem": "Identifying the problems raised by residents takes time. 这句话的主句谓语是哪个词？",
+        "options": ["Identifying", "takes", "raised", "time"],
+        "answer": [1],
+        "explain": "B 正确。Identifying 到 residents 整体作主语，可换成 This。raised by residents 修饰 problems，表示居民提出的问题。time 是 takes 的宾语。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The parcels ___ to the old address last week were returned unopened. 选择能表达“上周已寄出”的形式。",
+        "options": ["sending", "having sent", "to send", "sent"],
+        "answer": [3],
+        "explain": "D 正确。主句已有谓语 were returned。包裹被寄出，修饰语可以展开为 that were sent to the old address last week。A、B 会把包裹当成寄件者。C 中 to send 可修饰待寄的包裹，如 I have two parcels to send. 但这里要说明包裹上周已经寄出。",
+        "difficulty": 1
+      },
+      {
+        "stem": "To avoid delays, the editor asked the author to check the references. 谁提出要求，谁核对参考文献？",
+        "options": ["编辑提出要求，作者核对", "作者提出要求，编辑核对", "编辑提出要求，编辑核对", "作者提出要求，作者核对"],
+        "answer": [0],
+        "explain": "A 正确。asked 的主语是 the editor。ask sb. to do sth. 中，宾语 the author 是 to check 的逻辑主语。句首 To avoid delays 说明编辑提出要求的目的。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The road being widened now will reopen in May. 对 being widened now 的理解哪项准确？",
+        "options": ["道路将于五月开始拓宽", "道路已完成拓宽", "道路目前正在拓宽", "道路本身在拓宽其他道路"],
+        "answer": [2],
+        "explain": "C 正确。being widened 是进行中的被动形式，相当于 that is being widened。in May 修饰 will reopen，说明重新开放的时间。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Having been turned down twice, the proposal was finally accepted. 哪种理解同时符合语态和先后关系？",
+        "options": ["提案先获通过，后两次遭拒", "提案否决了另外两项提议后获通过", "提案在两次表决中都获通过", "提案两次遭拒后终于获通过"],
+        "answer": [3],
+        "explain": "D 正确。turn down 在这里表示拒绝。been turned down 表明提案承受这一动作，having 构成的完成式把两次遭拒置于最终获通过之前。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The sea remaining calm, the crew continued the survey. 对句首结构的分析哪项正确？",
+        "options": ["remaining 与 continued 是并列谓语", "the sea 是 remaining 的逻辑主语，整个结构交代调查得以继续的背景", "the crew 是 remaining 的逻辑主语", "the sea 是 continued 的宾语"],
+        "answer": [1],
+        "explain": "B 正确。海面保持平静，船员继续调查。前半部分有自己的逻辑主语 the sea，remaining 没有独立时态，可展开为 As the sea remained calm。",
+        "difficulty": 2
+      },
+      {
+        "stem": "With all the seats ___, we had to stand at the back. 要表达“座位都已被占”，应填哪项？",
+        "options": ["occupying", "to occupy", "occupied", "having occupied"],
+        "answer": [2],
+        "explain": "C 正确。with 的宾语是 all the seats，座位被人占用。occupied 作宾语补足语，说明当时的状态。其余三项是主动形式。",
+        "difficulty": 2
+      },
+      {
+        "stem": "要表达“我在比较两张地图时，注意到一条新路”，哪句能让句首分词的逻辑主语与主句主语一致？",
+        "options": ["Comparing the two maps, I noticed a new road.", "Comparing the two maps, a new road caught my eye.", "Comparing the two maps, a new road was visible to me.", "Comparing the two maps, the location of a new road became clear to me."],
+        "answer": [0],
+        "explain": "A 正确。比较地图的人是 I。B、C 的主语是 a new road，D 的主语是 the location of a new road。即使句尾出现 me，也不能让它充当开头分词的常规逻辑主语。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The files having been backed up, the engineer shut down the server to replace a faulty fan. 哪组判断全部正确？",
+        "options": ["工程师先关机，文件才开始备份", "文件先完成备份，工程师关机是为了更换风扇", "文件自行备份，风扇负责关闭服务器", "工程师换完风扇才关机备份文件"],
+        "answer": [1],
+        "explain": "B 正确。the files 是独立主格的逻辑主语，having been backed up 表示备份已经完成。shut down 是主句谓语，to replace 表示关机的目的，单凭目的状语还不能断定风扇已换好。",
+        "difficulty": 3
+      },
+      {
+        "stem": "翻译并说明三个非谓语结构的作用。The storm having passed, the farmers walked into the fields to inspect the crops damaged by hail.",
+        "solution": "暴风雨过后，农民们走进田里，查看遭冰雹损坏的庄稼。\n\nThe storm having passed 是独立主格，说明暴风雨已结束。to inspect 表明农民下田的目的。damaged by hail 是后置定语，修饰 crops，庄稼是受损的一方。",
+        "explain": "共 5 分。译出农民下田的主干 1 分，说明独立主格及先后关系 1 分，目的 1 分，后置定语及其被动含义 1 分，整句译文通顺且信息完整 1 分。把查看译成已经查清结果，会多出原文未交代的信息。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写病句 Walking through the museum, an unusual clock caught my eye. 保留“我在博物馆里走时注意到一座特别的钟”的原意。写出两种改法，一种保留句首分词，一种保留原主句，并说明原句的问题。",
+        "solution": "改法一。Walking through the museum, I noticed an unusual clock.\n\n改法二。As I was walking through the museum, an unusual clock caught my eye.\n\n原句的 walking 没有自带逻辑主语，按常规会与主句主语 an unusual clock 对应，仿佛钟在博物馆里走。第一种改法让 I 作主句主语，第二种改法在时间从句中明确写出 I。",
+        "explain": "共 5 分。指出逻辑主语错位 1 分。每种改法各 2 分，其中满足指定结构 1 分，语义保留且语法正确 1 分。第二种也可用 While I was walking 或 As I walked。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e03b",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "词汇与句法",
+    "title": "倒装、省略与比较结构",
+    "intro": "学会把倒装句还原成普通语序，补出省略成分，找准比较双方，读清否定范围和倍数关系。",
+    "tags": ["部分倒装", "完全倒装", "状语从句省略", "比较对象", "倍数表达"],
+    "minutes": 27,
+    "sections": [
+      {
+        "title": "先找移到主语前面的词",
+        "body": "Rarely do we see the whole picture. 先把 we 放回 do 前面，再把表示一般现在时的 do 并回实义动词，得到 We rarely see the whole picture. 译为“我们很少能看到全貌”。rarely、never、seldom 等带否定意义的状语移到句首时，常引起部分倒装。\n\n部分倒装通常只把助动词、情态动词或 be 移到主语前。原句若只有一般现在时或一般过去时的实义动词，借用 do、does 或 did，实义动词用原形。完全倒装则可让整个谓语位于主语之前，如 At the end of the path stood a tower. 主语是 a tower。\n\n有时句首看似在提问，实际是省去 if 的条件从句。Had I known, I would have called. 可还原为 If I had known, I would have called. 译为“我要是早知道，就会打电话了”。这类结构先把 had 放回主语后，再在句首补上 if。"
+      },
+      {
+        "title": "看清 only 限制的范围",
+        "body": "Only when the fog lifted did the plane take off. 把 Only when the fog lifted 整块圈出，它是前置的时间状语。when 从句仍用 the fog lifted，倒装发生在主句。还原为 The plane took off only when the fog lifted. 译为“直到雾散，飞机才起飞”。\n\n换成 Only two planes took off. 时，only 限制主语中的数量，意思是“只有两架飞机起飞了”。这时主语本来就在句首，无须借助 did。"
+      },
+      {
+        "title": "补回状语从句中省去的成分",
+        "body": "When heated, the liquid expands. 试补成 When the liquid is heated，液体受热。While crossing the bridge, we saw a boat. 可补成 While we were crossing the bridge，过桥的是我们。两句省去的都是与主句主语相同的主语以及 be，补回时还要判断主被动和时态。\n\n有些简短表达另有固定补法。If necessary, call the office. 可补成 If it is necessary。这里的 it 指情况，无须把主句的动作执行者硬塞进去。"
+      },
+      {
+        "title": "比较时把两边写成同一类事物",
+        "body": "The rent in town is higher than that in the suburbs. 这里 that 代替前面的 rent，比较的是两处的租金。若被代替的是复数名词，可用 those，如 The rooms upstairs are larger than those downstairs.\n\n比较从句还常省去重复的动词。Lin reads more articles than I do. 中 do 代替前文的阅读动作，比较林和我各自读的文章数量。碰到 Lin trusts Pat more than Lee. 则要小心，Lee 可能是另一个被信任的人，也可能是另一个信任帕特的人，需要上下文判断。"
+      },
+      {
+        "title": "例题 · 一句里同时还原三种结构",
+        "body": "Only after the library extended its hours did students borrow twice as many books as they had the previous term.\n\n第一步，圈出 Only after 引导的时间状语。将 did students borrow 还原为 students borrowed。第二步，找比较对象。they 指学生，had 后面省去了 borrowed，比较的是两个时期学生借的书本数。第三步，twice as many books as 表示本期数量为上学期的两倍。\n\n合译为“图书馆延长开放时间后，学生借书的数量才达到上学期的两倍”。若上学期借了 800 本，本期就是 1600 本，增加 800 本，增幅为 100%。"
+      },
+      {
+        "title": "易错点 · 先判断比较的方向",
+        "body": "A is not as cheap as B. 表示 A 没有 B 便宜，所以 A 更贵。翻译前先确定形容词衡量的是便宜程度，别把结论说反。\n\n再看 The more carefully we plan, the fewer changes we need to make. 两处 the 与比较级搭配，表示“计划得越仔细，需要做的改动就越少”。第一处 more 修饰 carefully，第二处 fewer 修饰可数名词 changes，两边的变化方向可以相反。"
+      }
+    ],
+    "cards": [
+      {"front": "Rarely did she complain. 怎样恢复普通语序？", "back": "She rarely complained. 把 did 的过去时信息还给 complain，译为“她很少抱怨”。"},
+      {"front": "Only when 引导的时间状语放在句首，哪一部分倒装？", "back": "主句部分倒装，when 从句保持普通语序。Only when it stopped raining did we leave."},
+      {"front": "Only Maria knew the answer. 为什么没有倒装？", "back": "only 限制主语 Maria，没有把状语提前。全句表示只有玛丽亚知道答案。"},
+      {"front": "Unless otherwise stated, the prices include tax. 句首省略了什么？", "back": "可补为 Unless it is otherwise stated，意思是“除非另有说明”。"},
+      {"front": "比较句中的 that 和 those 常替代什么？", "back": "that 可替代前文的单数或不可数名词，those 可替代复数名词。把原名词补回去，检查比较双方是否同类。"},
+      {"front": "A has three times as many seats as B. 若 B 有 40 个座位，A 有多少？", "back": "A 有 120 个座位，比 B 多 80 个，增幅为 200%。倍数描述总量，增幅要扣除原来的基数。"}
+    ],
+    "questions": [
+      {
+        "stem": "Seldom ___ such a clear account of the incident. 选择合乎规范的倒装形式。",
+        "options": ["we have read", "have read we", "do we have read", "have we read"],
+        "answer": [3],
+        "explain": "D 正确。普通语序是 We have seldom read such a clear account of the incident. 否定意义的 seldom 前置，只把助动词 have 移到 we 之前，过去分词 read 留在后面。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Only after the second test ___ the fault. 选择合适的主句。",
+        "options": ["the engineers found", "did the engineers find", "did the engineers found", "found the engineers"],
+        "answer": [1],
+        "explain": "B 正确。only 限制的时间状语提前，主句部分倒装。did 已经表示过去时，后面的 find 须用原形。C 重复标记了过去时。",
+        "difficulty": 1
+      },
+      {
+        "stem": "下面哪句表示“只有三位读者要求退款”，且语序正确？",
+        "options": ["Only did three readers request a refund.", "Three readers requested only a refund.", "Only three readers requested a refund.", "Only three readers did requested a refund."],
+        "answer": [2],
+        "explain": "C 正确。only 限制主语中的人数，主句用普通语序。B 语法可通，但 only 限制的是退款这项要求，不能表达只有三人提出要求。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Beneath the old station lay a network of tunnels. 这句话的主语是哪一部分？",
+        "options": ["a network of tunnels", "the old station", "Beneath the old station", "tunnels"],
+        "answer": [0],
+        "explain": "A 正确。将地点状语移到后面，可还原为 A network of tunnels lay beneath the old station. 主语的中心词是 network，tunnels 是介词 of 的宾语。",
+        "difficulty": 1
+      },
+      {
+        "stem": "When stored in a dry place, these seeds remain usable for years. 句首部分怎样补全最恰当？",
+        "options": ["When these seeds store in a dry place", "When people are stored in a dry place", "When a dry place is stored", "When these seeds are stored in a dry place"],
+        "answer": [3],
+        "explain": "D 正确。主句主语 these seeds 与储存动作是被动关系，补出复数主语和 are。B 把储存对象换成了人，C 则误把地点当作储存对象。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The wages of skilled workers rose faster than ___ of trainees. 选择能避免重复且保持比较对象一致的代词。",
+        "options": ["those", "that", "it", "one"],
+        "answer": [0],
+        "explain": "A 正确。比较的是两组人的工资增长速度，空格代替复数名词 wages。those of trainees 相当于 the wages of trainees。that 不能替代此处的复数名词。",
+        "difficulty": 2
+      },
+      {
+        "stem": "A small theater sold three times as many tickets in June as it did in May. 五月卖出 240 张，六月比五月多卖多少张？",
+        "options": ["80 张", "240 张", "480 张", "720 张"],
+        "answer": [2],
+        "explain": "C 正确。六月销量为 240 × 3，即 720 张。题目问多卖的数量，还要减去五月的 240 张，得到 480 张。D 是六月总量。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The new route is not as short as the old one, but it is safer. 原文明确支持哪项判断？",
+        "options": ["新路线更短，也更安全", "新路线更长，但更安全", "两条路线一样长，新路线更安全", "新路线更长，也更危险"],
+        "answer": [1],
+        "explain": "B 正确。not as short as 表示在“短”这个尺度上不及旧路线，即路程更长。but 后面的 it 指新路线，safer 表示更安全。",
+        "difficulty": 2
+      },
+      {
+        "stem": "作者想明确表达“林比李更信任帕特”，即比较林和李对帕特的信任程度。哪种写法能消除歧义？",
+        "options": ["Lin trusts Pat more than Lin trusts Lee.", "Lin trusts Lee more than Pat does.", "Lin trusts Pat more than Lee.", "Lin trusts Pat more than Lee does."],
+        "answer": [3],
+        "explain": "D 正确。Lee does 可还原为 Lee trusts Pat，比较两个信任者。A 比较林信任的两个人，B 把共同的信任对象换成了李，C 省略过多，留下两种读法。",
+        "difficulty": 3
+      },
+      {
+        "stem": "翻译并还原结构。Only when the second gate opened did the crowd move faster than it had before. 写出主句的普通语序，说明 it 指代什么、had 后省略了什么。",
+        "solution": "直到第二道门打开，人群才比之前移动得更快。\n\n先移开句首的时间状语，主句连同比较部分还原为 The crowd moved faster than it had before. 主句的过去时由 did 转回实义动词，move 变为 moved。比较从句中的 it 指 the crowd，had 后省略了 moved，完整形式是 than it had moved before。",
+        "explain": "共 5 分。译出“直到……才”1 分，人群移动速度与之前相比更快 1 分，恢复主句语序和过去时 1 分，指出 it 的所指 1 分，补对 moved 1 分。when 从句本身不需要倒装。",
+        "difficulty": 3
+      },
+      {
+        "stem": "把两句合成一个以 The more 开头的比较句，并译成中文。We check the data more carefully. We leave fewer errors in the report. 保留原句中的动作和变化方向。",
+        "solution": "The more carefully we check the data, the fewer errors we leave in the report.\n\n我们核对数据越仔细，报告中留下的错误就越少。",
+        "explain": "共 5 分。两个 the 与比较级配对 1 分，more carefully 正确修饰 check 1 分，fewer 修饰复数 errors 1 分，保留两处主谓结构及原意 1 分，译文方向正确且通顺 1 分。careful 是形容词，此处需用副词 carefully。",
+        "difficulty": 2
+      }
+    ]
+  }
+]

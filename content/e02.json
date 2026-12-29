@@ -1,0 +1,452 @@
+[
+  {
+    "id": "e02a",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "长难句主干与插入语",
+    "intro": "遇到主谓相隔很远的句子，先找出谁做了什么，再把插入语中的观点来源、语气和限制条件译回来。",
+    "tags": [
+      "谓语动词",
+      "主语中心词",
+      "插入语",
+      "系表结构",
+      "倒装"
+    ],
+    "minutes": 25,
+    "sections": [
+      {
+        "title": "先圈动词，再判断谁管全句",
+        "body": "读到长句，先圈出能体现时态或带情态动词的谓语动词组。may have been delayed 合起来只算一组，may 表示可能，have been delayed 表示完成和被动，整组可译为“可能已经被耽搁”。别把助动词拆成几个动作。\n\n再看这些动词各自有没有主语。关系词或连词引出的分句常有自己的谓语。先划出这些分句的范围，回到外层找主句谓语。遇到过去式与过去分词同形的词，先用主被动关系试读。the data collected by the team 中，数据是被收集的，collected by the team 是修饰语。"
+      },
+      {
+        "title": "沿着中心词找齐主干",
+        "body": "The results of a survey of local shops remain uncertain. 从 remain 往前找，整段 The results of a survey of local shops 作主语。两个 of 短语一层套一层，最外面的中心词是 results。复数形式 remain 也能帮你核对。\n\n读到系动词 remain 还要追问“仍然怎样”，补上表语 uncertain 才能表达“调查结果仍不确定”。遇到 put the books on the shelf 一类结构，地点也关系到意思是否完整。别把所有介词短语都划掉。"
+      },
+      {
+        "title": "括起插入语，记下是谁的判断",
+        "body": "逗号、成对的破折号和括号都可以提示插入成分。先试着把中间一段括起来，看两侧能否接成结构完整、意思连贯的句子。再给括起的成分分工。in our view 标明观点，the editor admits 提示说话人及其态度，in all likelihood 表示说话人认为某事很有可能发生。\n\n有些补充信息会直接影响理解。The plan, in theory, saves time. 只说理论上能节省时间。删去 in theory 后，译文就可能把设想写成已经实现的效果。"
+      },
+      {
+        "title": "把限定范围和补充说明分开",
+        "body": "先读第一句。Students who arrived early found seats. 这里 who arrived early 圈定了“早到的学生”，原句没有交代其余学生能否找到座位。The students, who arrived early, found seats. 这里用逗号隔开的从句补充说明前面提到的这群学生都到得早。\n\n两句都能提取出“学生找到了座位”的意思，但翻译第一句时必须把“早到的”放回去。考题若把某个群体的情况推广到全体，先回查主语旁边有没有这类限定。"
+      },
+      {
+        "title": "例题 · 两个过去式夹着一个情态动词",
+        "body": "The cost of keeping the reading rooms open, the director warned, could rise sharply if energy prices increased.\n\n第一步，圈出 warned、could rise 和 increased。if 引出条件，increased 属于 prices。两处逗号之间的 the director warned 有独立的主谓，说明警告来自馆长。\n\n第二步，把主语读到 open 为止。of 后交代哪一笔费用，keeping 的宾语是 the reading rooms，open 说明阅览室保持的状态。主句骨架为 The cost could rise。\n\n第三步，把涨幅、条件和信息来源放回去。可译为“馆长警告说，如果能源价格上涨，维持阅览室开放的费用可能会大幅增加。”原句没有断言能源已经涨价。"
+      },
+      {
+        "title": "易错点 · 逗号和语序都可能误导你",
+        "body": "At noon, the doors opened, and visitors entered. 两个逗号分别标出开头的时间状语和并列分句的边界。若把中间整段当插入语拿掉，and 就失去了前面的并列项。\n\nOnly after the vote did the members speak freely. 句首先出现的是时间状语。把助动词 did 与 speak 放在一起看，还原为 the members spoke freely，再译出“直到表决后，成员们才畅所欲言”。碰到倒装，先找动词组中间的主语。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "may have been revised 包含几组谓语？如何保留语气和语态？",
+        "back": "一组。may 表示可能，have been revised 表示已经被修改。可译为“可能已被修订”。"
+      },
+      {
+        "front": "如何找出 The quality of the samples 的中心词？",
+        "back": "先括起 of the samples，剩下的 quality 是主语中心词。一般现在时搭配单数谓语。"
+      },
+      {
+        "front": "两个逗号之间的内容一定可以暂时拿掉吗？",
+        "back": "先检查去掉后两侧能否正常衔接，再核对逗号是否分别承担列举、状语分隔或连接分句等功能。"
+      },
+      {
+        "front": "判断某段是插入语后，翻译时还要检查什么？",
+        "back": "检查信息来源、说话人态度、判断力度和适用范围。试读时可略过，译文中要保留其作用。"
+      },
+      {
+        "front": "The road remained closed 中，closed 为什么要留在骨架里？",
+        "back": "remained 在这里作系动词，closed 作表语，说明道路持续处于封闭状态。"
+      },
+      {
+        "front": "Only then did the team act. 如何恢复常规语序并保留强调？",
+        "back": "The team acted only then. 助动词 did 承担过去时，主语是 the team，译为“直到那时团队才采取行动”。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The arrival of several boxes of donated books has changed our plans. 主语的中心词是哪一个？",
+        "options": [
+          "boxes",
+          "arrival",
+          "books",
+          "plans"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。两个 of 短语说明什么东西到了，整件事的中心是 arrival。单数助动词 has 与它呼应。plans 在谓语之后作宾语。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The windows facing the garden may have been replaced during the winter. 哪一项是主句完整的谓语动词组？",
+        "options": [
+          "facing",
+          "have been replaced",
+          "may have",
+          "may have been replaced"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。facing the garden 修饰 windows。may 表示推测，have been replaced 表示完成和被动。B 漏掉了推测语气，C 缺少实义动词。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The explanation, to my surprise, sounded reasonable. 去掉插入语后，哪一项保留了完整的主系表结构？",
+        "options": [
+          "The explanation sounded reasonable.",
+          "The explanation sounded.",
+          "My surprise sounded reasonable.",
+          "The explanation surprised me."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。to my surprise 表示说话人的反应。sounded 在此作系动词，需要 reasonable 说明这个解释听起来怎样。D 把说话人的反应改成了主句内容。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The new route, drivers say, saves little time at rush hour. 根据原句，哪种理解最准确？",
+        "options": [
+          "司机说，新路线在高峰时段很省时间。",
+          "有人建议司机在高峰时段改走新路线。",
+          "据司机说，新路线在高峰时段省不了多少时间。",
+          "据司机说，新路线在任何时候都无法节省时间。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。drivers say 交代消息来源。little time 带有“时间很少”的否定意味，at rush hour 又限定了时段。D 把程度和时段都扩大了。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The notes left by the previous editor helped us identify the missing pages. 哪一项正确说明了 left 和 helped 的作用？",
+        "options": [
+          "两者都是以 notes 为主语的并列谓语。",
+          "left 引出修饰 notes 的过去分词短语，helped 是主句谓语。",
+          "left 是主句谓语，helped 修饰 editor。",
+          "left 和 helped 都在修饰 notes，identify 是主句谓语。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。笔记是被上一任编辑留下的，left by the previous editor 可展开成 that were left by the previous editor。主句为 The notes helped us identify the missing pages，其中 identify 接在 helped us 后。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The revised schedule, at least on paper, gives each patient more time with a doctor. 插入部分对判断有何影响？",
+        "options": [
+          "它把判断限定在书面安排层面，实际执行情况仍待观察。",
+          "它说明纸质日程表比电子版更容易使用。",
+          "它表明所有患者实际就诊时间都已经延长。",
+          "它说明制定日程时至少消耗了一张纸。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。on paper 在此指按书面计划来看，at least 给实际效果留出余地。C 把计划所示的变化当成已观察到的结果。",
+        "difficulty": 2
+      },
+      {
+        "stem": "下列哪一句中，若删去两个逗号之间的全部内容，剩余部分就无法组成完整、连贯的原句主干？",
+        "options": [
+          "The repair, in my opinion, can wait.",
+          "The repair, the owner insists, can wait.",
+          "The repair, though expensive, can wait.",
+          "After lunch, the owner called, and we discussed the repair."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第一处逗号隔开时间状语，第二处逗号标出并列分句的分界。拿掉 the owner called 后，and 前只剩时间状语。其余三项都能保留 The repair can wait。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Only after a second inspection did the engineers declare the bridge safe. 对主句结构的分析，哪一项正确？",
+        "options": [
+          "inspection 是主语，did 是实义动词。",
+          "engineers 是主语，safe 修饰 engineers。",
+          "engineers 是主语，the bridge 是宾语，safe 是宾语补足语。",
+          "the bridge 是主语，safe 是主语补足语。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。将部分倒装恢复为 the engineers declared the bridge safe，便能看出工程师宣布的是大桥安全。safe 说明宾语 the bridge 的状态，did 在原句中承担过去时。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The figures, incomplete as they are, do suggest a decline in demand. 哪一项同时保留了让步和强调？",
+        "options": [
+          "因为数字不完整，所以无法判断需求变化。",
+          "数字一旦补齐，就能证明需求下降。",
+          "这些数字虽然不完整，却足以证明需求一定会下降。",
+          "这些数字虽不完整，却的确显示出需求下降的迹象。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。incomplete as they are 相当于 although they are incomplete。do 强调 suggest，但 suggest 仍表示“显示出迹象”。C 把证据力度抬高到了必然、确证的程度。",
+        "difficulty": 3
+      },
+      {
+        "stem": "The library's decision to extend its hours, several students argued, would make evening study easier but would not solve the shortage of seats. 两个 would 所在动词组共用的主语中心词是哪一个？",
+        "options": [
+          "decision",
+          "library",
+          "students",
+          "study"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。to extend its hours 说明决定的内容，several students argued 标明观点来源。but 并列 would make 与 would not solve，两者都描述这项决定会带来的影响。library's 是所有格修饰语。",
+        "difficulty": 3
+      },
+      {
+        "stem": "拆解并翻译下句。写出主语中心词、主句谓语动词组、插入语的作用，并给出完整译文。The maps drawn by local volunteers, the guide explained, had been checked twice before the trip.",
+        "solution": "主语中心词是 maps，drawn by local volunteers 修饰地图。主句谓语动词组为 had been checked，表示在过去的参照时间之前已完成的被动动作。the guide explained 标明解释来自导游。参考译文为“导游解释说，当地志愿者绘制的地图在出发前已经核对过两遍了。”",
+        "explain": "共 5 分。找准 maps 及修饰关系 1 分，写全 had been checked 1 分，识别插入语及其来源 1 分，译出出发前已核对 1 分，保留两遍且译文通顺 1 分。不要把 drawn 误读为主句的过去式。",
+        "difficulty": 2
+      },
+      {
+        "stem": "有人将下句译为“主任保证培训会消除错误”。请写出主句的两个并列谓语动词组，指出误译之处并重译。The proposed training, the director cautioned, might reduce errors but could hardly eliminate them.",
+        "solution": "并列的谓语动词组是 might reduce 和 could hardly eliminate，共用主语 The proposed training。cautioned 表示提醒人们谨慎，might 只表示可能，hardly 带有近乎否定的意义，them 指 errors。参考译文为“主任提醒说，拟议中的培训也许能减少错误，但几乎不可能将其彻底消除。”",
+        "explain": "共 6 分。两个动词组各 1 分，辨明主任是在提醒而非保证 1 分，保留 might 的不确定性 1 分，译出 hardly 的近否定意义 1 分，译准拟议中的培训及两分句的转折关系 1 分。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e02b",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "多重从句拆解",
+    "intro": "学会逐层确定从句的起点、终点和作用，读懂省略关系词、从句嵌套和并列结构，避免译错修饰对象。",
+    "tags": [
+      "名词性从句",
+      "定语从句",
+      "状语从句",
+      "关系词省略",
+      "并列与嵌套"
+    ],
+    "minutes": 30,
+    "sections": [
+      {
+        "title": "用方括号标出句子的层次",
+        "body": "给每组谓语找主语，再从引导词出发，尝试用方括号标出它管到哪里。The editor knew [that the story [which we submitted] needed work]. 先配对 we 和 submitted，再配对 the story 和 needed，最外层是 The editor knew。\n\n可以把一个从句临时替换成短语来验算。将 which we submitted 换成“我们交的”，发现它修饰 story。再把整个 that 从句换成 this，The editor knew this 依旧成立，说明这一层回答“编辑知道什么”。"
+      },
+      {
+        "title": "同一个 that，先查后面缺什么",
+        "body": "The claim that the author made was disputed. 读到 the author made 时，要追问作者提出了什么。缺少的宾语由指向 claim 的 that 充当，因此这里是定语从句，意思是“作者提出的说法”。\n\nThe claim that the figures were wrong was disputed. 这里 the figures were wrong 结构完整，直接告诉你说法的内容，即“这些数字有误”。中间是同位语从句，that 只起连接作用。判断时结合两条线索，既查成分是否齐全，也看从句是在挑出某项事物，还是交代它的内容。"
+      },
+      {
+        "title": "从句成分齐全，也可能在修饰名词",
+        "body": "The town where we met has changed. 即使 we met 本身完整，where we met 仍是定语从句，因为 where 相当于 in the town，在从句里说明地点，整段回答“哪座小镇”。不能把判断 that 的方法直接套在 where 上。\n\n对比 I remember where we met. 这里 where 前没有表示地点的先行词，整个从句直接作 remember 的宾语。先找从句接在什么词后，再问它发挥什么作用。若是间接问句，内部用陈述语序，如 I wonder where the train stops. 不要把一般疑问句中的助动词倒装搬进来。"
+      },
+      {
+        "title": "看不见关系词时，找句中的空位",
+        "body": "The book I thought you wanted has arrived. book 后紧接 I thought，里面又有 you wanted。暂时还原成 I thought [you wanted the book]，就能看出 book 是 wanted 的宾语。整个 I thought you wanted 修饰 book，外层谓语直到 has arrived 才出现。\n\n在限定性定语从句中，作宾语的关系代词常可省略。但 The book that won the prize has arrived 中，that 直接作 won 的主语，不能照此省掉。"
+      },
+      {
+        "title": "例题 · 从外层提问，再从内层回译",
+        "body": "What puzzled the staff was that visitors who had booked online still waited outside until the doors opened.\n\n第一步，找出连接两边的 was。左边 What puzzled the staff 整体作主语，what 在里面作 puzzled 的主语，译成“让工作人员困惑的事”。右边 that 引出表语从句，具体解释这件事。\n\n第二步，在表语从句里把 who had booked online 还给 visitors，圈定提前在网上预约的访客。第三步，找出 waited 的时间边界，until the doors opened 表示一直等到开门。\n\n合起来可译为“让工作人员困惑的是，已经在网上预约的访客仍在门外一直等到开门。”注意 still 所表达的出乎意料。"
+      },
+      {
+        "title": "易错点 · 并列的两项归谁管",
+        "body": "The manager said that sales had fallen and that costs had risen. 两个 that 从句并列，都在 said 的范围内，经理说了两件事。翻译时可用一个“经理说”统领后面的两项内容。\n\n再看 The manager said that sales had fallen and then closed the meeting. 这里 closed the meeting 与 said 并列。结合动词含义判断，结束会议的人是经理。遇到 and，先找它左右能配成一对的动词或从句，再用主语和语义核对。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "给嵌套从句加括号时，怎样判断一层在哪里结束？",
+        "back": "给每个谓语配主语，补回从句中由关系词代替的成分，再看下一个谓语属于哪一层。把从句换成简短成分，检查外层能否衔接。"
+      },
+      {
+        "front": "the news that she shared 与 the news that she had won 中的 that 各起什么作用？",
+        "back": "前者作 shared 的宾语，引出定语从句。后者只起连接作用，引出说明消息内容的同位语从句，she had won 本身结构完整。"
+      },
+      {
+        "front": "The file you requested is ready. 省略的关系词在哪儿，作什么成分？",
+        "back": "在 file 和 you 之间，可补入 that 或 which，作 requested 的宾语。外层谓语是 is。"
+      },
+      {
+        "front": "What she discovered surprised us. 两个动词的主语分别是什么？",
+        "back": "discovered 的主语是 she，what 作它的宾语。surprised 的主语是整个 What she discovered。"
+      },
+      {
+        "front": "We wonder where the bus stops. 为什么不用 where does the bus stop？",
+        "back": "where 引出嵌入句中的间接问句，内部采用陈述语序，主语 the bus 放在谓语 stops 之前。"
+      },
+      {
+        "front": "遇到 and that 时，怎样判断它与前文哪一层并列？",
+        "back": "向前寻找结构和功能相同的从句，再核对两项能否接受同一个动词或名词的支配。译文要保留共同的信息来源。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The report that the committee released shows that fewer people drive to work. 主句的谓语动词是哪一个？",
+        "options": [
+          "released",
+          "drive",
+          "shows",
+          "work"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第一个 that 引出修饰 report 的定语从句，第二个 that 引出 shows 的宾语从句。两侧简化后是 The report shows something。work 在 to work 中是名词。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The idea that every child should have a quiet place to read won broad support. that 引出的从句有什么作用？",
+        "options": [
+          "说明 idea 的具体内容",
+          "表示 won 的时间",
+          "作 have 的宾语",
+          "修饰 support 并补足从句中缺失的主语"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。every child should have a quiet place to read 主谓宾齐全，表达了倡议的具体内容。that 引出同位语从句。won broad support 是外层谓语和宾语。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The chair I ordered last week arrived this morning. 若在 chair 后补入 which，它在从句中作什么成分？",
+        "options": [
+          "arrived 的主语",
+          "ordered 的主语",
+          "表示时间的状语",
+          "ordered 的宾语"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。把从句还原为 I ordered the chair last week，缺失的位置就在 ordered 后面。整句的主语中心词是 chair，arrived 属于外层。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What the team needs is a room where members can talk freely. 哪一项是主句的完整主语？",
+        "options": [
+          "the team",
+          "What the team needs",
+          "a room",
+          "where members can talk freely"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。主句为“某物是一个房间”，is 前的整段作主语。the team 只是 needs 的主语，what 在内层作 needs 的宾语。where 从句修饰 room。",
+        "difficulty": 1
+      },
+      {
+        "stem": "请选择能补全句子的选项。The tutor asked whether we knew _____ before the building closed.",
+        "options": [
+          "where could we return the books",
+          "where did we return the books",
+          "where we could return the books",
+          "where we could returned the books"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。asked 后面嵌有 whether 从句，knew 后又接 where 引出的间接问句，应用主语在前的陈述语序。A、B 使用了直接问句的倒装语序，D 在情态动词后误用了过去式。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The museum announced that the gallery would reopen in May and that tickets would remain free. 根据句法，哪些信息明确属于博物馆公布的内容？",
+        "options": [
+          "只有票价不变",
+          "只有展厅重开的时间",
+          "展厅重开的时间和五月的参观人数",
+          "展厅重开的时间和继续免票的安排"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。两个 that 构成清楚的并列标记，would reopen 与 would remain 各有自己的主语。两项都受 announced 支配，句中没有关于参观人数的内容。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The editor rejected the argument that the reviewer had challenged. 在不改变原意的前提下，哪一项把内层修饰关系还原成了完整句？",
+        "options": [
+          "The reviewer had challenged the argument.",
+          "The argument had challenged the reviewer.",
+          "The editor had challenged the reviewer.",
+          "The reviewer had rejected the editor."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。had challenged 的主语是 the reviewer，宾语由关系代词 that 代替，其先行词是 the argument。编辑否决论点属于外层信息。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The bus that the hotel clerk said we should take never came. 关系词 that 在最内层补足的是哪一个位置？",
+        "options": [
+          "said 的主语",
+          "take 的宾语",
+          "came 的宾语",
+          "should take 的主语"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。先还原 the hotel clerk said [we should take the bus]。店员说的是我们应当乘那辆车，缺口在 take 后。主句 The bus never came 表明那辆车一直没来。",
+        "difficulty": 3
+      },
+      {
+        "stem": "When the doors opened, the readers who had been waiting outside saw that half the desks were already occupied. 哪一项正确说明了三处从句的关系？",
+        "options": [
+          "When 从句修饰 desks，who 从句说明开门时间，that 从句修饰 readers。",
+          "When 从句作 saw 的宾语，who 从句修饰 doors，that 从句表示原因。",
+          "When 从句表示时间，who 从句修饰 desks，that 从句说明等候的原因。",
+          "When 从句说明读者看到这一情况的时间，who 从句修饰 readers，that 从句作 saw 的宾语。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。主干是 the readers saw something。看到了什么由 that 从句交代，哪些读者由 who 从句限定，什么时候看到则由句首 When 从句交代。等候这一动作早于开门时的见闻。",
+        "difficulty": 2
+      },
+      {
+        "stem": "That the path we had used for years was now closed surprised everyone who lived nearby. 下列哪一项准确概括了主句的主谓关系？",
+        "options": [
+          "那条小路使所有人关闭了附近的道路。",
+          "住在附近的人对使用小路多年感到惊讶。",
+          "惯常使用的小路如今被封闭，这件事让附近居民感到惊讶。",
+          "所有人都很惊讶有人搬到了小路附近。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。句首 That 一直管到 closed，整个从句作 surprised 的主语。其中 we had used for years 修饰 path，who lived nearby 限定 everyone。引发惊讶的是封路这件事。",
+        "difficulty": 3
+      },
+      {
+        "stem": "假定我们得到消息时，房租还没有上涨。请用方括号标出三处从句，分别说明作用，指出省略的关系词在从句中作什么成分，并翻译。We learned that the shop our neighbors recommended would close when the rent went up.",
+        "solution": "We learned [that the shop [our neighbors recommended] would close [when the rent went up]]. 最外层 that 从句作 learned 的宾语。our neighbors recommended 是修饰 shop 的限定性定语从句，省略的关系词作 recommended 的宾语。when 从句说明商店将于何时停业。参考译文为“我们得知，邻居们推荐的那家商店会在房租上涨时停业。”",
+        "explain": "共 6 分。三处边界及功能各 1 分，指出省略的关系词作宾语 1 分，译准邻居推荐商店 1 分，保留将来停业和房租上涨之间的时间关系 1 分。得知消息时房租尚未上涨，因此这里的 when 从句说明停业时间，不能修饰 learned。",
+        "difficulty": 2
+      },
+      {
+        "stem": "拆解并翻译下句，写出主句主语、表语从句以及what 在主语从句中的作用及最后两个 that 从句共同依附的动词。What the audit revealed was that the manager knew both that the figures were incomplete and that the deadline could not be met.",
+        "solution": "主语为 What the audit revealed，what 作 revealed 的宾语。表语从句为 that the manager knew both that the figures were incomplete and that the deadline could not be met。both 和 and 标明最后两个 that 从句并列，均作 knew 的宾语，一项是数据不完整，另一项是无法按期完成。参考译文为“审计发现，经理知道数据并不完整，也知道无法按期完成任务。”",
+        "explain": "共 6 分。主语边界正确 1 分，说明 what 的作用 1 分，表语从句边界完整 1 分，确认两个从句同受 knew 支配 1 分，译准两项内容各 1 分。第二项也属于经理知情的范围，译文重复“知道”有助于消除歧义。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

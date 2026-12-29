@@ -1,0 +1,384 @@
+[
+  {
+    "id": "e16a",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "写作",
+    "title": "建议信的措施与理由",
+    "intro": "从收信人的权限和实际困难出发，写出两条有依据、能执行的建议，再检查语气和任务完成度。",
+    "tags": [
+      "应用文",
+      "建议信",
+      "建议句型",
+      "因果衔接",
+      "作文自评"
+    ],
+    "minutes": 28,
+    "sections": [
+      {
+        "title": "读题先找谁来做",
+        "body": "读到 give suggestions，先圈收信人，再把每个要求改写成一个问题。给同学提学习建议，可以写他今晚就能试的做法。给图书馆馆员提建议，则应考虑他能发布什么信息、能调整哪项服务。题目要求两条建议并分别说明理由，就在草稿上留两行，每行写清“谁做什么，解决什么困难”。\n\n例如，新生常把小组讨论室的预约流程弄混，馆员 Ms Reed 征求意见。用 Li Ming 署名，写一封约 100 词的英文信，提出两项改进，并说明每项的作用。这里的字数和署名均按这道练习设定。"
+      },
+      {
+        "title": "把笼统意见改成具体动作",
+        "body": "先拆开“弄混”的过程。第一次预约时，新生可能找不到入口。提交申请后，又可能误以为已经订好。于是第一条写“在门边贴直达预约页的二维码”，理由是省去搜索网站的步骤。第二条写“把申请状态标在回执上”，理由是帮助学生区分待审核和已确认。\n\n比较 Improve the booking system. 和 Could you add a booking link beside each room number on the library website? 后一句交代了动作、对象和位置。接一句 This would let students check availability without opening a separate search page. 就能看出这项改动如何帮到读者。"
+      },
+      {
+        "title": "检查理由有没有跳步",
+        "body": "试读这组句子。Please send a reminder a day before each reserved time slot. This would make the library more popular. 提醒邮件能直接提高图书馆的人气吗？中间缺了几步。把第二句改成 Students could then cancel a booking they no longer need, freeing the room for others. 读者就能顺着提醒、取消、释放房间的次序理解理由。考场上优先写最靠近措施的结果，既省字数，也容易说清。"
+      },
+      {
+        "title": "原创例信与逐段核对",
+        "body": "Dear Ms Reed,\n\nThank you for asking how the library could make it easier for new students to book a group study room.\n\nCould you place a QR code beside each door and link it directly to the booking page? Students could then check available times without searching the library website.\n\nI also suggest adding a clear status line to each email receipt. A label such as “Pending” or “Confirmed” would help students tell whether they need to wait before making plans with their group.\n\nI would be happy to try out the new process and share my experience.\n\nYours sincerely,\nLi Ming\n\n开头回应征询，中间每段各解决一个问题。第一段建议后写节省的步骤，第二段用两个状态词解释改动。结尾只承诺自己能做的事。删掉任何一段建议后的第二句，再读一遍，你会发现收信人仍知道做法，却少了采纳它的理由。"
+      },
+      {
+        "title": "易错辨析与交卷前自评",
+        "body": "表达建议可用 suggest doing 或 suggest that somebody do something。要明确谁来做，可以写 I suggest that the library add a link. 也可用 advise somebody to do。避免把两种结构拼成 suggest somebody to do。向管理人员提议时，Could you consider doing ...? 比直接命令留出了商量空间。\n\n用 10 分做练习自评。来意和问题明确占 2 分，两项建议各占 3 分，其中具体动作 1 分、实施细节 1 分、对应理由 1 分。称呼、落款和语气合适占 1 分，句法及拼写准确占 1 分。最后圈出两个动作，分别连到它的理由。如果两条都只能连到“很有帮助”，就补上读者具体能少做哪一步。此量表仅供自练。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "一条可执行的建议要回答哪三个问题？",
+        "back": "谁来做，具体做什么，这样做能解决什么困难。"
+      },
+      {
+        "front": "怎样用 suggest 表达“我建议延长开放时间”？",
+        "back": "I suggest extending the opening hours. 或 I suggest that the library extend its opening hours."
+      },
+      {
+        "front": "怎样礼貌地请负责人考虑增设指示牌？",
+        "back": "Could you consider putting up more signs? 注意 consider 后接动名词。"
+      },
+      {
+        "front": "怎样用一句话说明在确认邮件中列出房间号的好处？",
+        "back": "This would help students find the right room when they arrive. 用具体结果说明好处。"
+      },
+      {
+        "front": "写完两条建议后，怎样检查它们是否重复？",
+        "back": "圈出两个核心动作和各自解决的问题。若两句都在说同一个动作，换一个环节重新想办法。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "校图书馆请你就周末排队过长提出两项改进并解释理由。哪一组提纲覆盖了全部要求？",
+        "options": [
+          "说明排队多长、自己等了多久，再请求回复",
+          "开放备用借书台以分流，再设置独立还书点以减少混排",
+          "延长周末开放时间，增设自助借书机，再感谢馆员",
+          "开放备用借书台，说明能分流并缩短等待时间"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 有两个不同动作，每个都有理由。C 只列措施，D 给同一个措施列出两种效果，仍缺第二项建议。",
+        "difficulty": 1
+      },
+      {
+        "stem": "要向食堂负责人建议在菜单上标注素食，哪一句同时写清了动作和目的？",
+        "options": [
+          "I hope the dining hall will be more helpful to students.",
+          "Many students have trouble finding vegetarian meals.",
+          "The menu could use some changes in the near future.",
+          "Could you mark vegetarian dishes with a leaf so students can spot them quickly?"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 用 mark 指明怎么改，用 so 引出学生能更快识别素食的结果。B 只写出问题，C 没有说明具体改动。",
+        "difficulty": 1
+      },
+      {
+        "stem": "选择语法正确的建议句。",
+        "options": [
+          "I suggest posting the weekly schedule online.",
+          "I suggest the team to post the weekly schedule online.",
+          "I suggest to post the weekly schedule online.",
+          "I suggest that the team posting the weekly schedule online."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 用 suggest doing。也可说 I suggest that the team post ...。B 混用了 advise 的句型，C 的不定式和 D 从句里的 posting 均不合适。",
+        "difficulty": 1
+      },
+      {
+        "stem": "给宿舍管理员写信时，哪一句最适合作为礼貌、具体的改进建议？",
+        "options": [
+          "You should have fixed the lights long ago.",
+          "It is your duty to do something immediately.",
+          "Could you arrange a weekly check of the hallway lights?",
+          "Why have you failed to deal with this obvious problem?"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 用问句提出可执行的检查频率和对象，语气适合协商。A 和 D 侧重追责，B 用命令口吻且没有具体方案。",
+        "difficulty": 1
+      },
+      {
+        "stem": "为下面的建议补一句直接对应的理由。Could you include a map in the welcome email?",
+        "options": [
+          "This would make it easier to remember the registration deadline.",
+          "New students could then find the check-in desk without asking for directions.",
+          "Students could then change their email addresses more often.",
+          "It would help staff count the number of visitors at the door."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 中的 find the check-in desk 正好是地图能帮助完成的任务。A 同属迎新话题，却需要日期提醒才能直接产生该效果。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第一条建议是 Put the recycling rules on a poster by each bin. 哪一条补充建议采用了不同的具体措施？",
+        "options": [
+          "Display posters about recycling beside the bins.",
+          "Use a poster to explain the rules at each bin.",
+          "Place printed notices about the rules next to every bin.",
+          "Give each type of bin a different color to help students sort waste."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 改变垃圾桶本身的辨识方式。前三项都在重复张贴规则，措辞变化没有增加新措施。",
+        "difficulty": 2
+      },
+      {
+        "stem": "一名同学要向写作中心提议开设晚间咨询。将三个句子排成“困难、措施、效果”的顺序。① They could then get feedback after class. ② Many students have labs during your office hours. ③ Could you offer one evening session a week?",
+        "options": [
+          "①③②",
+          "③②①",
+          "②③①",
+          "②①③"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 先用②指出时间冲突，③提出晚间咨询，①中的 They 指学生，then 承接增设咨询后的结果。D 在措施提出前就写结果，逻辑跳跃。",
+        "difficulty": 2
+      },
+      {
+        "stem": "假设给学生会提出设置临时寄存柜的建议，尚未试行，也没有调查数据。哪一句最准确地说明预期好处？",
+        "options": [
+          "This could give visitors a place to leave heavy bags during the tour.",
+          "This has already reduced the number of lost bags by half.",
+          "Every visitor will certainly be satisfied with the lockers.",
+          "A survey proves that all visitors want this service."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 用 could 表达合理的预期作用。B 和 D 把缺乏依据的结果写成事实，C 对所有人的反应作了过度保证。",
+        "difficulty": 2
+      },
+      {
+        "stem": "修改两句建议信正文。原文为 I suggest you to improve the notice board. It will be very useful. 已知新生常因过期海报误记报名日期。保留 suggest，改成一项具体建议和一个对应理由。",
+        "solution": "I suggest removing outdated posters from the notice board every Friday. This would help new students avoid confusing old registration deadlines with current ones.\n\n练习共 4 分。suggest 结构正确 1 分，指出要处理过期海报 1 分，写出执行时间或方式 1 分，解释与报名日期的联系 1 分。",
+        "explain": "先改掉 suggest you to，再让 improve 落到具体动作上。换用 I suggest that you remove ... 同样可以。理由要说明学生原来会犯什么错。",
+        "difficulty": 2
+      },
+      {
+        "stem": "原创写作练习。校园自行车租借处负责人 Mr Allen 想让第一次租车的学生更容易完成租还流程。写一封约 100 词的英文建议信，分别就取车和还车提出一项具体建议，并解释每项建议的作用。署名 Li Ming。",
+        "solution": "Dear Mr Allen,\n\nThank you for asking how to make the bike rental service easier for students who are using it for the first time.\n\nCould you put a short guide on each bike showing how to unlock it? Students could follow the pictures even if they were unfamiliar with the app.\n\nI also suggest sending a message as soon as a bike is returned successfully. This would let riders know that the rental period has ended and that they can safely leave the station.\n\nI would be glad to test the service with a few classmates.\n\nYours sincerely,\nLi Ming\n\n练习共 10 分。回应征询并点明新手需求 2 分。取车、还车各 3 分，每项按动作、细节、理由各 1 分。称呼、署名和语气 1 分，语言准确 1 分。",
+        "explain": "自评时在两条建议旁分别标出“取”和“还”。即使写了两项很好的取车措施，也会漏掉还车要求。可以换成现场演示、还车指示灯等合理方案。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e16b",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "写作",
+    "title": "邀请信的安排与回复",
+    "intro": "学会从受邀者的角度安排活动信息，清楚交代邀请缘由、具体任务和回复方式，写完能逐项自查。",
+    "tags": [
+      "应用文",
+      "邀请信",
+      "活动安排",
+      "礼貌请求",
+      "作文自评"
+    ],
+    "minutes": 27,
+    "sections": [
+      {
+        "title": "先让对方知道要做什么",
+        "body": "把自己放在收信人的位置，读完信后能否决定参加？先弄清谁发出邀请，参加什么活动，以什么身份出席。再补上时间、地点、要做的事和回复要求。题干给了日期或身份，就原样落实。题干允许自拟细节时，补充能帮助对方做决定的信息。\n\n例如，摄影社请摄影师 Ms Chen 点评学生作品。如果只写 We would like to invite you to our exhibition. 对方可能以为只是来观展。改成 We would like to invite you to review three student photographs at our exhibition. 受邀任务就明确了。"
+      },
+      {
+        "title": "把邀请缘由写到活动里",
+        "body": "练习设定为摄影社在 5 月 18 日下午 3 点于美术楼 204 室举办街头摄影分享会。Ms Chen 擅长利用自然光。请她用 15 分钟点评三张作品，再回答几个问题。希望她在 5 月 10 日或之前邮件回复。由社员 Li Ming 写一封约 100 词的邀请信。\n\n先写她的专长能回答什么问题，再写现场安排。与其只夸她知名，不如指出学生想学习如何在阴天拍好街景。这样，对方也能判断该准备哪些内容。15 分钟只分配给点评，答疑另列，避免把两项活动误写成共用 15 分钟。"
+      },
+      {
+        "title": "把活动日和回复日分开写",
+        "body": "草稿上把两个日期分成两行，一行用“举办”领起，一行用“回复”领起。先用中文试读“我们最迟于五月十日知道你能否参加，五月十八日现场见面”，检查先后是否合理。英文成稿时，活动日紧跟活动动词，回复日紧跟回复请求。若把两个日期都挤在末句，读者需要回头找每个日期对应的事。"
+      },
+      {
+        "title": "原创例信与信息回查",
+        "body": "Dear Ms Chen,\n\nOn behalf of the Photography Club, I would like to invite you to review student work at our street photography workshop. It will take place at 3 p.m. on May 18 in Room 204 of the Art Building.\n\nOur members admire your use of natural light and would love to learn how to photograph streets on cloudy days. Would you be willing to spend fifteen minutes discussing three student photographs and then take a few questions?\n\nCould you reply to this email by May 10 to let us know if you can join us? We can send the photographs in advance.\n\nYours sincerely,\nLi Ming\n\n首段给出社团、活动、角色和时地。第二段将自然光与阴天拍摄相连，再说明点评数量、时长及后续答疑。末段说清怎样回复，并主动提供准备材料。读第二遍时可只找数字，核对活动日、截止日、房间号、时刻、时长和数量。"
+      },
+      {
+        "title": "易错辨析与交卷前自评",
+        "body": "邀请某人做某事用 invite somebody to do，邀请某人参加活动可用 invite somebody to an event。时刻前用 at，具体日期前用 on，房间前用 in。by May 10 表示最迟在 5 月 10 日回复，on May 10 则限定在当天。结尾写 I look forward to hearing from you. 这里的 to 是介词，后接动名词。\n\n自评按 10 分练习。邀请方和来意 2 分，活动日期、时刻和地点各 1 分，受邀理由和具体任务各 1 分，回复方式与期限各 1 分，语言和书信格式 1 分。把写好的信盖住题干再读，试着替收信人回答“我要准备什么，何时去哪里，怎样答复”。这套分值只用于本练习。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "怎样以社团名义邀请老师主持一场讨论？",
+        "back": "On behalf of our club, I would like to invite you to lead a discussion."
+      },
+      {
+        "front": "怎样把 6 月 8 日下午 2 点、图书馆 3 号室写进一句话？",
+        "back": "We will meet at 2 p.m. on June 8 in Room 3 of the library."
+      },
+      {
+        "front": "怎样礼貌地请嘉宾做十分钟演示？",
+        "back": "Would you be willing to give a ten-minute demonstration? 复合形容词中的 minute 用单数。"
+      },
+      {
+        "front": "by April 12 和 on April 12 有何区别？",
+        "back": "by 表示最迟到 4 月 12 日，当天也可以。on 指在 4 月 12 日当天。"
+      },
+      {
+        "front": "如何请对方最迟于周五回信确认能否出席？",
+        "back": "Could you reply to this email by Friday to let us know whether you can attend?"
+      },
+      {
+        "front": "为什么是 look forward to hearing from you？",
+        "back": "这里的 to 是介词，后接名词或动名词，动词 hear 要用 hearing。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "你代表英语社邀请 Professor Liu 担任演讲比赛评委。哪一句最准确地说明邀请方和受邀角色？",
+        "options": [
+          "I would like to ask you for advice on entering a speech contest.",
+          "Our English Club would be happy to attend your speech contest.",
+          "On behalf of the English Club, I would like to invite you to judge our speech contest.",
+          "Our English Club invites you to give a speech at the contest."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 中 on behalf of 明确代表社团，judge 明确评委职责。D 虽也提到社团和比赛，却把评委换成了演讲者。",
+        "difficulty": 1
+      },
+      {
+        "stem": "补全邀请信。The seminar will begin ___ 9 a.m. ___ April 16 ___ Room 305.",
+        "options": [
+          "at / on / in",
+          "on / at / in",
+          "at / in / on",
+          "in / on / at"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。时刻用 at，具体日期用 on，房间内部用 in。不要因为月份前常用 in 就把带具体日子的 April 16 也当成整个月。",
+        "difficulty": 1
+      },
+      {
+        "stem": "校友分享会安排在 6 月 20 日。希望校友最迟于 6 月 12 日邮件确认能否出席。哪一句最符合要求？",
+        "options": [
+          "Please call us by June 12 to confirm your attendance.",
+          "Please reply to this email on June 20.",
+          "Please let us know after June 12 whether you can come.",
+          "Could you reply to this email by June 12 to let us know whether you can attend?"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 同时给出了邮件、截止日以及需要确认的事项。A 把邮件换成电话，B 混淆活动日和回复日，C 把截止时间写成起点。",
+        "difficulty": 1
+      },
+      {
+        "stem": "选出语法正确且符合邀请含义的一句。",
+        "options": [
+          "We would like to invite you giving a short talk.",
+          "We would like to invite you to give a short talk.",
+          "We would like inviting you to give a short talk.",
+          "We would like to invite you give a short talk."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 有两个不同的不定式结构，would like to do 表示希望做某事，invite somebody to do 表示邀请某人做某事。D 漏掉了第二个 to。",
+        "difficulty": 1
+      },
+      {
+        "stem": "木工社希望邀请一位擅长修复旧椅子的工匠，现场教新手处理松动的椅腿。哪一句最具体地说明为何邀请此人？",
+        "options": [
+          "Your name is well known in our city, and our club is very popular.",
+          "Our workshop is a wonderful event for everyone who visits.",
+          "Your experience repairing old chairs would help beginners learn how to fix loose chair legs.",
+          "We are writing because we have invited many other guests this year."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 把来宾经验与学员要解决的问题直接相连。A 即便属实，也没有说明来宾的专长与本次教学有什么关系。",
+        "difficulty": 2
+      },
+      {
+        "stem": "题目要求嘉宾先用 20 分钟演示，再单独用 10 分钟答疑。哪一句不会让对方误解时间安排？",
+        "options": [
+          "Could you give a ten-minute demonstration and then take questions for twenty minutes?",
+          "Could you take questions for twenty minutes before a ten-minute demonstration?",
+          "Could you give a demonstration and answer questions in a total of twenty minutes?",
+          "Could you give a twenty-minute demonstration followed by a ten-minute question session?"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 用 followed by 表示先后，并给两个环节分别分配时长。C 把总时长缩为 20 分钟，A 和 B 把两项时长对调，B 还颠倒了顺序。",
+        "difficulty": 2
+      },
+      {
+        "stem": "给尚未答应出席的老师写邀请信，哪句结尾既语法正确又给对方保留选择？",
+        "options": [
+          "We hope you can join us and look forward to hearing from you.",
+          "You must accept our invitation and arrive on time.",
+          "We have already announced that you will attend.",
+          "We look forward to hear from you."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 表达期待，且介词 to 后使用 hearing。D 误用动词原形，C 在老师答复前擅自确认，B 带有强制意味。",
+        "difficulty": 2
+      },
+      {
+        "stem": "编辑邀请信时发现原句为 The workshop will start at 2 p.m. on July 9 in Hall A. Please reply by July 12 so we can send you the materials before the workshop. 已知活动时间、地点固定，哪种修改能解决安排中的矛盾？",
+        "options": [
+          "将 by July 12 改为 on July 12",
+          "将 by July 12 改为 by July 5",
+          "将 before the workshop 改为 before July 9",
+          "将 start 改为 begin"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 让回复截止日早于活动日，便于主办方按回复情况提前发送材料。A 和 C 都保留了过晚的截止日，D 只替换近义词。",
+        "difficulty": 2
+      },
+      {
+        "stem": "压缩并改写下面的模糊邀请，限两句英文。We have a big event soon. Please come and help. 补全信息为 4 月 21 日晚 7 点，学生中心 2 号厅，请收信人主持一场读书讨论，并在 4 月 15 日或之前回邮件确认。",
+        "solution": "Would you be willing to lead a book discussion at 7 p.m. on April 21 in Hall 2 of the Student Center? Please reply to this email by April 15 to let us know whether you can join us.\n\n练习共 5 分。主持读书讨论 1 分，正确日期及时刻 1 分，地点 1 分，邮件回复及期限 1 分，两句以内且表达得体 1 分。",
+        "explain": "第一句把邀请和活动安排合在一起，第二句单独写回复要求。若写成 attend a book discussion，收信人只能看出需要参加，无法得知还要主持。",
+        "difficulty": 2
+      },
+      {
+        "stem": "原创写作练习。你是校园广播站成员 Li Ming。写一封约 100 词的英文信，邀请曾采访多位运动员的校友 Ms Green 在 10 月 24 日下午 4 点到传媒楼 3 号录音室，为新成员示范如何追问。请她先做 10 分钟模拟采访，再点评两个学生问题，并请她最迟在 10 月 16 日邮件回复。",
+        "solution": "Dear Ms Green,\n\nOn behalf of our campus radio station, I would like to invite you to run a workshop for our new members at 4 p.m. on October 24 in Studio 3 of the Media Building.\n\nYour interviews with athletes have made us curious about how you choose your next question. Could you demonstrate how to ask follow-up questions in a ten-minute mock interview and then comment on two questions written by our students?\n\nPlease reply to this email by October 16 to let us know if you can join us. We would be happy to send the questions ahead of time.\n\nYours sincerely,\nLi Ming\n\n练习共 10 分。广播站身份和邀请目的各 1 分。日期、时刻和地点各 1 分。结合采访经历说明理由 1 分，完整写出模拟采访和点评任务 1 分。邮件回复和期限各 1 分。语言及书信格式 1 分。",
+        "explain": "对照原题检查日期、时刻、地点和数量，尤其区分 10 分钟的模拟采访和两个待点评的问题。写成 give a talk 会漏掉示范和点评。末句可省去，也可以改成简短的致谢。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

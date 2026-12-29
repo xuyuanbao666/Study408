@@ -1,0 +1,419 @@
+[
+  {
+    "id": "e12a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "新题型",
+    "title": "段落衔接与七选五填空",
+    "intro": "从空前提取还没说完的信息，再用空后首句检验候选段，识别主题相同却接不上的干扰项。",
+    "tags": [
+      "段落填空",
+      "指代",
+      "词义复现",
+      "双向验证"
+    ],
+    "minutes": 26,
+    "sections": [
+      {
+        "title": "先给每个空写一句任务",
+        "body": "第一次读文章时，先看保留下来的段落。每遇到一处空缺，拿笔记下前文留下的问题和后文默认读者已经知道的事。前文写调查员决定走访，后文说第二种解释更可信，中间就很可能需要走访结果，还得有两种可供比较的解释。只写“谈调查”很难排除干扰项，写成“交代走访得到的两种解释”就容易筛选了。\n\n本篇有五个空和七个候选段。先从每道题的四个选项中判断，再把五个选择放回同一篇文章中复核。每段最多用一次，最后有两段剩余。"
+      },
+      {
+        "title": "从右侧倒推缺失信息",
+        "body": "空后若出现 the latter，就往前找有明确次序的两个对象。如果前面提到三件事，先看其中有没有两个被单独拿出来对比。遇到 this finding，试着用一句完整的话代替它。如果只能填进“这次调查”，就再找找调查究竟发现了什么。\n\n指代可以跨句，也可以概括整个动作。The change cost little. 中的 change 要回指一项已经实施的改动。前文只有一条建议时，先检查有没有句子说明建议已获采纳。"
+      },
+      {
+        "title": "例题 · 同一个词能把你带向哪里",
+        "body": "空前是 The bakery tried two ways of cutting waste. 空后是 The latter proved popular with customers who lived alone. 候选甲为 It recorded the weight of leftover bread twice a day. 候选乙为 It reduced prices at dusk and began selling half loaves.\n\n第一步，two ways 要求填出两种做法。甲的 twice a day 表示称重频率，依然只有一种做法。第二步，把乙的后一个动作代入下文，得到“卖半条面包受到独居顾客欢迎”，数量和受众都合适。第三步检查上文，降价和小份出售均可减少剩余，故选乙。即使不认识 loaves，也能先凭两个并列动作锁定乙。"
+      },
+      {
+        "title": "没有原词重复时，追踪同一件事",
+        "body": "把重复出现的人、动作和目的连起来看。a survey 可能变成 the replies，a complaint 可能变成 what residents wanted fixed。前后词性和写法都会变，信息仍然接得上。反过来，两段都写到居民，也可能分别谈了两组人。要看他们提出的问题、出现的时间和所处地点能否接续。"
+      },
+      {
+        "title": "易错点 · 只检查一侧就落笔",
+        "body": "最有迷惑性的段落往往能接上前文。比如上文说收到几封信，候选段确实转述了来信，但下文开头说“这两位发件人”，候选段却只交代了一名作者。此时应保留疑问，先做其他证据更充分的空。\n\n最后把各空的前一句、选中段和后一句连读一遍。若发现需要自己补出一个人物、一项决定或一种因果关系才能读通，就回到剩下的两段中找能补齐这条信息的选项。"
+      }
+    ],
+    "passage": "The Last Hour at the Library\n\nChoose five of paragraphs A–G to fill gaps 1–5. Use each paragraph at most once.\n\nFor years, a branch library had defended its evening hours by reporting the number of visits after six. When the council considered moving closing time from eight to seven, the manager sent in the figure.\n\n[1]\n\nThe first took a day to answer. The second proved harder. Borrowing records covered only those who took something home. Staff decided to watch the reading room for a week.\n\n[2]\n\nAt first the team called these people “waiting readers”. That label lasted until a librarian sat down beside one of them and asked about the papers spread across her table.\n\n[3]\n\nTo find out how common her arrangement was, the branch put a survey card on each desk. On the back was space for a suggestion.\n\n[4]\n\nThe request sounded simple enough. It also seemed odd, since the room already had forty sockets. A tour with an electrician solved the puzzle.\n\n[5]\n\nA week after the change, the evening count was almost identical. This time, though, the manager could report that students were finishing their online classes without having to leave in search of power.\n\nA. Thirty-six of them were hidden behind fixed bookcases. The electrician fitted new outlets along the centre tables, where readers could easily reach them.\n\nB. Several suggested bringing back the Saturday story hour. One asked for longer loans on large-print books, a service once offered at another branch.\n\nC. Her next shift as a care worker started nearby at eight. She spent the hour between shifts taking an online class on a borrowed laptop.\n\nD. Two questions came back. How many people used the library in that final hour? What would they have to give up if it closed early?\n\nE. Many respondents studied between work shifts. On the reverse, the same three words kept turning up in different hands: “More power sockets.”\n\nF. They noticed a group arriving in work clothes, checking the clock and leaving for the bus stop an hour later without ever approaching the shelves.\n\nG. They recorded how quickly the tables filled up. Within minutes of six, every window seat was taken, while the centre tables stood empty.",
+    "glossary": [
+      {
+        "word": "branch",
+        "meaning": "n. 分馆，分支机构"
+      },
+      {
+        "word": "shift",
+        "meaning": "n. 轮班，工作班次"
+      },
+      {
+        "word": "on the reverse",
+        "meaning": "在背面"
+      },
+      {
+        "word": "in different hands",
+        "meaning": "以不同的笔迹"
+      },
+      {
+        "word": "power socket",
+        "meaning": "n. 电源插座，文中也用 outlet 表示"
+      },
+      {
+        "word": "give up",
+        "meaning": "放弃，失去"
+      }
+    ],
+    "cards": [
+      {
+        "front": "段落填空中，怎样给一个空写出有用的提示？",
+        "back": "写下空前还缺什么信息、空后已经默认什么事实。把提示写成“介绍两种做法”一类的具体任务。"
+      },
+      {
+        "front": "看到 the latter，应当向前寻找什么？",
+        "back": "寻找按顺序列出的两个对象或两种做法，再把第二个对象代回原句验证。"
+      },
+      {
+        "front": "this finding 与 this survey 的回指有什么区别？",
+        "back": "前者回指调查所得的具体发现，后者可直接回指调查活动。"
+      },
+      {
+        "front": "怎样检验候选段是否只接得上空前？",
+        "back": "把空后首句的指代语换成候选段中的具体内容，看数量、含义、逻辑关系是否都通顺。"
+      },
+      {
+        "front": "如何识别没有原词重复的衔接？",
+        "back": "追踪人物、动作和目的。提问与回答、调查与结果、建议与实施都可以形成前后照应。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "第 1 空应填入哪个段落？",
+        "options": [
+          "B 段",
+          "C 段",
+          "D 段",
+          "G 段"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "选 D 段。议会收到的是六点以后的总数，回信却把最后一小时的人数和提早闭馆的代价拆成两个问题。下文的 The first 和 The second 因此各有指向。B 段虽有两类建议，但建议与后文要回答的问题不符。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 2 空应填入哪个段落？",
+        "options": [
+          "A 段",
+          "C 段",
+          "E 段",
+          "F 段"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "选 F 段。They 承接观察阅览室的工作人员。穿工装、看钟、随后去车站的一群人既能被称为 these people，也能解释工作人员为何猜他们在等车。C 段只介绍了一位女性，不能直接引出 one of them。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 3 空应填入哪个段落？",
+        "options": [
+          "C 段",
+          "D 段",
+          "F 段",
+          "G 段"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "选 C 段。上文刚把视角缩小到一名女读者，She 延续这个人物。两班工作之间上网课的安排解释了桌上的材料，也给下文 her arrangement 提供了明确所指。F 段描述群体行为，无法回答她在做什么。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 4 空应填入哪个段落？",
+        "options": [
+          "B 段",
+          "E 段",
+          "F 段",
+          "G 段"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "选 E 段。Many respondents 回答了这种学习安排是否常见，on the reverse 呼应卡片背面，读者反复写下的插座需求又引出下文“明明已有四十个”的疑问。B 段同样像调查反馈，却缺少最后这一层联系。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第 5 空应填入哪个段落？",
+        "options": [
+          "A 段",
+          "B 段",
+          "E 段",
+          "G 段"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "选 A 段。Thirty-six of them 从上文的四十个插座中取出三十六个，解释了总数很多却难以使用的原因。电工随后增设插座，正好对应下文 the change。G 段只写座位分布，缺少已经实施的改动。",
+        "difficulty": 2
+      },
+      {
+        "stem": "假设把 G 段放到第 2 空，哪一处最直接暴露了衔接问题？",
+        "options": [
+          "six 与文章开头的时间相同",
+          "They 可以指代工作人员",
+          "tables 与 reading room 属于同一场景",
+          "these people 和 one of them 需要一群可辨认的读者作先行对象"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "G 段记录的是桌位被占用的情况，没有把某一群读者作为观察对象引入。后面给这群人取名、再访谈其中一人的叙述因此缺少支撑。其余三项都能使 G 段初读时显得合适。",
+        "difficulty": 2
+      },
+      {
+        "stem": "读到第 3 空后面的 how common her arrangement was，应怎样理解这里的 arrangement？",
+        "options": [
+          "图书馆计划把每天的闭馆时间提前一小时",
+          "一位读者利用两班工作之间的空档学习",
+          "电工重新安排阅览室中央的供电位置",
+          "工作人员约定连续观察一周"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "her 限定了安排的主人，how common 表示馆方想从个人扩展到群体。调查中可以询问其他读者是否也利用工作间隙学习。供电改造在调查之后才发生，时间和人物均不吻合。",
+        "difficulty": 2
+      },
+      {
+        "stem": "结尾先写 the evening count was almost identical，再用 though 转折。哪一项最准确地说明两句之间的关系？",
+        "options": [
+          "总人数没有变化，因此原先的营业时间已经得到证明。",
+          "统计口径发生变化，前后两次到馆人数无法比较。",
+          "到馆总量几乎未变，但馆方掌握了读者怎样使用这段时间的新证据。",
+          "读者上完了课程，因此议会决定增加图书馆预算。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "前句重提开头的总量指标，后句给出完成网课的具体使用情况。though 把数字的稳定和可报告信息的变化并列起来。文章没有交代议会最终决定，也没有更换统计口径。",
+        "difficulty": 2
+      },
+      {
+        "stem": "将五个空的段落字母依次写出。再比较 B、E 两段，说明哪一段能同时衔接第 4 空两侧。最后根据议会的第二个问题，写出一条还值得向读者追问的问题，并说明理由。可用中文作答。",
+        "solution": "五空依次为 D、F、C、E、A。第 4 空选 E。正面调查显示不少人也在工作间隙学习，背面用不同笔迹写出的相同建议说明多人希望增加插座。下文提到已有四十个插座，正好构成疑问。B 也像问卷反馈，但讲的是故事会和借期，不能引出插座数量。\n\n可追问“如果图书馆七点关门，七点到八点之间你还可以在哪里给电脑充电并继续上课？”这能帮助区分可以换地点的人和会因此中断学习的人，更直接地判断提前闭馆的代价。",
+        "explain": "按 10 分自评。每空 1 分，共 5 分。说明 E 如何承接调查、引出插座问题并排除 B，各 1 分。追问明确涉及提前闭馆的情境得 1 分，说明它如何帮助评估损失再得 1 分。其他能调查实际影响的问法同样可得分。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e12b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "新题型",
+    "title": "段落排序与逻辑链还原",
+    "intro": "借助已知段落的位置，从代词、实验次序和转折关系推出相邻段落，再检查全文的推进方向。",
+    "tags": [
+      "段落排序",
+      "固定位置",
+      "跨段指代",
+      "逻辑顺序",
+      "转折"
+    ],
+    "minutes": 28,
+    "sections": [
+      {
+        "title": "先画出位置，再读段首段尾",
+        "body": "给七段文字排序，可以先在草稿纸上画七个格子，把题目已经确定的段落填进去。假设第二格和第六格已知，剩下的就是一个开头、三个相连的中间段和一个结尾。读固定段时，既要问它第一句需要什么前提，也要问它最后一句把什么任务交给了下一段。\n\n通读其他段落时，每段只记一个主要动作，例如“提出疑问”“比较两组”“发现局限”。如果两段都像实验，补记它们各自检验的对象。这样能避免把第一次实验的结论接到第二次实验后面。"
+      },
+      {
+        "title": "强线索先配对，弱线索后检查",
+        "body": "给每条线索估计一下能排除多少候选段。段首说“这两份预算”，而全文只有一段提出两份预算，二者就很可能相接。另一段也提到钱，只能说明它们话题相近。先把关系明确的几段作为一组，再试着放入空格。\n\n指代有时会越过一个插入段。判断是否必须紧邻，要看插入段能否自然暂时打断叙述，以及回来时读者还能否确定所指。不要仅凭某段有代词，就把它钉在第一次出现该名词的位置。"
+      },
+      {
+        "title": "例题 · 用两头的线索夹出中间段",
+        "body": "已知前段结尾为 The editor received two versions of the story. 后段开头为 That omission upset the family. 中间有两个候选。甲写 The shorter one left out the name of the rescuer. 乙写 The family had lived by the coast for years.\n\n先看左边。the shorter one 可指两版中较短的一版，乙的家庭住址接不住版本差异。再看右边。that omission 需要一项具体遗漏，正好对应 left out the name。乙虽然与后段都写 family，却无法交代家人为何不满。因此中间填甲。"
+      },
+      {
+        "title": "看清转折限定了哪条结论",
+        "body": "有些文章先给出有效办法，再指出这个办法仍有局限，最后提出改进方案。遇到 Yet even this approach ...，先尝试说出“这个办法已经解决了什么”和“还有什么没解决”。能回答前一个问题的段落应当排在转折之前，专门解决后一问题的段落应当靠后。\n\n尤其留心同一件事出现两次时，第二次多出来的时间、地点或条件。一个小小的 again 或 later 就可能把看起来相似的两次观察排出先后。"
+      },
+      {
+        "title": "易错点 · 把能开头的段落都当首段",
+        "body": "有的段落第一句没有代词，单独读也完整，但其中的 revised、another、a second attempt 都预设了较早的版本或尝试。候选首段应能引入人物和问题，也要为下一段留下明确线索。\n\n排完以后从结尾逆读一次。依次指出每项改进针对的困难、困难是在哪次尝试中出现的、这次尝试最初想检验什么。若必须颠倒因果才能解释某一处，就拆开那里重新排序。"
+      }
+    ],
+    "passage": "A Quiet Place on the Map\n\nArrange paragraphs A–G in a coherent order. Paragraph F is second and paragraph C is sixth. Use each paragraph once.\n\nA. On the revised map, a row of blue squares beside the footbridge might persuade a birdwatcher to try an afternoon there. A row of grey ones might persuade her to take a recorder along. The map can now tell a visitor where the class still has questions.\n\nB. To test that suspicion, she sent two groups to the footbridge. One received the original invitation. The other was told to capture whatever it heard for ten minutes without pausing the recorder. The groups stood side by side.\n\nC. Taking their cue from the timetable, the pupils divided each day into four periods and assigned a team to each. They also agreed to mark a missed visit with a grey square, reserving a blue one for a visit on which no train was heard.\n\nD. On the town’s first online sound map, the freight yard was the quietest place for miles. It had a single pin, a recording of a blackbird. The schoolchildren who crossed the footbridge over the tracks every morning found this very funny.\n\nE. Yet even a continuous recording could be misleading. When a pupil repeated the ten-minute exercise that afternoon, the engines were silent. An old timetable in the station window gave the class an idea.\n\nF. Their laughter bothered Mira, the teacher who had organised the project. She had invited local people to record sounds worth sharing. What if those last two words had led volunteers to leave out the very noises that defined their neighbourhood?\n\nG. The first group came back with a bicycle bell and a snatch of birdsong. The second brought back both, along with eight minutes of engines idling below. Here, at least, the case for keeping the recorder running seemed strong.",
+    "glossary": [
+      {
+        "word": "freight yard",
+        "meaning": "n. 铁路货场"
+      },
+      {
+        "word": "footbridge",
+        "meaning": "n. 人行天桥"
+      },
+      {
+        "word": "a snatch of",
+        "meaning": "一小段短暂听到的声音"
+      },
+      {
+        "word": "idle",
+        "meaning": "v. 指发动机空转"
+      },
+      {
+        "word": "take one’s cue from",
+        "meaning": "从……得到提示，受……启发"
+      },
+      {
+        "word": "reserve ... for ...",
+        "meaning": "把……专门留给……使用"
+      }
+    ],
+    "cards": [
+      {
+        "front": "段落排序时，已知位置的段落应该怎么用？",
+        "back": "读它的开头，找前一段需要交代的对象。读它的结尾，预测下一段应接续的动作或问题。"
+      },
+      {
+        "front": "为什么两段反复使用同一名词还不足以证明它们相邻？",
+        "back": "重复名词只能确定话题相近。再找具体指代、问答关系或只有前一段才能提供的条件。"
+      },
+      {
+        "front": "段首出现 To test that suspicion，应当往前找什么？",
+        "back": "找一个尚待证实的具体猜想，并核对后面的测试能否判断这个猜想。"
+      },
+      {
+        "front": "遇到 Yet even this approach ...，怎样判断前后顺序？",
+        "back": "先找到提出办法或说明其效果的段落，再找揭示剩余问题的转折段，最后找解决这一问题的改进段。"
+      },
+      {
+        "front": "用什么办法检查排好的结尾有没有跳步？",
+        "back": "从结尾出现的新做法或新符号倒推，确认前文已经交代其来源、含义和要解决的问题。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "已知 F 段排在第 2 位，哪一段最适合放在第 1 位？",
+        "options": [
+          "A 段",
+          "D 段",
+          "E 段",
+          "G 段"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "选 D 段。学生觉得货场在图上格外安静这件事很好笑，found this very funny 自然引出 F 段的 Their laughter。A 中的 revised map 已经暗示早先有过一个版本，开篇会缺少背景。",
+        "difficulty": 1
+      },
+      {
+        "stem": "F 段提出录音邀请的措辞可能影响了志愿者。第 3 位放哪一段最能接住这个疑问？",
+        "options": [
+          "B 段",
+          "D 段",
+          "E 段",
+          "G 段"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "选 B 段。that suspicion 指 F 末尾的猜想，she 回指教师 Mira。两组在同一地点采用不同的录音要求，可以初步观察措辞和录音方式的影响。G 段已经在报告两组的结果，还缺少分组过程。",
+        "difficulty": 1
+      },
+      {
+        "stem": "哪一段最适合排在第 4 位，集中报告两组在同一处天桥上录到的声音？",
+        "options": [
+          "A 段",
+          "B 段",
+          "E 段",
+          "G 段"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "选 G 段。The first group 和 The second 分别对应接受原邀请和连续录音的两组。both 回指车铃与鸟鸣，后面又增加了发动机声。E 段的观察发生在下午，属于另一次尝试。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第 6 位是 C 段。哪一段应放在第 5 位，既能限定前面的结论，又能提供 C 段所需的提示？",
+        "options": [
+          "A 段",
+          "B 段",
+          "E 段",
+          "G 段"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "选 E 段。Yet even a continuous recording 承认了连续录音的作用，同时指出换到下午可能得到不同结果。末句首次引入时刻表，C 段才能用 the timetable 并据此分时段记录。",
+        "difficulty": 2
+      },
+      {
+        "stem": "已知 C 段排在第 6 位，哪一段最适合收束全文？",
+        "options": [
+          "A 段",
+          "B 段",
+          "D 段",
+          "E 段"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "选 A 段。C 段刚规定灰、蓝两种方格的含义，A 段就让观察鸟类的访客依据两种标记做出不同选择。revised map 还照应了最初的地图，全文从发现问题推进到展示改版效果。",
+        "difficulty": 1
+      },
+      {
+        "stem": "F 段的 those last two words 具体指哪两个词？它们与后面分组的关系是什么？",
+        "options": [
+          "local people，要求两组分别采访本地人和外地人",
+          "worth sharing，可能使人筛掉日常噪声，因此安排一组持续录音作比较",
+          "record sounds，要求两组录下不同种类的鸟叫",
+          "their neighbourhood，提示学生改去另一个街区录音"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "worth sharing 是上一句末尾的两个词，意为值得分享。志愿者可能主动挑选悦耳或有趣的声音，平常的机械声就被遗漏了。两组并排站在同一座桥上，排除了换街区这一理解。",
+        "difficulty": 2
+      },
+      {
+        "stem": "若把 E 段提前到 G 段前面，最主要的逻辑缺口是什么？",
+        "options": [
+          "E 段中的 pupil 在前文找不到任何学生作背景。",
+          "E 段必须紧跟 C 段，才知道时刻表来自哪里。",
+          "读者还没看到连续录音的优势，就先读到了对这种优势的限制。",
+          "G 段没有写出 afternoon，因此只能作为首段。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "G 段先以多录到八分钟发动机声说明连续录音的价值，E 段的 Yet even 才有明确的让步对象。B 虽提出连续录音的办法，尚未说明效果。时刻表由 E 首次引入，C 再借它设计分时记录。",
+        "difficulty": 3
+      },
+      {
+        "stem": "A 段的观鸟者看到一排灰色方格时可能带上录音机。按照 C 段的规则，哪项最能解释她的选择？",
+        "options": [
+          "灰色表示记录已证实那里整天没有列车。",
+          "灰色表示发动机噪声大到需要重新测量。",
+          "灰色表示录音中只有鸟鸣，可以直接据此安排观鸟。",
+          "灰色表示相应时段无人前往记录，她可以为地图补充观察。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "C 段用 grey square 标记 missed visit，表示缺少观察。蓝色才表示到过现场且没听到列车，即便蓝色也不能证明全天安静。带录音机的意义在于填补记录空缺。",
+        "difficulty": 2
+      },
+      {
+        "stem": "写出七段的完整顺序。再用中文说明怎样从第一次分组录音推到分时段记录，最后解释为什么不能把灰色方格和蓝色方格合并成一种“安静”标记。至少引用两处英文衔接语。",
+        "solution": "顺序为 D、F、B、G、E、C、A。F 怀疑“值得分享”会影响声音选择，B 的 To test that suspicion 引出分组比较。G 中连续录音的一组额外录到发动机声，显示录音方式会影响结果。E 用 Yet even 转折，下午重复观察却听不到发动机，说明一次连续录音仍可能受时段限制。C 的 Taking their cue from the timetable 接住 E 末尾的时刻表，学生决定分时段派人记录。灰色表示没有去现场，蓝色表示去了但没有听见列车。若合并，读图者会把缺少观察误当成已经观察到安静，还会忽略其他声音。",
+        "explain": "按 10 分自评。两个已知位置以外，每排对一段得 1 分，共 5 分。说明分组差异、下午复测的限制、分时记录的由来各得 1 分。正确区分两种方格得 1 分，引用至少两处能支撑推理的英文衔接语得 1 分。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

@@ -1,0 +1,238 @@
+[
+{
+  "id":"e13a",
+  "subject":"en",
+  "track":["2"],
+  "group":"新题型",
+  "title":"小标题匹配与段落主旨",
+  "intro":"从口述史访谈的五段建议中提炼各段任务，辨别覆盖全段的标题和只命中个别词的干扰项。",
+  "tags":["小标题匹配","段落主旨","同义改写","范围判断"],
+  "minutes":27,
+  "sections":[
+    {
+      "title":"把段落压成一句建议",
+      "body":"做小标题匹配时，先看看备选标题在回答哪类问题。如果多数以动词开头，可以问“作者希望我做什么”。如果多数是名词短语，可以问“这一段解释了哪个问题”。阅读时先给每段写一句中文短注，保留动作、对象和必要的限制词。比如“在高峰期分批进场”比“游客管理”更有区分力。\n\n一篇文章里的各段往往共享主题。五段都在谈访谈时，标题里出现 interview 只能证明它与文章有关。真正拉开差距的，是这一段单独解决了什么困难。"
+    },
+    {
+      "title":"找出例子在证明什么",
+      "body":"先读首尾句，再看中间有没有转折、因果或举例。首句提出旧办法，后文解释它为何失败时，标题往往落在替代办法上。末句如果只给出一件具体物品或一个时间，也可能只是举例。\n\n试着暂时删掉人名、数字和地点。剩下的解释能支持哪个标题？再把删掉的细节放回去，看它们能否成为该标题下的自然例子。如果一个标题只解释了一个数字，却解释不了作者为什么写这一段，就先搁置。"
+    },
+    {
+      "title":"例题 · 展览入口的两张照片",
+      "body":"The exhibition opens with two photographs of the same corner, taken fifty years apart. Neither carries a date. Visitors first look for clues in shop signs and street furniture. Only after they have made a guess do they lift a flap to check the years.\n\n候选标题为 A. Trace the history of local shops 和 B. Let visitors guess before revealing the answer。\n\n首句交代材料，第二句说明日期被隐藏，后两句给出“找线索、猜测、揭晓”的顺序。压缩为“先猜后揭晓”，选 B。A 能对应 shop signs，但即使把商店招牌换成汽车款式，整套活动依旧成立。招牌只是线索之一。"
+    },
+    {
+      "title":"两个标题都像时怎样裁决",
+      "body":"把两个候选项放在一起，只比较它们不同的部分。比如“给资料标位置”和“给资料排先后”都能对应时间信息。若原文强调读者能跳到某处，重点是定位。若强调谁先发生、谁后发生，重点才是排序。\n\n按本练习每项限用一次的要求，先落实证据明确的段落，再回看剩余位置。某标题在两段都出现了相同名词时，检查它的核心动作在哪一段得到了展开。仅凭另一个位置已经填好，无法补足原文缺失的证据。"
+    },
+    {
+      "title":"易错点 · 偷换范围和程度",
+      "body":"特别留意 all、only、always、replace 等词。原文允许某种情况下采用一项办法，标题却要求每次都采用，范围就扩大了。反过来，原文先给出一个原则，再列举三种做法，标题却只写其中一种，范围又太窄。\n\n下面先做整篇七选五，再用分段题核对。复盘时为每个错项标明原因，例如“把例子当主旨”“把旧办法当建议”或“多加了一个条件”。"
+    }
+  ],
+  "passage":"[1] Ask people about the history of a whole street and you may get a list of shops. Try asking them to walk you through the morning they first opened their own shop. Where did they put the keys? Who came in first? A small slice of time gives a speaker somewhere to start, and the wider story often follows.\n\n[2] When the speaker stops, the next question on your list may seem urgent. Count slowly to five before you ask it. In one interview, a baker finished describing his first customer. After a few quiet seconds, he added that she had paid for two loaves but taken only one. The other was for whoever came in hungry.\n\n[3] A student looking for that story should not have to listen to an entire afternoon of conversation. As you play the file back, note the point at which each subject begins. A line such as “18:40 — the extra loaf” will take a listener straight to the passage, even if the baker returns to his childhood later in the interview.\n\n[4] The baker remembers a flood the week the shop opened. A newspaper puts it a month later. It is tempting to change the week to a month in the written account. Keep the speaker’s words and place a note beside them giving the newspaper’s version. That way, readers can see where the two sources differ and what remains uncertain.\n\n[5] A speaker who is happy for a class to hear the story about the bread may feel quite differently about a family argument on the same recording. Before sharing the file, go through the relevant passages together. Mark which can go online, which can be played only in class and which the speaker wants to keep private.",
+  "glossary":[
+    {"word":"walk somebody through","meaning":"逐步向某人讲述或演示"},
+    {"word":"a slice of time","meaning":"一小段时间"},
+    {"word":"loaf","meaning":"n. 一条面包，复数为 loaves"},
+    {"word":"play back","meaning":"回放录音或录像"},
+    {"word":"account","meaning":"n. 叙述，记述"},
+    {"word":"passage","meaning":"n. 此处指一段录音"}
+  ],
+  "cards":[
+    {"front":"建议类段落适合用哪三个成分写短注？","back":"动作、对象和必要的限制条件。例如“先核对每段录音的使用范围”。"},
+    {"front":"首句介绍一种常见办法，后面却说它有缺陷，标题重点放在哪里？","back":"看后文是否提出替代办法。若其余句子都在解释新办法，标题就应概括新办法。"},
+    {"front":"如何区分支撑例子和段落主旨？","back":"把具体例子换成另一个同类例子。换完后仍成立、又能解释整段的意思通常更接近主旨。"},
+    {"front":"两个标题都提到时间，怎样区分定位和排序？","back":"定位回答“去哪里找到这一处”，排序回答“哪件事先发生”。看作者希望读者完成什么。"},
+    {"front":"怎样检查小标题是否扩大了范围？","back":"核对原文的数量、对象和条件。把 some 改成 all、把 may 改成 must 都需要额外证据。"}
+  ],
+  "questions":[
+    {
+      "stem":"整篇匹配。为原文 [1] 至 [5] 各选择一个最合适的小标题，每项最多使用一次，有两项多余。请按段号写出五个字母，并给每段写一个英文依据。\n\nA. Make disagreements between sources visible\nB. Set a time limit for the interview\nC. Agree on who may hear each part\nD. Start with a single scene\nE. Give listeners a shortcut to each topic\nF. Arrange the stories in the order in which events happened\nG. Leave time for an afterthought",
+      "solution":"[1] D，a small slice of time 指向一段具体经历。\n[2] G，after a few quiet seconds 后出现了补充回忆。\n[3] E，take a listener straight to the passage 说明时间标记方便定位。\n[4] A，see where the two sources differ 要求保留分歧。\n[5] C，which can be played only in class 等限制区分了各段录音的听众。",
+      "explain":"建议自评共 10 分，每段标题和对应依据各 1 分。B 把提问前的短暂停顿误作整次访谈限时。F 把录音进度误作事件发生的先后顺序，原文甚至允许受访者后来再讲童年。",
+      "difficulty":3
+    },
+    {
+      "stem":"Which heading best fits paragraph [1]?",
+      "options":["Build a directory of former shops","Use one brief experience to open a wider story","Ask every shopkeeper the same questions","Begin with a general history of the area"],
+      "answer":[1],
+      "explain":"B 正确。首句说宽泛的问题可能只换来一串店名，末句指出一小段经历能引出更大的故事。D 恰好沿用了作者想改进的问法。",
+      "difficulty":1
+    },
+    {
+      "stem":"Which heading best expresses the interviewer’s task in paragraph [2]?",
+      "options":["Check how much the customer paid","Keep the speaker on the prepared list of topics","Ask for a second example immediately","Give the speaker a chance to add something"],
+      "answer":[3],
+      "explain":"D 正确。面包师在几秒安静后才补充了第二条面包的去向。C 的 immediately 会打断这段可供回忆的空隙，A 只抓住故事中的付款细节。",
+      "difficulty":1
+    },
+    {
+      "stem":"Choose the best heading for paragraph [3].",
+      "options":["Mark where each subject starts in the audio","Rebuild the speaker’s life story from childhood","Cut the conversation down to a few minutes","Write out every word of the recording"],
+      "answer":[0],
+      "explain":"A 正确。录音进度和主题放在一起，读者便能直达片段。B 用的是人生的时间顺序，录音里较晚出现的内容却可能讲的是童年。",
+      "difficulty":2
+    },
+    {
+      "stem":"Which heading best covers both steps recommended in paragraph [4]?",
+      "options":["Use newspapers to correct a speaker’s words","Remove dates that cannot be confirmed","Keep the original account and flag conflicting evidence","Choose the most detailed version of the flood"],
+      "answer":[2],
+      "explain":"C 正确。keep 对应保留原话，place a note 对应旁注不同说法。A 来自 It is tempting to 引出的诱人做法，随后的具体指令并未采纳它。",
+      "difficulty":2
+    },
+    {
+      "stem":"Which heading best captures the advice in paragraph [5]?",
+      "options":["Discuss access to different extracts with the speaker","Reserve every recording for classroom use","Put the entire interview online after a class hears it","Avoid asking questions about family life"],
+      "answer":[0],
+      "explain":"A 正确。go through ... together 表明要共同确认，连续三个 which 划分了使用范围。B 把其中的课堂使用限制扩大到了整份录音。",
+      "difficulty":1
+    },
+    {
+      "stem":"第 [2] 段若删去面包师的故事，下列哪一句最适合补入，仍能支持原段的核心建议？",
+      "options":["A written list keeps interviews of different lengths comparable.","A second microphone is useful when the room is large.","A pause that feels long to you may be just what the speaker needs to recall a detail.","Asking two questions at once often saves time."],
+      "answer":[2],
+      "explain":"C 正确。它直接解释等待为何有用，能承担原例子的论证功能。A 虽然呼应 list，却改谈访谈之间的可比性。",
+      "difficulty":2
+    },
+    {
+      "stem":"有人给第 [3] 段拟了标题 Put events in chronological order。哪一处信息最直接地揭示了这个标题的问题？",
+      "options":["The interview lasts an afternoon.","The baker may turn to childhood late in the recording.","The listener is a student.","The speaker mentions an extra loaf."],
+      "answer":[1],
+      "explain":"B 正确。童年经历可以在录音后部出现，说明标注的是谈话进行到何处，事件本身无须按年代重排。A 只能说明录音较长。",
+      "difficulty":2
+    },
+    {
+      "stem":"第 [4]、[5] 段都涉及对录音材料的处理。哪组短注最准确地区分了这两段？",
+      "options":["[4] Select a reliable speaker.  [5] Select an interesting story.","[4] Fix the date.  [5] Fix the sound quality.","[4] Hide personal details.  [5] Hide doubtful memories.","[4] Show where accounts differ.  [5] Decide which audiences may listen."],
+      "answer":[3],
+      "explain":"D 正确。第 [4] 段要让读者看见证据的分歧，第 [5] 段要逐段确认听众范围。B 的前半项误以为要定下唯一日期，后半项也缺少音质方面的证据。",
+      "difficulty":2
+    },
+    {
+      "stem":"迁移练习。阅读这段新材料，拟一个不超过 9 个英文单词的小标题，并用中文说明 Keep a full set of spare tools 为什么不合适。\n\nAt the repair café, a tiny label on each drawer used to list everything inside. New helpers still had to open six drawers to find a wrench. We now hang a picture of each tool above its drawer. People can go straight to the right place, even if they do not know the tool’s name.",
+      "solution":"示例标题为 Use pictures to help volunteers find tools。也可以写 Show where tools belong with pictures。新办法把工具图片挂在相应抽屉上，方便不熟悉名称的帮手定位。文中没有提到备用工具是否齐全。",
+      "explain":"建议自评共 4 分。标题点出图片提示和定位功能各 1 分，符合词数要求 1 分，指出干扰标题把定位问题换成备件储备问题 1 分。其他意思相同的自然表达也可得分。",
+      "difficulty":3
+    }
+  ]
+},
+{
+  "id":"e13b",
+  "subject":"en",
+  "track":["2"],
+  "group":"新题型",
+  "title":"多项对应与人物观点辨析",
+  "intro":"读懂五位发言人对博物馆夜场的建议，区分转述、让步和本人主张，再用条件与理由锁定对应关系。",
+  "tags":["多项对应","观点归属","让步转折","条件限定","同义改写"],
+  "minutes":29,
+  "sections":[
+    {
+      "title":"先弄清谁在说话",
+      "body":"多项对应常把几个人对同一话题的意见并列展示。浏览姓名和备选陈述，圈出真正能区分选项的动作，例如延长、固定、分拆、取消。几位发言人都可能提到开放时间，仅靠 time 很难确定归属。\n\n给每个人写一行短注，依次记录“遇到的困难、本人主张、关键条件”。一段话里如果出现 my colleague thinks 或 people tell me，先给转述内容标明来源。只有当发言人明确表示赞同，才能把这条意见记到本人名下。"
+    },
+    {
+      "title":"沿着语气变化追踪立场",
+      "body":"I used to think 通常引出过去的看法，后面可寻找新观察和现在的选择。I can see why 表示理解某种理由，是否赞成仍要看下文。I would be happy to ... if ... 则需要把条件连同意愿一起记下。抄下前半句就停，很容易把有条件支持误读为无条件赞成。\n\n遇到 but、yet 或 still，比较前后各在谈什么。有人肯定一个活动的价值，同时想改掉活动的某个安排。两种态度可以并存，此时“取消活动”就比原话走得远了。"
+    },
+    {
+      "title":"例题 · 谁希望调整课程",
+      "body":"June: My brother wants the evening class moved online. I enjoy meeting people in person. I could stay for the whole class if it ended ten minutes earlier.\n\nOwen: An earlier finish would make no difference to me. I live too far away. Could we have a link so I can join from home?\n\n待匹配陈述为 A. Change the finishing time 和 B. Offer a way to attend remotely。June 提到线上课时转述的是哥哥的愿望。她喜欢见面上课，困难在结束时间，故选 A。Owen 主动否定提前下课的作用，再要求远程接入，故选 B。两段都能找到时间和线上参加的线索，真正决定归属的是本人愿意采用的办法。"
+    },
+    {
+      "title":"把改写还原成可核对的动作",
+      "body":"备选陈述往往把具体场景概括成一个动作。比如“每月第二个周三”可改写为 a predictable schedule，“下回带同一张票来”可以用来判断是否再次到访。先在心里补全这条因果关系，再检查选项有没有额外声称某种效果已经发生。\n\n若两人都希望“更方便”，继续问方便的是谁。一位说的是参观者赶车，另一位说的是工作人员换班。把受影响的人和解决办法一起对照，就能拆开表面接近的选项。"
+    },
+    {
+      "title":"易错点 · 用排除法前先查证据",
+      "body":"本练习要求每项最多使用一次。先做证据明确的对应，若两个人都选了同一项，回到原文检查谁明确提出该办法、谁只是顺口提及。还要检查选项是否把“部分”改成“全部”，或把“试试看”改成“已经证实”。\n\n整篇做完后，给每个多余项找到一处排除依据。能解释它为什么像正确答案，又为什么不成立，比只记住五个字母更有助于下一次判断。"
+    }
+  ],
+  "passage":"A town museum has tried opening in the evening on three different dates. Five people comment on what the museum should do next.\n\nMara Chen: The museum sends me a reminder the day before each event. By then it is too late to swap my shift at the hospital. I could arrange a swap well in advance if I knew that the doors would open late on, say, the second Thursday of every month. I could even do without the reminders.\n\nLeon Price: I voted for live music in the entrance hall, and I still love the welcome it gives people. Last week, though, the sound followed me all the way to the drawings upstairs. Could we keep one room beyond the reach of the speakers? Some pictures deserve a long, quiet look.\n\nNina Patel: Everyone on my volunteer list gets the dates well in advance. The difficulty is the stretch from five to ten. Several people could come straight from work for the first half, and others could take over after dinner. We could cover the same hours if we stopped asking one person to stay all evening.\n\nJon Bell: People have suggested putting on a second concert near closing time. Look at the timetable at the bus stop first. On Thursdays, the last bus to the villages leaves at nine. Whatever we put on, it should finish early enough for people to walk to the stop and catch that bus.\n\nRose King: I counted more than two hundred people at the door last time. The director wanted to know how many were there for a second evening. My figures couldn't tell her that. We could give each visitor a small card to bring along on their next evening visit and count the cards we get back.",
+  "glossary":[
+    {"word":"swap a shift","meaning":"与人换班"},
+    {"word":"well in advance","meaning":"提前很久"},
+    {"word":"do without","meaning":"没有……也行"},
+    {"word":"beyond the reach of","meaning":"超出……能触及的范围"},
+    {"word":"take over","meaning":"接手，接替"},
+    {"word":"put on","meaning":"举办，上演"}
+  ],
+  "cards":[
+    {"front":"读人物观点时，一行短注应记哪三件事？","back":"困难、本人主张、关键条件。必要时再补上受影响的人。"},
+    {"front":"“Some people suggest ...” 后面的内容属于谁？","back":"首先属于被转述的人。只有出现本人的赞同、采纳或其他证据，才可以归给说话者。"},
+    {"front":"“I could do without the reminders.” 如何理解？","back":"没有提醒也可以。do without 表示不依赖某物，不能理解为要求增加提醒。"},
+    {"front":"“I still like X, but could we change Y?” 支持什么范围的改动？","back":"保留对 X 的肯定，调整 Y。若要推出放弃整个 X，还需要别的证据。"},
+    {"front":"两个发言人都谈时间，如何判断哪个人对应时间类选项？","back":"核对需要改动的具体对象，例如活动日期、志愿者值班时长、节目结束时刻，各自涉及不同的人和目的。"}
+  ],
+  "questions":[
+    {
+      "stem":"整篇匹配。将 Mara Chen、Leon Price、Nina Patel、Jon Bell、Rose King 依次与各自最赞同的建议配对。每项最多用一次，有两项多余。写出五个字母，并为每人摘出一处英文依据。\n\nA. Send more reminders on the day before each event.\nB. Allow time for the journey from the museum to the last bus.\nC. Set aside a quiet space for looking at art.\nD. Drop live music from the evening programme altogether.\nE. Hold evening openings on a regular, predictable date.\nF. Divide the evening’s duties into shorter shifts.\nG. Find out how many people come back for another evening.",
+      "solution":"Mara Chen 选 E，the second Thursday of every month 体现固定规律。\nLeon Price 选 C，one room beyond the reach of the speakers 指一间听不到音响的展室。\nNina Patel 选 F，others could take over after dinner 表示另一些人接班。\nJon Bell 选 B，walk to the stop and catch that bus 要求预留步行时间。\nRose King 选 G，how many were there for a second evening 表明需要区分再次到访者。",
+      "explain":"建议自评共 10 分，每人配对和有效依据各 1 分。A 与 Mara 表示不需要提醒的原意相反。D 的 altogether 把 Leon 希望局部安静的请求扩大到了整个夜场，他仍然喜欢大厅里的音乐。",
+      "difficulty":3
+    },
+    {
+      "stem":"Which change would best address Mara Chen’s difficulty?",
+      "options":["Moving the museum’s entrance closer to the hospital","Sending a second alert on the morning of the event","Making it possible to work out the dates far ahead","Asking hospital staff to volunteer at the museum"],
+      "answer":[2],
+      "explain":"C 正确。Mara 需要提前安排换班，固定在每月某个周四就能推知日期。B 把提醒推得更晚，无法解决前一天已经来不及的问题。",
+      "difficulty":1
+    },
+    {
+      "stem":"Which statement would Leon Price most likely support?",
+      "options":["Visitors should be able to enjoy the music on arrival and find silence elsewhere.","The museum should move the musicians to the room with the drawings.","The evening programme should focus entirely on concerts.","All music should stop as soon as the doors open."],
+      "answer":[0],
+      "explain":"A 正确。Leon 喜欢入口处的音乐，又希望有一间展室能安静看画。D 只顾及安静的愿望，忽略了他仍然肯定音乐的迎宾作用。",
+      "difficulty":2
+    },
+    {
+      "stem":"What does Nina Patel want the museum to change?",
+      "options":["How far ahead it announces the dates","How many hours it stays open to visitors","Which day of the week volunteers report for work","How long each volunteer is expected to remain on duty"],
+      "answer":[3],
+      "explain":"D 正确。Nina 提议前后两组志愿者接力，个人不必从五点一直待到十点。B 最容易混淆，cover the same hours 表明整体服务时长可以保持不变。",
+      "difficulty":2
+    },
+    {
+      "stem":"Which proposal is Jon Bell’s own recommendation?",
+      "options":["Add another performance just before the museum closes.","Plan the end of events with public transport in mind.","Ask the villages to provide a later bus.","Move all Thursday events to the weekend."],
+      "answer":[1],
+      "explain":"B 正确。Jon 直接要求节目结束后还来得及步行赶上末班车。A 由 People have suggested 引出，属于他人提议。C 改动的是公交班次，文中没有这样的要求。",
+      "difficulty":2
+    },
+    {
+      "stem":"What question is Rose King’s card proposal designed to help answer?",
+      "options":["Which exhibition do visitors like best?","How many people entered the building last time?","How many visitors have attended an earlier evening opening?","How much would visitors pay for a ticket?"],
+      "answer":[2],
+      "explain":"C 正确。访客在另一个夜场带回卡片，能给再次到访留下记录。B 属于门口计数已经能回答的问题。这里问的是提议的目的，不能由此断定每位回访者都会带卡。",
+      "difficulty":1
+    },
+    {
+      "stem":"Both Mara Chen and Nina Patel mention advance notice. Which comparison is supported by their comments?",
+      "options":["Mara needs predictable dates, while Nina’s team already knows the dates early enough.","Both think reminders should arrive just before an event.","Nina needs more notice, while Mara has already arranged every shift.","Both want a shorter evening for museum visitors."],
+      "answer":[0],
+      "explain":"A 正确。两人都用 well in advance，Mara 用 if 表达尚未满足的条件，Nina 则说名单上的每个人已经提前知道日期。C 恰好调换了两人的情况。",
+      "difficulty":2
+    },
+    {
+      "stem":"Consider this proposed match for Jon Bell. “The museum should put on a second concert near closing time.” Why is the match unsafe?",
+      "options":["Jon gives no information about the evening bus.","The second concert has already taken place.","Jon says that no concerts should be held at the museum.","Jon reports the idea without endorsing it and then gives a condition for any event."],
+      "answer":[3],
+      "explain":"D 正确。首句用 People have suggested 标出意见来源，Whatever we put on 把重点转向任何节目都要满足的时间条件。C 把没有明确赞同误读成了全面反对。",
+      "difficulty":2
+    },
+    {
+      "stem":"Which statement goes beyond the evidence in the five comments?",
+      "options":["Leon thinks music can help welcome visitors.","Rose has already established that most evening visitors return.","Nina thinks one volunteer could take over from another.","Mara gives a particular Thursday as an example of a workable pattern."],
+      "answer":[1],
+      "explain":"B 正确。本题找缺乏证据的陈述。Rose 说现有数字无法识别回访者，发卡也是待实行的提议。already established 和 most 都没有依据。其余三项分别有 welcome、take over 和 say 作为线索。",
+      "difficulty":3
+    },
+    {
+      "stem":"迁移练习。把两位发言人与三项建议配对，每人选一项。用中文说明每人真正想改什么，并解释多余项来自谁的意见。\n\nIris: My manager wants a longer lunch break. Mine is long enough, but by the time I get to the café, the hot dishes are gone. Could they keep serving them until two?\n\nPaul: The café’s lunch hours suit me just fine. What slows me down is waiting behind people ordering meals when all I need is a coffee. A separate line for drinks would help.\n\nA. Extend the staff lunch break.\nB. Keep hot food available later.\nC. Give drink orders their own queue.",
+      "solution":"Iris 选 B。她认为自己的午休够长，希望热菜供应得晚一些。Paul 选 C。他对供应时间满意，想让只买饮料的人单独排队。A 是 Iris 的经理提出的意见，Iris 本人并未表示需要延长午休。",
+      "explain":"建议自评共 5 分。每人配对正确各 1 分，能分别说清热菜供应和饮料排队两个问题各 1 分，指出多余项属于 Iris 的经理 1 分。注意 Mine 指代 lunch break。",
+      "difficulty":3
+    }
+  ]
+}
+]

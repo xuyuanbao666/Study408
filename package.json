@@ -1,0 +1,34 @@
+{
+  "name": "study408",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "check": "node scripts/validate.mjs && node tests/choices.mjs && node scripts/notices.mjs",
+    "build": "npm run check && tsc --noEmit && vite build && node scripts/offline.mjs",
+    "preview": "vite preview",
+    "predev": "npm run check",
+    "test": "node tests/browser.mjs",
+    "format": "prettier --write src/**/*.tsx src/*.ts src/*.tsx src/*.css tests/*.mjs scripts/*.mjs"
+  },
+  "dependencies": {
+    "idb": "^8.0.4",
+    "katex": "^0.19.4",
+    "lucide-react": "^1.96.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "playwright": "^1.66.1",
+    "prettier": "^3.10.3",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}

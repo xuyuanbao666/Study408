@@ -1,0 +1,491 @@
+[
+  {
+    "id": "e04a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "完形填空",
+    "title": "社区科学与观测偏差",
+    "intro": "跟随社区志愿者重画观蛙地图，练习从记录规则、前后对照和作者的保留意见推断空缺词。",
+    "tags": [
+      "社区科学",
+      "语境推断",
+      "固定搭配",
+      "证据与结论"
+    ],
+    "minutes": 23,
+    "sections": [
+      {
+        "title": "先弄清地图上的点从哪里来",
+        "body": "这篇练习讲的是一场虚构的社区调查。第一遍读时先跳过生词，在草稿上写下三个问题。志愿者可以自己选地点吗？什么情况能填进表格？地图最终把什么画成了一个点？每找到一句相关的话，就在问题旁边记一个动词。\n\n例如，choose 交代谁决定去哪儿，accepted 交代表格接收什么，Calls were recorded at eight of the twelve western ponds 说明最后统计的是录到蛙叫的池塘数。一个点要经过好几道筛选才能出现。看到某个区域一片空白，先想想在哪一步可能丢了信息。"
+      },
+      {
+        "title": "把跨句线索缩成两个方向",
+        "body": "遇到地点、组别或调查轮次的切换，把两边的关键词并排写下来。例如甲地有许多记录，乙地几乎一片空白，这两句构成对照。再看空格前后的介词和标点，判断要填的是名词、动词还是连接成分。\n\n读到第二轮时换一个问题。新规则弥补了什么缺口，又给参与者带来什么负担？同一段话里，作者可以先肯定资料更完整，再写有人退出。选择带评价色彩的词时，紧跟其后的具体事例尤其有用。"
+      },
+      {
+        "title": "例题 · 空白能否当作零",
+        "body": "试填这一句。The form accepted only positive counts, so a blank could ____ either a count of zero or a missing report. 备选词为 indicate、prevent、collect、require。\n\n第一步，找出主语 a blank。空白是读表人看见的符号。第二步，沿着 either 和 or 找到并列的两种解释，即去过但数到零，或根本没有交表。第三步，代入四个动词。符号可以表示某种情况，选 indicate。其余三个动词分别表示阻止、收集、要求，都把空白当成了能干预调查过程的事物。"
+      },
+      {
+        "title": "用计数单位检查末段推断",
+        "body": "设有两条步道，每条步道各设五个观察点。甲路有三处拍到松鼠，乙路有两处拍到松鼠。能直接比较的是拍到松鼠的点位数。假如甲路的三张照片都拍到了同一只松鼠，乙路的两张却各有三只，个体数的大小关系就可能反过来。\n\n读到带数字的句子，圈出数字紧跟的名词。再看结论里的比较对象有没有变化。若从地点换成动物个体，判断作者是在承认一种可能，还是已经排除了它。"
+      },
+      {
+        "title": "易错点 · 否定词管到哪里",
+        "body": "遇到 could not 或 did not，先把整个动词短语翻译出来，再加上否定。以 The figures did not establish that sales had risen. 为例，数据未能证实销量上升，销量到底涨没涨仍待判断。\n\n最后通读一次，只检查你填进去的词会让作者承诺什么。如果前面刚交代了调查的局限，末句却被你读成毫无保留的断言，就回看否定词和情态动词。"
+      }
+    ],
+    "passage": "The first map produced by a neighborhood frog survey seemed to tell a simple story. Nearly every report of a calling frog came from the western half of town. The eastern half, by (1) ____, was almost blank. Some residents took the pattern as a reason to build new ponds in the east. Before endorsing that proposal, the organizers asked what exactly a blank on their map (2) ____.\n\nThe answer lay in the design of the survey. Volunteers were free to choose where to listen, and most chose sites within walking (3) ____ of their homes. Most of the volunteers lived in the west. The online form, moreover, accepted a record only if it named a species. A walk on which someone heard nothing therefore left no (4) ____ in the database. From the map alone, it was impossible to (5) ____ a pond where a listener had heard nothing from one that nobody had visited.\n\nFor the second round, the team paired each western pond with an eastern one of similar size. Volunteers agreed to spend ten minutes at each site and to file a report (6) ____ of whether they heard a frog. This gain in consistency came at a (7) ____. Several volunteers who had enjoyed choosing their own routes dropped out. Yet for the first time the team knew how much attention each side of town had received.\n\nCalls were recorded at eight of the twelve western ponds and at seven of the twelve eastern ones. The apparent gap had (8) ____ considerably. This did not (9) ____ the possibility that frogs were more numerous in the west. Since a single call was enough to put a pond on the map, the figures revealed little about the number of frogs living there. What the new evidence did call into (10) ____ was the wisdom of spending a limited budget on the strength of the original map alone.",
+    "glossary": [
+      {
+        "word": "calling frog",
+        "meaning": "n. 正在鸣叫的蛙"
+      },
+      {
+        "word": "endorse",
+        "meaning": "v. 支持，赞同"
+      },
+      {
+        "word": "species",
+        "meaning": "n. 物种，单复数同形"
+      },
+      {
+        "word": "file a report",
+        "meaning": "提交报告"
+      },
+      {
+        "word": "consistency",
+        "meaning": "n. 一致性"
+      },
+      {
+        "word": "drop out",
+        "meaning": "中途退出"
+      },
+      {
+        "word": "on the strength of",
+        "meaning": "凭借，依据"
+      }
+    ],
+    "cards": [
+      {
+        "front": "by contrast 与 by comparison 都能用于对比吗？",
+        "back": "都可以。by contrast 强调差异明显，by comparison 强调把两者放在一起比较时呈现的情况。"
+      },
+      {
+        "front": "怎样表达“从车站步行可达”？",
+        "back": "within walking distance of the station。distance 表示一段可走完的距离。"
+      },
+      {
+        "front": "怎样表达“区分 A 和 B”？",
+        "back": "distinguish A from B，也可说 distinguish between A and B。"
+      },
+      {
+        "front": "如何表达“无论下不下雨”？",
+        "back": "regardless of whether it rains。of 后的 whether 从句交代不影响决定的条件。"
+      },
+      {
+        "front": "cannot rule out a possibility 能推出这件事一定会发生吗？",
+        "back": "不能。意思是现有证据尚不足以排除这种可能。"
+      },
+      {
+        "front": "call the decision into question 是什么意思？",
+        "back": "对这项决定提出质疑。宾语很长时可放在短语后面，如 call into question the wisdom of the decision。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "第（1）空　The eastern half, by ____, was almost blank.",
+        "options": [
+          "chance",
+          "contrast",
+          "definition",
+          "tradition"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。前一句的 nearly every report 与本句的 almost blank 把西、东两区并列对照。by chance 表示偶然，暗示原因，作者在这里还只是在描述地图。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（2）空　The organizers asked what exactly a blank on their map ____.",
+        "options": [
+          "required",
+          "predicted",
+          "contained",
+          "represented"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。把宾语从句还原成 a blank represented what，问的是地图空白代表什么。后文解释同一种空白可以如何产生。predicted 会引向未来的变化，文中调查的是已有记录。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（3）空　Most chose sites within walking ____ of their homes.",
+        "options": [
+          "distance",
+          "speed",
+          "direction",
+          "pace"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。within walking distance of 表示从某地走路就能到。speed 和 pace 都能与 walking 搭配，但表示速度或步速，无法说明观察点离家多远。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（4）空　A walk on which someone heard nothing therefore left no ____ in the database.",
+        "options": [
+          "room",
+          "doubt",
+          "trace",
+          "choice"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。系统要求填写物种名，没听见蛙叫的那次走访就无法留下记录。leave no trace 表示不留痕迹。leave no doubt 表示使人确信，与下句无法判断现场情况相矛盾。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（5）空　It was impossible to ____ a pond where a listener had heard nothing from one that nobody had visited.",
+        "options": [
+          "protect",
+          "distinguish",
+          "exclude",
+          "recover"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。去过但没听见和根本没去过，在旧地图上看起来一样。distinguish A from B 表示辨别两种情况。exclude A from B 表示把 A 排除在 B 之外，通常要求 B 是某个集合或活动。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（6）空　Volunteers agreed to file a report ____ of whether they heard a frog.",
+        "options": [
+          "regardless",
+          "instead",
+          "because",
+          "ahead"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。新办法要把听不到蛙叫的走访也记录下来，因此是否听见都要提交。because of 会把是否听见说成提交的原因，无法体现统一要求。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（7）空　This gain in consistency came at a ____. Several volunteers who had enjoyed choosing their own routes dropped out.",
+        "options": [
+          "glance",
+          "distance",
+          "discount",
+          "cost"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。come at a cost 表示取得某种好处也要付出代价。下句用志愿者退出说明代价是什么。at a discount 指打折，无法概括人员流失。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（8）空　The apparent gap had ____ considerably.",
+        "options": [
+          "widened",
+          "persisted",
+          "narrowed",
+          "vanished"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。首图中报告几乎全来自西区，第二轮两区记录到蛙叫的池塘分别为 8 处和 7 处，图上差距缩小。vanished 表示完全消失，既与一处之差不符，也难与 considerably 搭配。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（9）空　This did not ____ the possibility that frogs were more numerous in the west.",
+        "options": [
+          "account for",
+          "depend on",
+          "bring about",
+          "rule out"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。每处池塘只需听见一声就会被计入，所以有蛙叫的池塘数接近，仍不能排除西区蛙的总数更多。account for 表示解释某个现象，此处的任务是判断一种可能性是否仍然存在。",
+        "difficulty": 3
+      },
+      {
+        "stem": "第（10）空　What the new evidence did call into ____ was the wisdom of spending a limited budget on the strength of the original map alone.",
+        "options": [
+          "question",
+          "practice",
+          "effect",
+          "existence"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。把强调结构还原为 The new evidence called the wisdom of ... into question，可见受到质疑的是仅凭旧图花钱是否明智。call into existence 表示使某物产生，与审视一项既有建议不合。",
+        "difficulty": 3
+      },
+      {
+        "stem": "镇议会上有人说“旧图上空白的地方肯定没人去过。新图又证明两区青蛙总数差不多。”请用中文分别指出两处推理错误，并针对其中一处提出一项具体改进，说明理由。共 6 分。",
+        "solution": "第一处，旧表格要求填写物种名，去过但没听到蛙叫的人也无法提交，所以空白不能证明无人走访。第二处，新图比较的是听到蛙叫的池塘数，8 处与 7 处接近，同一处池塘里究竟有几只蛙却无从得知。改进示例为给每个计划走访的地点设置“未走访”“已走访但未听见”“已走访且听见”三种状态，要求逐点确认。这样能把未走访与走访后没有听见的情况分开。",
+        "explain": "旧图的填报限制和另一种空白成因各 1 分。新图的计数单位和不能据此推出个体总数各 1 分。改进方案及其解决的问题各 1 分。针对第二处提出可比较的个体计数方案并说明理由也可得分。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e04b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "完形填空",
+    "title": "记忆研究与信息来源",
+    "intro": "借一张厨房照片和两次提问，练习辨认熟词生义、追踪代词指向，并判断实验结果能支持多强的结论。",
+    "tags": [
+      "记忆研究",
+      "熟词生义",
+      "指代关系",
+      "转折让步",
+      "结论强度"
+    ],
+    "minutes": 24,
+    "sections": [
+      {
+        "title": "把看见、读到和回答分开",
+        "body": "这篇虚构的实验故事里，同一件物品会在不同环节出现。先在草稿上画三栏，依次写照片、文字、回答。读到具体物件时，标出它在哪一栏出现过。若同一段说明文字有两个版本，还要圈出 half 和 the other half，防止把一组读者得到的信息安到另一组身上。\n\n尤其注意题目到底问了什么。问“这个词熟悉吗”时，答题者可以依据任何一段经历。问“照片里有它吗”时，答题者还得判断熟悉感来自哪里。"
+      },
+      {
+        "title": "沿着句子找到词义",
+        "body": "一个词你认识，放进句子却读不通，先看它前后的语法位置。to 后面若紧跟空格，空格后又是宾语，很可能需要一个及物动词。碰到一词多义的选项，不妨先用中文写下这个动作的对象和结果。\n\n下句有时就是上一句的释义。冒出一个新人物或日常场景时，留意接下来那句有没有把抽象的心理过程拆成两个动作，一个做得到，一个做不到。空格通常要对准其中一个。"
+      },
+      {
+        "title": "例题 · 从后半句倒推前半句",
+        "body": "试填这一句。I could ____ the signature, but I could not remember which letter I had seen it on. 备选词为 recognize、translate、collect、request。\n\n先看 but 后面。叙述者忘了在哪封信上见过这个签名，说明过去见过。再回到前半句，合理的对照是能认出笔迹，却想不起出处，选 recognize。collect 和 request 都能接 signature 作宾语，但收集或索要签名与记不起出处之间缺少转折。最后把 it 换回 the signature，检查代词指向。"
+      },
+      {
+        "title": "读懂研究者和记者的分歧",
+        "body": "把记者和研究者说的话各压缩成一句中文，并保留程度、范围和时间。只要把 some 换成 all，或把一次答题的表现延伸为永久变化，证明这句话需要的证据就会增加。遇到指示词 those，先向前找最近的复数名词，再检查它指向的是做对的人、做错的人，还是某类回答。\n\n最后回看比较级后面的 than。它会告诉你作者正在拿哪两种说法相比。选形容词时，要比较两种说法覆盖的范围。"
+      },
+      {
+        "title": "易错点 · 分组与轮次不能混用",
+        "body": "同一次演示中，两组人读不同的文字，这是一组对照。后来换一批人、改变最后的提问方式，这是另一处变化。看到 a fresh group 就给人物重新编号。\n\n如果有人把后一次的正确回答说成“原来答错的人后来改口了”，先找文中有没有跟踪同一批人的证据。类似地，只凭一次测试也无法知道这种表现会持续多久。"
+      }
+    ],
+    "passage": "At the end of a public lecture, a psychologist displayed a photograph of a kitchen for fifteen seconds. A newspaper lay open on a table, and a kettle stood on the stove. The windowsill was bare. Once the photograph had been (1) ____, everyone read a short account of the scene. Half the audience received a version that mentioned a pot of basil on the windowsill. For the other half, the same sentence described the windowsill without (2) ____ to any plant.\n\nLater, the audience was given a list of objects and asked to mark those that seemed familiar. More readers of the first version marked the plant. A reporter suggested that a single sentence had permanently (3) ____ the readers’ memory of the photograph. The psychologist was reluctant to go that far. People could have marked the plant on the (4) ____ of the written description alone. The question of where their sense of familiarity came from remained (5) ____.\n\nSuppose you are on a train and notice a familiar face that you cannot quite (6) ____. You are sure you have seen the person before, but you cannot remember where.\n\nThe psychologist then described a second experiment. A fresh group of volunteers followed the same procedure up to the final test. The new answer sheet allowed only one response per item. This time, (7) ____ simply marking familiar items, they had to say whether each item had appeared in the photograph, in the text, in both, or in neither. Many readers who had encountered the plant in print correctly (8) ____ it to the text alone. A few, (9) ____, placed it in the photograph as well.\n\nThose errors support a more (10) ____ claim than the reporter’s. Some people confused the source of a detail. Whether the written description had permanently changed what they remembered of the picture remained an open question.",
+    "glossary": [
+      {
+        "word": "windowsill",
+        "meaning": "n. 窗台"
+      },
+      {
+        "word": "bare",
+        "meaning": "adj. 空的，无遮盖的"
+      },
+      {
+        "word": "account",
+        "meaning": "n. 叙述，描述"
+      },
+      {
+        "word": "basil",
+        "meaning": "n. 罗勒，一种香草植物"
+      },
+      {
+        "word": "be reluctant to",
+        "meaning": "不愿意做某事"
+      },
+      {
+        "word": "in print",
+        "meaning": "以印刷文字的形式"
+      },
+      {
+        "word": "an open question",
+        "meaning": "尚无定论的问题"
+      }
+    ],
+    "cards": [
+      {
+        "front": "without reference to 在描述一段文字时是什么意思？",
+        "back": "未提及。例如 The note described the trip without reference to its cost. 这张便条描述了行程，没有提及费用。"
+      },
+      {
+        "front": "怎样用 basis 表达“根据现有证据”？",
+        "back": "on the basis of the available evidence。介词用 on，basis 前有定冠词 the。"
+      },
+      {
+        "front": "I know his face, but I can’t place him. 怎么译？",
+        "back": "我看他面熟，却想不起在哪儿见过他。place 作动词可以表示想起某人的身份或相识的场合。"
+      },
+      {
+        "front": "attribute a remark to a writer 中，哪个成分是来源？",
+        "back": "to 后的 a writer 是被认为的来源。整段意思是认为这句话出自某位作家。"
+      },
+      {
+        "front": "a more modest claim 在研究讨论中怎么理解？",
+        "back": "范围更有限、措辞更审慎的主张。这里的 modest 修饰论断，描述的是断言的程度。"
+      },
+      {
+        "front": "如何区分 in both 和 in neither？",
+        "back": "若前文有照片与文字两种来源，in both 表示两处都有，in neither 表示两处都没有。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "第（1）空　Once the photograph had been ____, everyone read a short account of the scene.",
+        "options": [
+          "enlarged",
+          "labelled",
+          "removed",
+          "copied"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。照片只展示了十五秒，接着观众开始阅读文字。removed 表示照片已从观众眼前撤下，承接展示结束这一时间点。enlarged 表示放大，文中没有改变照片尺寸的线索。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（2）空　For the other half, the same sentence described the windowsill without ____ to any plant.",
+        "options": [
+          "reference",
+          "access",
+          "permission",
+          "damage"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第一版提到罗勒，第二版的差异在于未提植物。without reference to 在此意为未提及。access to 表示接触或使用的机会，不能描述句子省略了什么。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（3）空　A reporter suggested that a single sentence had permanently ____ the readers’ memory of the photograph.",
+        "options": [
+          "restored",
+          "confirmed",
+          "preserved",
+          "altered"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。窗台本来是空的，文字却增加了植物。记者据此猜测记忆被改变。末句的 permanently changed 是对此观点的复述。preserved 表示维持原状，方向相反。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（4）空　People could have marked the plant on the ____ of the written description alone.",
+        "options": [
+          "occasion",
+          "basis",
+          "behalf",
+          "surface"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。on the basis of 引出判断所依据的信息。alone 强调单凭读过文字便可能勾选植物。on the occasion of 表示在某一时刻或场合，不能交代判断依据。",
+        "difficulty": 1
+      },
+      {
+        "stem": "第（5）空　The question of where their sense of familiarity came from remained ____.",
+        "options": [
+          "unresolved",
+          "unrelated",
+          "unnecessary",
+          "unchanged"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第一轮只要求标出熟悉的物品，无法确定这种熟悉感来自何处，所以问题仍未解决。unchanged 表示问题本身没有变化，前文没有比较问题的新旧版本。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（6）空　Suppose you are on a train and notice a familiar face that you cannot quite ____. You are sure you have seen the person before, but you cannot remember where.",
+        "options": [
+          "approach",
+          "picture",
+          "place",
+          "ignore"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。下一句限定了困难所在，即想不起此前在哪里见过。place 在此意为想起相识的场合。picture 作动词意为在脑海里描绘，眼前就能看见这张脸，难点在于回忆来历。",
+        "difficulty": 3
+      },
+      {
+        "stem": "第（7）空　The new answer sheet allowed only one response per item. This time, ____ simply marking familiar items, they had to say whether each item had appeared in the photograph, in the text, in both, or in neither.",
+        "options": [
+          "in addition to",
+          "instead of",
+          "as a result of",
+          "for fear of"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。新答题纸每件物品只允许作答一次，四选一的来源判断取代了原来的简单勾选。in addition to 表示除此之外还要做，会多出一道独立的熟悉度问题。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（8）空　Many readers who had encountered the plant in print correctly ____ it to the text alone.",
+        "options": [
+          "introduced",
+          "adapted",
+          "attached",
+          "attributed"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。it 指植物这一细节。attribute A to B 表示认为 A 源自 B。照片中窗台为空，故把该细节仅归于文字是正确的。attach A to B 常表示把某物附在另一物上，无法表达判断来源。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（9）空　Many readers correctly identified the text as the only source. A few, ____, placed the plant in the photograph as well.",
+        "options": [
+          "however",
+          "therefore",
+          "similarly",
+          "moreover"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。前句的 only 与后句的 as well 显示两组人给出了相反的判断。moreover 可以补充同向信息，却没有表达许多人答对、少数人答错的反差。many 表示人数多，不能单凭它断定比例超过一半。",
+        "difficulty": 2
+      },
+      {
+        "stem": "第（10）空　Those errors support a more ____ claim than the reporter’s.",
+        "options": [
+          "sweeping",
+          "modest",
+          "urgent",
+          "confident"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。记者声称记忆被永久改变，研究者仅说有些人混淆了一个细节的来源。后者限制了人群和结论范围，也没有断定持续时间，因此用 modest。sweeping 会把范围说得更广，方向相反。",
+        "difficulty": 3
+      },
+      {
+        "stem": "假设一名读者在第一轮勾选了植物。请用中文解释为什么这个回答不能证明他记得在照片中看见过植物。第二次测试里，哪一种具体回答能直接体现把文字细节误放进照片？它能否证明记忆被永久改变？共 6 分。",
+        "solution": "第一轮只问物品是否熟悉。如果该读者读过提到罗勒的版本，只凭刚读过这段文字也会觉得植物熟悉。第二次测试中，读过含罗勒版本的受试者若选择“照片和文字里都有”，就把只在文字中出现的植物也误归到了照片。这样的回答说明本次测试中出现了来源判断错误。文中没有对同一批人作长期追踪，无法证明这种变化会永久持续。",
+        "explain": "指出第一轮问的是熟悉感、文字本身足以引发熟悉感，各 1 分。说清照片窗台本为空且植物只见于相应文字版本、指出文中实际出现的“两处都有”回答，各 1 分。说明只能判断当次错误、缺乏长期追踪证据，各 1 分。第二次测试换了一批人，不能写成第一轮受试者后来改口。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

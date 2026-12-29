@@ -1,0 +1,428 @@
+[
+  {
+    "id": "e15a",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "英译汉",
+    "title": "阅读习惯与叙事衔接",
+    "intro": "从一次改变阅读习惯的经历入手，理清先后顺序，找回代词所指，把英文长句译成顺畅的中文。",
+    "tags": [
+      "时间从句",
+      "代词回指",
+      "主语从句",
+      "整段翻译",
+      "译文自评"
+    ],
+    "minutes": 29,
+    "passage": "For months I had been meaning to read for half an hour before bed. Most nights, by the time I had decided what to read, I was too tired to start. The books on my desk served mainly to remind me how far behind I was.\n\nThen one evening I left a novel open on the kitchen table, next to the cup I used for tea. The next morning I read a page while my tea was cooling. I did the same the following day, and soon I was reading several pages over breakfast.\n\nI had hardly any more time for reading than before. What made the difference was how little I now had to decide. I still had the occasional free evening, but I no longer had to count on one. Even on mornings when I managed only a paragraph, I knew exactly where to begin the next day.",
+    "glossary": [
+      {
+        "word": "mean to do sth.",
+        "meaning": "打算做某事"
+      },
+      {
+        "word": "serve to do sth.",
+        "meaning": "起到某种作用"
+      },
+      {
+        "word": "behind",
+        "meaning": "adv. 落后于预定进度"
+      },
+      {
+        "word": "over breakfast",
+        "meaning": "吃早饭时"
+      },
+      {
+        "word": "count on",
+        "meaning": "指望，依靠"
+      },
+      {
+        "word": "manage",
+        "meaning": "v. 设法做到，勉强完成"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先译一遍，再画出故事的时间线",
+        "body": "先在练习区读完短文，遮住解析，按原文的三个自然段写一版完整译文。给每段各写一个动词短语，看看它们能否串成一件事。本文可以记成“睡前想读却没读成”“早晨顺手读起来”“回头解释变化”。如果你的首段已经写成每天读半小时，后面的转变就讲不通了。\n\n再圈出表示频率和数量的词。几个月、半小时、大多数晚上各管一件事，分别交代打算持续多久、计划读多久、困难出现得多频繁。中文里可以移动这些词，移动后要检查它们还管不管原来的动作。"
+      },
+      {
+        "title": "例句拆解 · 决定读什么时已经晚了",
+        "body": "试译 Most nights, by the time I had decided what to read, I was too tired to start.\n\n第一步，抽出主干 I was too tired to start，先记下结果“我累得没法开始读了”。第二步，找出这个结果在什么时候已经出现。by the time 引出的动作是“决定读什么”，what to read 整体作 decided 的宾语。第三步，把表示频率的 Most nights 提到句首，合成“大多数晚上，等我想好要读什么时，已经累得读不动了”。\n\n回读时试着删去“已经”。句子仍能懂，但读者不容易感到时间都耗在了做决定上。一个“已经”就能把先后关系说清，不必硬加“在过去的某个时刻”。"
+      },
+      {
+        "title": "补出动作，保留叙述者的口气",
+        "body": "第二段里，left 后面有书、有位置，还有 open 这个状态。可先写“我把一本小说留在厨房的桌上”，再补上“摊开”。“我把一本小说摊开放在厨房的桌上”就给第二天的阅读留好了线索。原文没有交代是否有意安排，不宜加“特地”或“不小心”。\n\n遇到 did the same，回头找最近一次可以重复的动作。前一句说的是等茶凉一点时读了一页，因此可译为“又照样读了一页”。若译成“又在桌上放了一本书”，就把前一晚的动作错接到了第二天早晨。"
+      },
+      {
+        "title": "易错辨析 · 要做的决定有多少",
+        "body": "末段的 What made the difference 和 how little I now had to decide 分列 was 两侧。先问“什么带来了变化”，再回答“现在几乎没什么需要我拿主意”。合起来可写“真正起作用的是，现在我几乎不用再做什么决定了”。little 修饰的是需要决定的事项，译成“我没什么决心”会把一层因果改成性格评价。\n\n自评时单独读一遍中文。读到“指望”就问指望什么，读到“下一天”就问从哪里接着读。两处都能从上下文找到答案，再核对“偶尔”“即使”“只”等小词有没有丢。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "I had been meaning to do sth. 交代了什么？",
+        "back": "过去一段时间一直有这个打算。仅凭这句话，不能认定事情已经做了。"
+      },
+      {
+        "front": "by the time A, B 在叙事中如何落成中文？",
+        "back": "常译“等到 A 时，已经 B 了”。先认清到哪个时点，什么结果已经出现。"
+      },
+      {
+        "front": "leave a book open 里的 open 描述谁？",
+        "back": "描述书留下时的状态，作宾语补足语。可译“让书摊开着”或“把书摊开放着”。"
+      },
+      {
+        "front": "如何区分 over breakfast 和 after breakfast？",
+        "back": "前者是“吃早饭时”，两件事同时发生。后者是“吃完早饭后”。"
+      },
+      {
+        "front": "I no longer had to count on one 中的 no longer 否定什么？",
+        "back": "不再有依赖某事的必要。one 代替上文提到的一类可数事物，本文指一个有空的晚上。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "如何翻译开头的 For months I had been meaning to read for half an hour before bed，才能同时保留两处时长和动作状态？",
+        "options": [
+          "几个月来，我每晚睡前都读了半小时书。",
+          "我打算从几个月后开始，每晚睡前读半小时书。",
+          "好几个月来，我一直打算睡前读半小时书。",
+          "好几个月来，我一直打算在睡前半小时开始读书。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。For months 说明这个打算持续了多久，for half an hour 说明想读多久。A 把打算写成了已养成的习惯，D 把阅读时长换成了开始阅读的时点。",
+        "difficulty": 1
+      },
+      {
+        "stem": "在 Most nights, by the time I had decided what to read, I was too tired to start 中，哪一项准确保留了动作的先后和结果？",
+        "options": [
+          "大多数晚上，等我想好读什么时，已经累得读不动了。",
+          "大多数晚上，我读累了才决定接下来读什么。",
+          "大多数晚上，我连想想读什么的力气都没有。",
+          "大多数晚上，我刚开始读就觉得很累。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。决定读什么这一动作已经完成，但人已疲惫到无法开读。C 连决定都没做成，D 则已经开始读了，两者都改变了原句的时间线。",
+        "difficulty": 2
+      },
+      {
+        "stem": "根据睡前阅读计划没有落实的语境，The books on my desk served mainly to remind me how far behind I was 译成哪一句最贴切？",
+        "options": [
+          "书桌上的书大多在提醒我，自己坐得有多靠后。",
+          "桌上大部分书都让我想到自己比别人落后了多少。",
+          "书桌上的书主要用来提醒我，后面还有多远的路。",
+          "书桌上的那些书，主要就起了个提醒作用，让我知道自己离原定的阅读进度还差多远。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。mainly 限定书所起的作用，behind 在此指赶不上自己的计划。B 把 mainly 移给了书的数量，还凭空增加了与他人的竞争。",
+        "difficulty": 2
+      },
+      {
+        "stem": "I left a novel open on the kitchen table, next to the cup I used for tea 中，哪项译文既保留了书的状态，又没有添加动机？",
+        "options": [
+          "我特意把小说翻到最喜欢的一页，放在茶杯旁。",
+          "我把一本小说摊开放在厨房的桌上，旁边就是我喝茶用的杯子。",
+          "我离开厨房时，打开了茶杯旁的那本小说。",
+          "我把一本小说忘在厨房的桌上，喝茶时才想起来。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。left a novel open 表示让书保持摊开的状态，next to 补充位置。A 添了目的和页码偏好，C 把 left 当成离开厨房，D 又补写了遗忘和想起的过程。",
+        "difficulty": 1
+      },
+      {
+        "stem": "先读 The next morning I read a page while my tea was cooling，再译 I did the same the following day。哪种处理最准确？",
+        "options": [
+          "又过了一天，我把书留在了桌上。",
+          "又过了一天，我趁热喝完了茶。",
+          "再下一天，我又趁着茶慢慢放凉的工夫读了一页。",
+          "再下一天，等茶彻底凉了，我才照旧开始读书。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。did the same 承接前一句中的阅读动作及其情境。while 表示两个过程有重叠，D 的“等……才”把同时发生改成了先后发生。",
+        "difficulty": 2
+      },
+      {
+        "stem": "soon I was reading several pages over breakfast 中，哪一译法最能体现叙述者逐渐形成的习惯？",
+        "options": [
+          "不久，我吃早饭时就能读上好几页了。",
+          "很快，我就能在早饭前读完好几页了。",
+          "很快，我吃完早饭又读了好几页。",
+          "不久，我就把早饭推迟了，好多读几页。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。over breakfast 表示一边吃早饭一边读。结合前文接连两天的尝试，was reading 描写当时逐渐形成的做法。B、C 错置了时间，D 凭空加入推迟早饭的目的。",
+        "difficulty": 1
+      },
+      {
+        "stem": "在 What made the difference was how little I now had to decide 中，哪项准确说明了发生变化的原因？",
+        "options": [
+          "我现在能用来作决定的时间很少。",
+          "现在需要我拿主意的事情很少了。",
+          "我现在很少能下定决心坚持读书。",
+          "我做的决定对结果几乎没有影响。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。how little 引出需要决定的内容有多少。结合前文，书已摊开，读什么无需临时挑选。A 添加了时间限制，C 把 decide 误解成有无决心，D 则倒置了整句的意思。",
+        "difficulty": 3
+      },
+      {
+        "stem": "I still had the occasional free evening, but I no longer had to count on one 中，one 指什么，后半句如何翻译？",
+        "options": [
+          "指一本书，可译为“但我不用再只读同一本书了”。",
+          "指一个早晨，可译为“但我不用再指望早晨有空了”。",
+          "指一个空闲的晚上，可译为“但我再也没有这样的晚上了”。",
+          "指一个空闲的晚上，可译为“但我已经不用再指望晚上有空了”。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。one 代替前面的 free evening。no longer 限定的是 had to count on，变化在于不再依赖这个时段。C 否定了空闲晚上的存在，与 still 和 occasional 冲突。",
+        "difficulty": 2
+      },
+      {
+        "stem": "拆句练习。翻译 Even on mornings when I managed only a paragraph, I knew exactly where to begin the next day. 写出 when 修饰的词，并说明译文中如何处理 managed 和 where。",
+        "solution": "参考译文为“即使有些早晨我只来得及读一段，也清楚地知道第二天该从哪儿接着读。”\n\nwhen 引出的从句修饰 mornings，限定哪些早晨。managed only a paragraph 省略了语境中明确的阅读动作，可补出“只读了一段”或“只来得及读一段”。where 指书中的阅读位置，可译为“从哪儿接着读”。",
+        "explain": "按 4 分自评。找准 mornings 得 1 分，保留“即使……也”得 1 分，译出只读一段得 1 分，交代清楚第二天从书中何处继续得 1 分。把 where 译成“去哪里读书”会误导读者。",
+        "difficulty": 2
+      },
+      {
+        "stem": "整篇翻译。将所附阅读习惯短文的三个自然段全部译成中文。独立写完后，对照参考译文，检查有没有把计划写成事实、把偶尔有空写成每天有空，或漏掉发生变化的原因。",
+        "solution": "好几个月来，我一直打算睡前读半小时书。大多数晚上，等我想好要读什么时，已经累得读不动了。书桌上那些书，主要就起了个提醒作用，让我知道自己的阅读进度落下了多少。\n\n后来有一天晚上，我把一本小说摊开放在厨房的桌上，旁边就是我喝茶用的杯子。第二天早上，趁着茶慢慢放凉的工夫，我读了一页。再下一天，我又照样读了一页。没过多久，我吃早饭时就能读上好几页了。\n\n和以前相比，我能用来读书的时间几乎没变。真正起作用的是，现在我几乎不用再做什么决定了。我偶尔还是会有空闲的晚上，不过已经不用再指望晚上有空了。即使有些早晨我只来得及读一段，也清楚地知道第二天该从哪儿接着读。",
+        "explain": "本练习按 15 分自评。首段 4 分，打算及两处时长 1 分，频率与“等到……已经”1 分，累得无法开读 1 分，书提醒自己进度落后 1 分。第二段 4 分，书的状态和位置、等茶时读一页、次日重复、早饭时读好几页各 1 分。末段 5 分，几乎没多出时间 1 分，需要做的决定少了且点明这才是原因 2 分，不再依赖空闲的晚上 1 分，最后的让步关系和接读位置 1 分。另给行文 2 分，指代清楚、中文自然各 1 分。措辞可以不同，同一处偏差只扣一次。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e15b",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "英译汉",
+    "title": "公交时刻与比较关系",
+    "intro": "读懂公交调度短文中的时刻和时长，分清候车与乘车时间，译准比较、让步和条件关系。",
+    "tags": [
+      "时刻表达",
+      "条件句",
+      "比较结构",
+      "语境选义",
+      "译文自评"
+    ],
+    "minutes": 30,
+    "passage": "At the stop outside the library, two buses an hour used to leave for the train station. The first left on the hour and the second five minutes later. Miss them both and you had to wait nearly an hour, even though the timetable promised two buses every hour.\n\nWhen the town asked passengers what would make the service more useful, few asked for a faster ride. What mattered to most was being able to leave the library whenever they were ready, without having to plan their afternoon around a bus.\n\nThe town could not afford to run an extra bus. Instead, it moved the second departure from five past the hour to half past. The journey itself takes just as long as it did before. Yet for someone who reaches the stop at ten past three in the afternoon, the train station is now thirty minutes closer.",
+    "glossary": [
+      {
+        "word": "leave for",
+        "meaning": "动身前往"
+      },
+      {
+        "word": "on the hour",
+        "meaning": "在整点"
+      },
+      {
+        "word": "timetable",
+        "meaning": "n. 时刻表"
+      },
+      {
+        "word": "plan sth. around sth.",
+        "meaning": "以某事为依据安排另一件事"
+      },
+      {
+        "word": "afford to do sth.",
+        "meaning": "负担得起做某事的费用"
+      },
+      {
+        "word": "departure",
+        "meaning": "n. 发车，出发"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先把时间写成数字",
+        "body": "通读短文时，先在草稿上给时间短语分三类。two buses an hour 回答“一小时几班”，on the hour 回答“几点发车”，nearly an hour 回答“要等多久”。前者是发车频率，后两者分别是时刻和时长。把第一类误写成“每半小时一班”，原文里乘客的难处就消失了。\n\n再写出两个具体班次。以三点这一小时为例，第一班在三点整发车，五分钟后第二班就走了。译第一段时先保留这两个时刻，再去理解为什么有人可能要等将近一小时。"
+      },
+      {
+        "title": "例题 · 车没开快，为什么早到三十分钟",
+        "body": "末句说一个三点十分到站的人离火车站“近了三十分钟”。这里的站先要分清。stop 是图书馆外的公交站，train station 是目的地火车站。\n\n调整前，三点零五分的车已经开走，下一班四点整才发车，乘客要等五十分钟。调整后，第二班改到三点半，乘客只等二十分钟。两次候车时间相差三十分钟。车在路上花的时间相同，因此可以译成“现在能比过去早三十分钟到火车站”。\n\n容易混淆的另一个数是二十五分钟。它等于三点半减三点零五分，表示第二班车推迟了多久。这个乘客原来根本赶不上三点零五分的车，计算他能早到多久，必须先找到他原本能坐上的车。"
+      },
+      {
+        "title": "把条件和让步译进一句话",
+        "body": "Miss them both and you had to wait nearly an hour 以动词原形起头，接着用 and 引出后果。结合上文的旧时刻表，中文可以写成“要是两班车都没赶上，就得等上将近一个小时”。这里 them 指两班公交车，both 的范围要保留。\n\n后面的 even though 再把时刻表上的班次数和实际等待放在一起。中文可顺势把让步移到句首，写成“尽管时刻表上明明写着每小时有两班车，可要是两班都错过了，还是得等上将近一个小时”。"
+      },
+      {
+        "title": "易错辨析 · 谁在迁就谁的时间",
+        "body": "把 plan their afternoon around a bus 译成“在公交车周围规划下午的活动”，读者会误以为乘客在找活动地点。around 在这里引出安排时间时要迁就的对象，可译作“照着公交车的发车时间安排整个下午”。再把 without having to 加回去，乘客希望获得的自由就清楚了。\n\n检查第二段时，把 few 和 most 放在一起看。前者说很少有人要求车开得更快，后者说大多数人希望想走就能走。两句都在转述乘客的诉求，别提前写成调整班次已经带来的结果。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "two buses an hour 与 a bus every half hour 有什么区别？",
+        "back": "前者只说明每小时两班，发车间隔可能不均。后者明确说明每隔半小时发一班。"
+      },
+      {
+        "front": "on the hour、five past the hour、half past 分别表示什么？",
+        "back": "分别是整点、每小时的第 5 分钟和半点。例如三点整、三点零五分、三点半。"
+      },
+      {
+        "front": "Miss them both and you had to wait… 如何译出逻辑？",
+        "back": "可译为“要是两班都没赶上，就得等……”。前半句提出条件，后半句交代后果。"
+      },
+      {
+        "front": "few passengers 与 a few passengers 表达的侧重点有何不同？",
+        "back": "few 强调人数少，译“很少有乘客”。a few 强调有一些，译“有几位乘客”。"
+      },
+      {
+        "front": "The journey takes just as long as before 如何理解 just？",
+        "back": "just 加强相等的语气，可译“路上花的时间和以前完全一样”。不能译成“刚刚”或“只需很短时间”。"
+      },
+      {
+        "front": "如何检验用时间表示的 closer 译得是否准确？",
+        "back": "先固定出发地点和到达该处的时刻，分别查两种安排下能赶上的车，再比较到达目的地的时间。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "At the stop outside the library, two buses an hour used to leave for the train station 最准确的译文是哪一句？",
+        "options": [
+          "过去，从火车站每小时有两班车开往图书馆。",
+          "过去，图书馆外的公交站每小时有两班车开往火车站。",
+          "从前，图书馆外的公交站每隔半小时就有一班车去火车站。",
+          "从前，图书馆外有两班公交车，每班要开一小时才到火车站。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。used to 交代过去的安排，leave for 后接目的地。C 把班次数擅自换成了固定间隔，D 将 an hour 误当成一趟车的行驶时间。",
+        "difficulty": 1
+      },
+      {
+        "stem": "按旧时刻表 The first left on the hour and the second five minutes later，下午两点到三点之间的两班车各在何时发车？",
+        "options": [
+          "两点零五分和两点十分。",
+          "两点整和两点五十五分。",
+          "两点整和两点半。",
+          "两点整和两点零五分。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。on the hour 指整点，five minutes later 要以第一班的发车时刻为起点向后推五分钟。B 把“比第一班晚五分钟”误读成“比下一整点早五分钟”。",
+        "difficulty": 1
+      },
+      {
+        "stem": "旧班次介绍中紧接着写 Miss them both and you had to wait nearly an hour。哪一译法准确保留了原句的逻辑和程度？",
+        "options": [
+          "要是两班车都没赶上，就得等上将近一小时。",
+          "你可别错过这两班车，再耐心等上一个小时。",
+          "只要错过其中一班，就得再等将近一小时。",
+          "你先等了将近一小时，接着就错过了两班车。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第一部分交代条件，and 后面给出后果，nearly 表示还不到一小时。C 把“两班都错过”改成了“错过任何一班”，而错过第一班后可能很快就有第二班。",
+        "difficulty": 2
+      },
+      {
+        "stem": "如何处理 even though the timetable promised two buses every hour，才能传达时刻表与乘客体验之间的关系？",
+        "options": [
+          "因为时刻表承诺每小时开两班车。",
+          "只要时刻表规定每小时有两班车。",
+          "尽管时刻表上明明写着每小时有两班车。",
+          "即便时刻表将来能保证每小时两班车。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。even though 在这里引出已知事实，与可能长时间候车形成反差。promised 表示时刻表给出的安排，用“明明写着”可以传达这种反差。D 改成了将来的假设。",
+        "difficulty": 2
+      },
+      {
+        "stem": "调查中 few asked for a faster ride 与 What mattered to most 连用。哪项译文同时保留了两处数量信息？",
+        "options": [
+          "很少有人要求缩短乘车时间，大多数人在意的是另一件事。",
+          "有几个人希望车开快些，这也是多数人最关心的。",
+          "没有人想让车开得更快，所有人都只在乎发车时间。",
+          "少数人要求增加班次，多数人希望车开得快一些。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。few 表示很少，most 指大多数受访乘客。C 把两个有余地的数量词扩大成了“没有人”和“所有人”。D 还把 faster ride 换成了增加班次。",
+        "difficulty": 2
+      },
+      {
+        "stem": "乘客希望 without having to plan their afternoon around a bus。下列译法哪项最符合出行语境？",
+        "options": [
+          "不必为了赶公交车而提前一下午出发。",
+          "不用在公交站周围安排下午的活动。",
+          "不用照着公交车的发车时间安排整个下午。",
+          "不愿提前计划下午要坐哪一班车。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。plan A around B 是让 A 的安排迁就 B，without having to 表示免去这种必要。B 把 around 当作空间范围，D 把不必做某事改成了主观上不愿做。",
+        "difficulty": 2
+      },
+      {
+        "stem": "根据 The town could not afford to run an extra bus. Instead, it moved the second departure from five past the hour to half past，镇上采取了什么办法？",
+        "options": [
+          "把第二班推迟五分钟，又在每个半点加开一班。",
+          "无力负担添置一辆新车的费用，便把第二班提前了半小时。",
+          "付不起原来的运营费，便把每小时的第二班取消了。",
+          "无力负担加开一班车的费用，便把第二班从每小时的零五分调到半点。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。run an extra bus 是加开一班车，原文没有提到买车。from 和 to 标出调整前后的发车时刻，第二班推迟了二十五分钟，班次总数保持不变。",
+        "difficulty": 2
+      },
+      {
+        "stem": "旧班次为整点和零五分，新班次为整点和半点。有人三点十分到公交站，乘车耗时不变。如何理解 the train station is now thirty minutes closer？",
+        "options": [
+          "现在公交车从图书馆开到火车站只要三十分钟。",
+          "现在乘客能比过去早三十分钟到火车站，因为候车时间缩短了。",
+          "现在乘客可以早二十五分钟到站，因为第二班推迟了二十五分钟。",
+          "现在每个乘客去火车站都能省下三十分钟。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。三点十分到站，原来只能等四点整的车，现在能赶上三点半的车。C 比较了新旧第二班的发车时刻，忽略了原来的第二班早已开走。D 删掉了限定条件，例如三点零一分到站的人反而要等得更久。",
+        "difficulty": 3
+      },
+      {
+        "stem": "拆句练习。翻译 What mattered to most was being able to leave the library whenever they were ready, without having to plan their afternoon around a bus. 请标出 most 所指的人，并说明 whenever 和 without 两部分分别表达什么。",
+        "solution": "参考译文为“大多数乘客在意的是，自己想走的时候就能离开图书馆，不必照着公交车的发车时间安排整个下午。”\n\nmost 后面省略了上下文中的 passengers。whenever they were ready 说明乘客可以按自己的时间离开，without having to… 补充他们希望省去的麻烦。两部分合起来才说清“方便”体现在哪里。",
+        "explain": "按 5 分自评。most 还原为大多数乘客 1 分，译出“在意的是”1 分，能离开图书馆 1 分，离开的时点由自己决定 1 分，不必迁就公交时刻表 1 分。若只写“乘客希望出行更方便”，后面的具体信息就丢掉了。",
+        "difficulty": 3
+      },
+      {
+        "stem": "整篇翻译。将所附公交班次短文的三个自然段全部译成中文。完成后，用一名三点十分到站的乘客为例，核对译文里的发车时刻、候车时间和到达时间差。",
+        "solution": "过去，图书馆外的公交站每小时有两班车开往火车站。第一班整点发车，第二班五分钟后就开走了。尽管时刻表上明明写着每小时有两班车，可要是两班都没赶上，就得等上将近一个小时。\n\n镇上征求乘客的意见，问怎样才能让公交服务更方便。很少有人要求缩短乘车时间。大多数乘客在意的是，自己想走的时候就能离开图书馆，不必照着公交车的发车时间安排整个下午。\n\n镇上负担不起加开一班车的费用，于是把第二班车的发车时间从整点过五分改到了半点。车在路上花的时间和以前完全一样。可要是有人下午三点十分到公交站，现在就能比过去早三十分钟到达火车站。\n\n核对时可在译文旁写下“过去等到四点整，等五十分钟。现在等到三点半，等二十分钟”。两次相差三十分钟。",
+        "explain": "本练习按 15 分自评。首段 4 分，方向与频率、两个发车时刻、错过两班的条件及后果、让步关系各 1 分。第二段 4 分，征询意见、很少有人要求提速、多数人想走就走、不必迁就班次各 1 分。末段 5 分，费用限制 1 分，调班前后时刻 1 分，行车时长不变 1 分，三点十分到公交站这一条件 1 分，早三十分钟到火车站 1 分。另给行文 2 分，两个车站指代清楚、中文衔接自然各 1 分。核对算式无需写入正式译文，措辞相近且意思完整即可。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

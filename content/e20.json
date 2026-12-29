@@ -1,0 +1,233 @@
+[
+  {
+    "id": "e20a",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "写作",
+    "title": "段落展开与逻辑衔接",
+    "intro": "用一句话确定段落任务，再把理由、例子和结论连起来，解决句句通顺却读不出重点的问题。",
+    "tags": ["主题句", "信息衔接", "逻辑关系", "段落改写", "自评"],
+    "minutes": 28,
+    "sections": [
+      {
+        "title": "动笔前先说清这段要做什么",
+        "body": "把题目中的动作圈出来。写建议邮件时，一段可以专门回答“建议怎么做，能帮谁解决什么问题”。写图画评论时，可以先解释一个细节的含义，再用生活情境说明它为何重要。写图表分析时，则要把看到的变化与自己推测的原因分开。\n\n试着给草稿每段写一个十字以内的中文小标题。“图书馆”范围太大，“让空座重新可用”就能帮你判断某一句该留还是该删。"
+      },
+      {
+        "title": "连接词要表达哪一层关系",
+        "body": "读相邻两句，先用中文说出后一句的作用。它补充同向理由时可用 also，举出具体情形时可用 for example，写前一句导致的结果时可用 as a result，承认前一句却指出局限时可用 however。\n\n比较两种续写。The map is clear. However, it is hard to find. 前句肯定地图内容，后句指出获取困难。The map is hard to find. As a result, visitors often ask for directions. 后句交代困难带来的后果。换词之前先看推理方向。"
+      },
+      {
+        "title": "把读者已经知道的内容放在句首",
+        "body": "可从上一句末尾挑一个关键名词，让下一句接着讨论它。The club offers a free trial. This trial lets beginners borrow equipment for a week. 第二句用 this trial 让读者立刻知道免费体验的内容。\n\n前一句同时提到两个事物时，单写 it 或 this 可能让人猜。可写 this delay、this rule 或 this difference，点明你概括的究竟是哪件事。保留必要的关键词重复，比突然换一个范围更大的近义词更清楚。"
+      },
+      {
+        "title": "例题 · 让一个建议真正解决问题",
+        "body": "题目要求给图书馆提一条减少空座浪费的建议。初稿写道，Students need seats. Besides, some seats are empty. Therefore, the library should improve its service.\n\n第一步，补上矛盾的原因。有人预约后没来，其他人却无法选座。第二步，写明规则如何改变座位状态。第三步，用一名后来者的经历检验规则有没有用。\n\n改稿为 Some reserved seats stay empty because students fail to turn up. The library could release a seat if its user has not checked in within fifteen minutes of the start time. A student arriving at 9:20 could then book a desk left unused since 9:00.\n\n十五分钟是作者提出的试行规则。最后一句用具体时刻解释了规则的作用，无须再添空泛的总结。"
+      },
+      {
+        "title": "易错辨析 · 过渡句和因果判断",
+        "body": "上段说预约方便，下段说取消困难，过渡句可以写 Booking a room takes seconds, but canceling a booking takes three separate steps. 前半句回扣便利，后半句把读者带到新问题。只写 Every coin has two sides 会让读者等到下一句才知道讨论对象。\n\n如果图中仅显示公交班次与乘客人数同期增加，就不能据此断言增班是客流上涨的唯一原因。先写变化，再用 may have encouraged 等措辞提出解释，并说明可能的作用过程。"
+      },
+      {
+        "title": "自评 · 遮住连接词再读一遍",
+        "body": "给每句旁边标上“主张、理由、例子、结果”等作用。遮住连接词后，能否说出两句之间发生了什么？再给每个代词画一条线，看看它能否指向唯一对象。最后对照题目，删掉只与大话题相关、却没有推进本段任务的细节。"
+      }
+    ],
+    "cards": [
+      {"front": "如何判断一句话该不该留在段内？", "back": "先写出本段要回答的问题，再看这句话能否直接作答、解释、举例或限定结论。"},
+      {"front": "for example 和 as a result 分别引出什么？", "back": "前者把一般说法具体化，后者说明前文情形带来的结果。"},
+      {"front": "前句写了好几件事，怎样让 this 指得更清楚？", "back": "用 this 加概括性名词，如 this delay 指这次延误，this rule 指这条规定。"},
+      {"front": "怎样写一句从优点过渡到局限的句子？", "back": "前半句回扣具体优点，后半句指出受限的环节，如 The guide is detailed, but it is available only in print."},
+      {"front": "图表显示两项指标同时上升，可以直接断定因果吗？", "back": "不能。先客观写出共同变化，再用 may 或 could 提出可能解释，避免把猜测写成已证实的原因。"}
+    ],
+    "questions": [
+      {
+        "stem": "补全句间关系。The return box was locked all weekend. _____, several students had to keep their books until Monday.",
+        "options": ["For instance", "In contrast", "As a result", "In other words"],
+        "answer": [2],
+        "explain": "C 正确。还书箱锁着使部分学生无法及时还书。后句写的是这一情况的后果，没有把锁箱这件事换个说法再讲一遍。",
+        "difficulty": 1
+      },
+      {
+        "stem": "作者想先肯定线上报名方便，再说明它仍有局限。哪句最适合接在 Online registration saves students a trip to the office. 之后？",
+        "options": ["For example, the office is on the second floor.", "However, students without a campus account still have to register in person.", "As a result, no student ever needs to visit the office.", "Similarly, the office sells campus maps."],
+        "answer": [1],
+        "explain": "B 正确。它点明哪些人仍需到场，限定了前句优点的适用范围。C 把便利夸大成对所有人都成立，A 和 D 只谈办公室。",
+        "difficulty": 1
+      },
+      {
+        "stem": "主题句为 A shared checklist can prevent two volunteers from doing the same job. 哪句能最直接地举例说明其作用？",
+        "options": ["The checklist is available in two colors.", "Many volunteers hope to gain practical experience.", "The team holds a meeting every Friday.", "Once Lin ticks off the task of printing the schedule, Mei knows she can skip that job and start making signs."],
+        "answer": [3],
+        "explain": "D 正确。第一人标记已完成的任务，第二人据此转去做别的事，例子展示了如何避免重复。C 只说明开会频率，与清单的作用缺少联系。",
+        "difficulty": 1
+      },
+      {
+        "stem": "给四句排序，使问题、措施、措施内容和效果依次展开。① This reminder includes a link for canceling the booking. ② Many students forget about rooms they have booked. ③ With one click, they can free the room for another group. ④ To address this problem, the library could send a reminder an hour in advance.",
+        "options": ["②④①③", "④②③①", "②①④③", "①③②④"],
+        "answer": [0],
+        "explain": "A 正确。④的 this problem 回指②中的遗忘，①的 This reminder 承接④首次提出的提醒，③的 one click 又需要①中的链接作铺垫。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The guide mentioned both the museum and the nearby gallery. It closes at four. 如果四点闭馆的是博物馆，怎样改第二句能明确指代且保留原意？",
+        "options": ["That place closes at four.", "Both places close at four.", "The museum closes at four.", "The latter closes at four."],
+        "answer": [2],
+        "explain": "C 正确。直接重复 museum 消除了歧义。the latter 指后提到的 gallery，B 给画廊也加了闭馆时间，A 仍没有说清地点。",
+        "difficulty": 1
+      },
+      {
+        "stem": "本段只讨论如何减少食堂排队时间。删掉哪句能使段落更集中？① The busiest counter serves both regular meals and advance orders. ② The canteen could set up a separate pickup shelf for advance orders. ③ Customers who have already paid could then collect their meals without joining the line. ④ The canteen also displays paintings by local artists.",
+        "options": ["①", "②", "③", "④"],
+        "answer": [3],
+        "explain": "D 正确。前三句依次写同一窗口的压力、分流办法及作用。④虽然也谈食堂，却没有解释画作与等候时间之间的关系。",
+        "difficulty": 1
+      },
+      {
+        "stem": "上段说明网上课程让偏远地区的学生也能听课，下段将讨论网络不稳定造成的困难。哪句最适合作过渡？",
+        "options": ["Many courses now end with a short quiz.", "Online classes can reach distant villages, but a weak connection can cut a lesson short.", "As a result, every student enjoys uninterrupted lessons.", "The history of distance education is worth studying."],
+        "answer": [1],
+        "explain": "B 正确。前半句承接地域覆盖，后半句引出断网的具体影响。A 和 D 跳到别的话题，C 与下一段的问题相冲突。",
+        "difficulty": 2
+      },
+      {
+        "stem": "某练习图只显示过去四年校园自行车道总长度和骑车上学的人数均有增加。哪句既提出解释，又恰当限定了证据能支持的结论？",
+        "options": ["The longer network may have encouraged more students to cycle by giving them routes away from traffic.", "The figures prove that bike lanes were the sole reason for the rise in cycling.", "The two increases show that every new cyclist used the new lanes.", "The figures rule out any link between the two changes."],
+        "answer": [0],
+        "explain": "A 正确。may have encouraged 表示推测，后半句给出可能机制。B 断言唯一原因，C 推断每个人的路线，D 完全否认关联，三者都超出了汇总数据。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写实战。把下面的初稿改成一段 45 至 65 词的英文建议，写给校园失物招领处。交代困难、一个可执行的办法和具体受益情形。初稿为 Students lose things. The office is helpful. Besides, students are busy. We need a better service.",
+        "solution": "参考改写（50 词）\n\nStudents often have classes during the hours when the lost property office is open. The office could post photos of unclaimed items on the campus website. A student looking for a blue umbrella could then check the photos between classes and visit the office only if a likely match appears.\n\n练习自评共 10 分。说明时间冲突得 2 分，提出具体措施得 3 分，用情境写出如何受益得 3 分，指代清晰且符合词数得 2 分。",
+        "explain": "先把 busy 具体化为上课与开放时间冲突，再写线上查找怎样减少白跑。若改成预约领取等办法，只要例子能验证该办法，也可得分。词数与评分仅供本练习使用。",
+        "difficulty": 2
+      },
+      {
+        "stem": "改写实战。有人建议所有讲座都改成录像，因为录像可以反复观看。请写 50 至 70 词回应，先承认录像的优点，再用具体场景指出局限，最后给出兼顾两者的安排。写完检查每一句如何承接上句。",
+        "solution": "参考改写（55 词）\n\nRecorded talks let students replay a difficult explanation at their own pace. A recording alone, however, cannot answer a new question. For example, a student may want to know whether a method works with a smaller sample. The department could therefore share each recording online and hold a short live discussion a few days later.\n\n练习自评共 10 分。准确回应对方的理由得 2 分，指出具体局限得 2 分，例子能体现局限得 2 分，方案保留两种好处得 2 分，衔接自然且符合词数得 2 分。",
+        "explain": "前两句分别处理回看和提问，第三句把新问题具体化，末句同时保留录像和讨论。自查时可遮住 however 和 therefore，看前后内容是否仍能构成转折与推论。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e20b",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "写作",
+    "title": "作文常见语病与改写自评",
+    "intro": "按句子结构、动词形式和词语搭配逐层检查英文草稿，练习修复语病，同时保留原文信息与语气。",
+    "tags": ["句子结构", "主谓一致", "平行结构", "修饰关系", "作文自改"],
+    "minutes": 30,
+    "sections": [
+      {
+        "title": "第一遍检查每句能否独立成立",
+        "body": "给每个分句圈出主语，划出带时态或情态的谓语。Because the room was full. 虽有主谓，却只交代原因，还要补上结果，如 Because the room was full, we moved upstairs.\n\n两个完整分句也不能只靠一个逗号连起来。The room was full, we moved upstairs. 可在逗号后加 so，也可以分成两句。若保留 because 引导原因，就把结果直接写成主句，避免把 because 和 so 重复用在同一组因果分句上。"
+      },
+      {
+        "title": "第二遍找准主语和时间",
+        "body": "先暂时遮住介词短语。The list of available rooms is on the wall. 真正决定谓语单复数的是 list。再比较 A number of students are waiting. 和 The number of students is rising. 前者说许多学生在等，后者说人数在增加。\n\n时间也要逐句判断。Last year the club opened a reading room. It now serves fifty students a day. 开设发生在过去，日常服务持续到现在，两句可以使用不同时态。"
+      },
+      {
+        "title": "第三遍检查并列和修饰关系",
+        "body": "把 and、or 两边的成分分别接回句首试读。The course teaches us to plan a survey, collect responses and analyze the results. 三个动作共用一个 to。若把最后一项换成 analyzing，单独接回去便成了 teaches us to analyzing，问题就很明显。\n\n再看句首的分词短语。Walking into the hall, the posters caught my eye. 按通常读法就像海报自己走了进来。改为 Walking into the hall, I noticed the posters. 让主句主语承担走进大厅这个动作。"
+      },
+      {
+        "title": "检查名词后面的从句",
+        "body": "用关系代词给名词补充说明时，先把从句还原成一个短句，找出关系代词在里面承担的成分。例如 The book that I borrowed it was useful. 还原后是 I borrowed the book，原句中的 that 已经充当 borrowed 的宾语，必须删去重复的 it。\n\n若关系代词在从句中充当主语，通常不能省略。The student who found my wallet left a note. 去掉 who 后，found 和 left 就都像主句谓语，读者无法判断哪部分在限定学生。"
+      },
+      {
+        "title": "例题 · 修订一封活动邮件",
+        "body": "初稿为 I am writing to invite you attend our workshop. It will be held in Friday. Each of the speakers have prepared a short exercise, you can try it in pairs.\n\n先补 invite sb. to do sth. 中缺失的 to。具体星期前用 on。第三句的中心词是 Each，谓语改为 has prepared。逗号两边都是独立分句，拆开后还要说清听众练习的是多位讲者准备的活动。\n\n改稿为 I am writing to invite you to attend our workshop. It will be held on Friday. Each of the speakers has prepared a short exercise. You can do these exercises in pairs.\n\n回看邀请对象、活动、日期和参加方式，确认改动没有漏掉原来的信息。"
+      },
+      {
+        "title": "易错辨析 · 改对语法也要保住原意",
+        "body": "advice 和 information 通常作不可数名词。表示一条建议可写 a piece of advice，也可换成 a suggestion。表示建议某人做某事，可写 suggest that students arrive early 或 advise students to arrive early，避免把两者的结构混用。\n\n比较两个群体时要让比较对象同类。The cost of the train trip is lower than the bus trip. 把费用与行程作了比较。可将末尾改为 that of the bus trip，让 that 代替 cost。"
+      },
+      {
+        "title": "交卷前用原意反查改稿",
+        "body": "最后单独核对人名、数量、时间、否定词和语气。把 may 改成 will 会提高确定程度，把 could 改成 must 可能把建议变成命令。遇到拿不准的长句，可先拆成两个结构完整的短句，再检查原有因果、转折或条件有没有丢失。"
+      }
+    ],
+    "cards": [
+      {"front": "两个独立分句之间只写逗号时，怎样修复？", "back": "可拆成两句，或根据语义在逗号后加 and、but、so 等并列连词，也可以把一部分改成从句。"},
+      {"front": "The number of visitors 和 A number of visitors 作主语时，谓语如何选择？", "back": "The number of visitors is rising. 说的是人数。A number of visitors are waiting. 说的是多名游客。"},
+      {"front": "怎样检查句首 Walking into the room 等分词短语的修饰对象？", "back": "找到紧接着的主句主语，看它能否执行这个动作。若不能，就换主语或改为有明确主语的时间从句。"},
+      {"front": "怎样表达“建议他们早点来”？", "back": "可写 I suggest that they arrive early. 或 I advise them to arrive early."},
+      {"front": "怎样检验三个并列动词是否平行？", "back": "把每一项分别接回共同的开头，检查结构是否成立。如 to read, discuss and revise 中三个动词都可接在 to 后。"},
+      {"front": "修订完成后还要核对哪些容易被改掉的意义？", "back": "核对人物、时间、数量、否定、条件和语气，尤其留意 may 与 will、could 与 must 的区别。"}
+    ],
+    "questions": [
+      {
+        "stem": "选择主谓一致且时态合适的形式。The number of applications for these two courses _____ higher now than it was last year.",
+        "options": ["are", "were", "have been", "is"],
+        "answer": [3],
+        "explain": "D 正确。主语的中心词是单数 number，of applications 和 for these two courses 都是修饰语。now 与去年作比较，这里用 is。",
+        "difficulty": 1
+      },
+      {
+        "stem": "哪一项能修复逗号连接两个独立分句的问题，并明确保留因果关系？原句为 The last bus had left, we walked home.",
+        "options": ["The last bus had left, therefore we walked home.", "The last bus had left, so we walked home.", "Because the last bus had left, so we walked home.", "The last bus had left. Because we walked home."],
+        "answer": [1],
+        "explain": "B 正确。so 连接两个完整分句并引出结果。A 的 therefore 是连接副词，单靠前面的逗号不足以连接两句。C 重复使用因果连接结构，D 留下不完整的原因从句。",
+        "difficulty": 2
+      },
+      {
+        "stem": "想表达“我看完通知才意识到日期改了”，哪一句的修饰关系和原意都正确？",
+        "options": ["After reading the notice, I realized that the date had changed.", "After reading the notice, the new date surprised me.", "After reading the notice, the date was changed by the office.", "After reading the notice, it became clear to me that the date had changed."],
+        "answer": [0],
+        "explain": "A 正确。读通知的人是 I，主句也以 I 作主语。B 和 C 的主句主语是日期，D 用形式主语 it，句首 reading 缺少明确对应的动作执行者。D 可把开头改成 After I read the notice。",
+        "difficulty": 2
+      },
+      {
+        "stem": "补全三个平行的学习目标。Participants will learn to design a questionnaire, interview residents and _____ the findings.",
+        "options": ["presenting", "a presentation of", "present", "presented"],
+        "answer": [2],
+        "explain": "C 正确。design、interview、present 是三个并列的动词原形，共用前面的不定式标记 to。把最后一项接回去可得 learn to present the findings。",
+        "difficulty": 1
+      },
+      {
+        "stem": "请选择符合标准书面英语的表达，表示“导师给了我两条实用建议”。",
+        "options": ["My tutor gave me two practical suggestions.", "My tutor gave me two practical advices.", "My tutor gave me two piece of practical advice.", "My tutor gave me two practical suggestion."],
+        "answer": [0],
+        "explain": "A 正确。suggestion 可数，two 后用复数。advice 表示建议时通常不可数，若使用量词结构，要写 two pieces of practical advice，复数落在 pieces 上。",
+        "difficulty": 1
+      },
+      {
+        "stem": "一篇报道写于今天，描述上周五结束的活动以及目前仍在进行的工作。选出最恰当的时态组合。The fair _____ last Friday, and the organizers _____ the feedback now.",
+        "options": ["has ended / reviewed", "ends / have reviewed", "has ended / review", "ended / are reviewing"],
+        "answer": [3],
+        "explain": "D 正确。last Friday 给出明确且已经过去的结束时间，第一空用一般过去时。第二项工作此刻正在进行，用现在进行时，复数主语 organizers 搭配 are。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在正式邮件中，哪句能正确表达“我建议委员会再安排一次讨论”？",
+        "options": ["I suggest the committee to arrange another discussion.", "I suggest that the committee arrange another discussion.", "I advise that the committee to arrange another discussion.", "I suggest to arrange another discussion by the committee."],
+        "answer": [1],
+        "explain": "B 正确。suggest 表示提议时，可接 that 从句，从句谓语用动词原形。若想保留宾语加不定式的写法，可改为 I advise the committee to arrange another discussion.",
+        "difficulty": 2
+      },
+      {
+        "stem": "原意是“北校区的平均房租低于南校区的平均房租”。哪一句的比较对象和比较方向都正确？",
+        "options": ["The average rent on the north campus is lower than the south campus.", "The average rent on the north campus is higher than that on the south campus.", "The average rent on the north campus is lower than that on the south campus.", "The average rent on the south campus is lower than that on the north campus."],
+        "answer": [2],
+        "explain": "C 正确。that 代替前面的 the average rent，使两端都在比较房租。A 把房租与校区比较，B 和 D 都把南北校区房租的高低关系颠倒了。",
+        "difficulty": 2
+      },
+      {
+        "stem": "逐处修订。以下邮件有四处需要修改。请写出完整改稿，保留活动日期和邀请语气，并解释每一处改动。We would like to invite you join our reading group in Saturday. Each of the members bring a book, we discuss one chapter together.",
+        "solution": "参考改稿\n\nWe would like to invite you to join our reading group on Saturday. Each of the members brings a book. We discuss one chapter together.\n\n练习自评共 10 分。补出 to、改用 on、将 bring 改为 brings、修复逗号连接问题各 2 分。保留周六、邀请语气和活动内容得 2 分。",
+        "explain": "invite 接人再接带 to 的不定式，具体星期前用 on，Each 决定谓语用单数。末尾也可写成 Each of the members brings a book, and we discuss one chapter together. 如果改用 Every member，仍要用 brings。",
+        "difficulty": 2
+      },
+      {
+        "stem": "综合改写。用 40 至 60 词修订下面的活动反馈，保留上周参观、两条建议、下次提前发地图以及可能节省时间这四项信息。写完说明你怎样让读者看出谁走进了大楼、什么做法可能节省时间。Last week, our class visit a science museum. After entering the building, the signs confused us. Our guide gave us two useful advices. I suggest the teacher to send us a map before our next visit, this may save time.",
+        "solution": "参考改稿（47 词）\n\nLast week, our class visited a science museum. When we entered the building, we found the signs confusing. Our guide gave us two useful suggestions. I suggest that our teacher send us a map before our next visit. Having the map in advance may save us time.\n\n练习自评共 10 分。过去时得 1 分，写清谁走进大楼得 2 分，正确表达两条建议得 1 分，修正 suggest 结构得 2 分，消除逗号连接问题并写明什么可能省时得 2 分，保留关键信息、推测语气和规定词数得 2 分。",
+        "explain": "原句读起来像是标志牌走进大楼，改写后用 we 明确执行者。末句把含义宽泛的 this 改为 Having the map in advance，直接点明省时的原因。用 may 保留推测，避免把预期写成保证。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

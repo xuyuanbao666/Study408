@@ -1,0 +1,444 @@
+[
+  {
+    "id": "e14a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "英译汉",
+    "title": "科技长句的主干与修饰层次",
+    "intro": "跟着河岸录音调查，拆出从句和插入语，弄清谁记录了什么、哪些结论还缺少证据。",
+    "tags": [
+      "主语从句",
+      "定语从句",
+      "省略与指代",
+      "倒装",
+      "译文自评"
+    ],
+    "minutes": 36,
+    "passage": "At dawn, a small recorder on a willow beside the river switches itself on. For the first ten minutes of every hour until dusk, it collects the sounds that reach its microphone. By breakfast, a computer has turned the first recording into a list of probable bird calls. To a visitor opening the project map, a blank square looks like a quiet place.\n\nWhat the map fails to show is how much of the morning a recorder that runs for ten minutes each hour leaves out. A bird may sing just after the device switches off. Even while the microphone is live, the sound of a passing train can mask a call that a walker standing under the same tree would have no trouble recognizing.\n\nThe team placed a second recorder across the river. The two recorders, which the volunteers had tested side by side before taking them to the river, appeared to tell quite different stories about the same stretch of water. The list from the east bank was much shorter. Yet on the original tracks the volunteers could hear, beneath the rumble of freight trains, some of the very calls the software had missed.\n\nTo find out whether the gap reflected a difference between the banks or one between the machines, the team exchanged the two recorders without changing their schedules. The shorter list still came from the east bank. This result made a fault in one machine less likely, but it did not establish that fewer birds lived there.\n\nToday, every square on the map opens a small panel. Alongside the list is a strip showing when the recorder was on and how much of each recording was obscured by other sounds. A blank square need no longer be read as evidence that no bird sang there. It invites a different question. How good a chance did we give ourselves of hearing one?",
+    "glossary": [
+      {
+        "word": "call",
+        "meaning": "n. 鸟叫声，鸣声"
+      },
+      {
+        "word": "mask",
+        "meaning": "v. 遮盖，掩盖"
+      },
+      {
+        "word": "track",
+        "meaning": "n. 音轨，录音"
+      },
+      {
+        "word": "rumble",
+        "meaning": "n. 低沉而持续的隆隆声"
+      },
+      {
+        "word": "stretch",
+        "meaning": "n. 一段（河流、道路等）"
+      },
+      {
+        "word": "obscure",
+        "meaning": "v. 使难以听清或看清"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先把现场和记录分开",
+        "body": "河岸上有鸟鸣，麦克风录到了鸟鸣，软件又把它列进清单，这三件事之间各有一道关。读文章时给动作标出执行者。鸟会 sing，录音设备会 record，软件会 identify，研究人员才能根据结果作出判断。如果把“软件漏识别”译成“设备没录到”，读者就很难理解志愿者为什么还能从原始录音中听到鸟叫。\n\n先读完目标句的前后各一句，再动笔。碰到 it、one 或 this result，先在草稿上写出所指的具体对象，译文读得顺时再酌情改回代词。"
+      },
+      {
+        "title": "用谓语划出从句边界",
+        "body": "找带时态或情态动词的谓语组合，先把关系词引出的部分括起来。比如 The calls that the first survey missed were brief. 中，missed 的主语是 the first survey，宾语由 that 代替。括去关系从句，余下 The calls were brief，主句说的是叫声很短。\n\n若句首是 What，先看它引出的整段是否占据主语位置。可把这一段临时换成“这件事”，找到主句谓语，再还原 what 表示的内容。遇到 how much，要接着找它修饰的名词和支配它的动词，别见到最近的动词就停。"
+      },
+      {
+        "title": "例题 · 还原被插入语隔开的成分",
+        "body": "试译 The signal that the first program dismissed as noise was, as a second check revealed, the call of a distant owl.\n\n第一步，把逗号间的说明暂时拿掉，再括起 that 至 noise，读出 The signal was the call of a distant owl。第二步，补回 the first program dismissed the signal as noise。这里 dismiss A as B 表示把甲当成乙而不予理会。第三步，插入语交代消息来源，可以提到句首。\n\n合译为“复查发现，第一个程序当作杂音而忽略的信号，其实是远处一只猫头鹰的叫声。”若觉得定语太长，也可以先说程序如何处理这段信号，再说复查的发现。"
+      },
+      {
+        "title": "让中文分句跟着信息走",
+        "body": "遇到夹在两个逗号之间的长定语从句，可先交代对象，再另起分句说明背景。表示地点的短语位于句首时，试着把动词后面的名词移到句首，检查谁才是主语。译成中文时，“某处有某物”往往已经很顺。\n\n并列结构要还原两次。比如 a change in speed or one in direction 中，one 代替 change，两个介词短语各自说明变化的方面，可合译为“速度变化或方向变化”。"
+      },
+      {
+        "title": "易错辨析与自评",
+        "body": "把“证据不足以说明某事”译成“证据表明此事没有发生”，就把悬而未决的问题说死了。交卷前圈出 may、can、appear 和否定词，问自己是否把可能、表象写成了事实。\n\n练习中的整句翻译每题自评四分。先独立写出通顺的译文，再按各题列出的四个意思逐项核对。意思完整且关系准确即可得分，语序和用词允许有不同选择。同一处遗漏只扣一次。这是本课的练习尺度。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "怎样确认关系词在定语从句中代替什么？",
+        "back": "把先行词放回从句的空位，读出完整的主谓宾关系。"
+      },
+      {
+        "front": "What 引导一长串成分作主语时，怎样找主句谓语？",
+        "back": "把整个主语从句临时换成“这件事”，再找主句的谓语，最后还原从句含义。"
+      },
+      {
+        "front": "one 在 a difference in size and one in color 中代替什么？",
+        "back": "代替前面的可数名词 difference，合译为“大小和颜色上的差异”。"
+      },
+      {
+        "front": "句首地点短语后接 is 和名词时，怎样检查主语？",
+        "back": "把名词移到 is 前还原语序。中文可用“某处有……”来表达。"
+      },
+      {
+        "front": "The evidence did not establish that P 能否译成“证据证明 P 不成立”？",
+        "back": "不能。它只说证据未能证实 P，仍有可能为真。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "在 a list of probable bird calls 中，probable 表明清单列出的是什么？",
+        "options": [
+          "预计次日会出现的鸟类",
+          "软件初步判定为鸟鸣的声音",
+          "录音时长超过规定值的鸟鸣",
+          "志愿者逐条确认过的鸟鸣"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。probable 修饰 bird calls，保留了识别结果的不确定性。A 把推测移到未来，D 把软件初判升格成了人工确认。",
+        "difficulty": 1
+      },
+      {
+        "stem": "拆解 What the map fails to show is how much of the morning a recorder that runs for ten minutes each hour leaves out. 主句的主语到哪个词结束？",
+        "options": [
+          "map",
+          "morning",
+          "hour",
+          "show"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。What the map fails to show 整体作主语，is 连接主语和表语。后半句中的 runs 属于定语从句，leaves out 才是表语从句中的谓语。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在 Even while the microphone is live 中，live 最贴近哪种意思？",
+        "options": [
+          "正在工作，能接收声音",
+          "正在进行实况转播",
+          "周围有活跃的鸟群",
+          "录下的声音十分逼真"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。前句讲设备刚关闭时鸟可能鸣叫，这里转入设备开启期间仍可能漏掉鸣声的情形。文中没有听众或直播平台。",
+        "difficulty": 1
+      },
+      {
+        "stem": "把 a call that a walker standing under the same tree would have no trouble recognizing 中的关系从句补成完整句，哪一项保留了原意？",
+        "options": [
+          "A walker would have no trouble standing under the same tree.",
+          "The same tree would make the call hard to recognize.",
+          "A walker standing under the same tree would have no trouble recognizing the call.",
+          "A walker would recognize the tree by its call."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。standing under the same tree 修饰 walker，that 对应 recognizing 缺少的宾语 the call。A 把“毫不费力”接到了站立这个动作上。",
+        "difficulty": 2
+      },
+      {
+        "stem": "如何理解 the volunteers could hear, beneath the rumble of freight trains, some of the very calls the software had missed 中的 very？",
+        "options": [
+          "说明鸟叫声特别响亮",
+          "强调货运列车的声音很低",
+          "强调听到的恰是软件漏掉的那些鸣声中的一部分",
+          "说明志愿者听到了软件漏掉的全部鸣声"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。the very + 名词表示“正是那个或那些”。some of 仍然限定范围，D 漏掉这一层。very 在此处也没有修饰表示声量的形容词。",
+        "difficulty": 2
+      },
+      {
+        "stem": "对调设备后，东岸的清单仍较短。This result made a fault in one machine less likely, but it did not establish that fewer birds lived there. 哪个译法最准确？",
+        "options": [
+          "这一结果排除了机器故障，证明东岸鸟少。",
+          "从这一结果看，某台机器出故障的可能性更小了，但仍无法证实东岸栖息的鸟更少。",
+          "这一结果证明两台机器都有故障，东岸栖息的鸟并不少。",
+          "这一结果说明东岸鸟少，因而机器不大可能出故障。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。less likely 表示可能性下降，未彻底排除故障。did not establish 否定的是“证实”这一判断，东岸鸟的数量仍无定论。",
+        "difficulty": 2
+      },
+      {
+        "stem": "A blank square need no longer be read as evidence that no bird sang there. 哪个译法保留了两处否定各自的范围？",
+        "options": [
+          "空白方格证明那里再也没有鸟叫。",
+          "不能再让任何人看见地图上的空白方格。",
+          "空白方格足以证明那里曾有鸟鸣。",
+          "人们不必再把空白方格视作当地没有鸟鸣的证据。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。need no longer 表示“不必再”，作用于 be read as。no bird 位于 evidence 后说明证据内容的从句中。A 把“不再”错误地加在了鸟鸣上。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将下句译成通顺的中文，注意保留各层修饰关系。\n\nWhat the map fails to show is how much of the morning a recorder that runs for ten minutes each hour leaves out.",
+        "solution": "先拆成“地图没显示的内容”和“录音设备漏掉了早晨多长的一段时间”。that runs ... 限定设备，how much of the morning 作 leaves out 的宾语。\n\n可译为“录音设备每小时只开十分钟。这样一来，早晨有多少时间没有录音，地图上却看不出来。”",
+        "explain": "四项各 1 分。① 地图未显示。② 设备每小时运行十分钟。③ 漏掉的是未录音的时段。④ 写出“早晨有多长时间”这一待说明的量。若译成“漏掉多少鸟叫”，就换掉了计量对象。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将下句译成通顺的中文，注意保留各层修饰关系。\n\nEven while the microphone is live, the sound of a passing train can mask a call that a walker standing under the same tree would have no trouble recognizing.",
+        "solution": "先译让步条件，再译列车声的影响。最后回指 a call，补充说明行人辨认这种声音的难易程度。\n\n可译为“即使麦克风开着，驶过的列车发出的声音也可能盖住一声鸟鸣，而站在同一棵树下的行人本可以轻易辨认出这声鸟鸣。”",
+        "explain": "四项各 1 分。① 即使麦克风在工作。② 过往列车的声音可能盖住鸟鸣。③ 行人站在同一棵树下。④ 行人本可轻易辨认出这声鸟鸣。would 所设想的情形无需译成行人已经听见。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将下句译成通顺的中文，注意保留各层修饰关系。\n\nThe two recorders, which the volunteers had tested side by side before taking them to the river, appeared to tell quite different stories about the same stretch of water.",
+        "solution": "先把两处逗号间的背景译出来，再合并 appeared to 和 tell quite different stories。这里的 stories 指设备记录所呈现的情况。\n\n可译为“把两台录音设备带到河边之前，志愿者曾把它们并排放在一起测试。两台设备记录的虽是同一段河流的声音，呈现的情况却似乎大不相同。”",
+        "explain": "四项各 1 分。① 志愿者将两台设备并排测试。② 测试发生在带到河边之前。③ 两台设备记录的是同一段河域。④ 结果似乎差异很大。最后一点应保留表象意味，避免直接断言两岸的实际情况截然不同。",
+        "difficulty": 2
+      },
+      {
+        "stem": "将下句译成通顺的中文，注意保留各层修饰关系。\n\nTo find out whether the gap reflected a difference between the banks or one between the machines, the team exchanged the two recorders without changing their schedules.",
+        "solution": "先把 one 换回 a difference，列出两种可能的差异来源。再找主句动作 exchanged 和伴随条件 without changing。\n\n可译为“为了弄清清单长短的差距究竟源于两岸的差异，还是源于设备本身的差异，调查组对调了两台录音设备的位置，录音时间安排保持不变。”",
+        "explain": "四项各 1 分。① 目的是查明清单长短不同的原因。② 两岸差异与设备差异为备选解释。③ 调查组互换了两台设备的位置。④ 录音安排未变。把 one 译为“一台”会漏掉第二种差异。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将下句译成通顺的中文，注意保留各层修饰关系。\n\nAlongside the list is a strip showing when the recorder was on and how much of each recording was obscured by other sounds.",
+        "solution": "把主句还原为 A strip is alongside the list。showing 引出条形图显示的两项内容，第二项中的 each 要落到每段录音上。\n\n可译为“清单旁有一幅条形图，标出录音设备在哪些时段开着，以及每段录音中有多少内容被其他声音盖住了。”",
+        "explain": "四项各 1 分。① 清单旁有条形图或条带。② 标示设备开启的时段。③ 对每段录音分别说明被遮盖的量。④ 遮盖来自其他声音。若仅说“是否受干扰”，就把程度问题改成了是非问题。",
+        "difficulty": 2
+      }
+    ]
+  },
+  {
+    "id": "e14b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "英译汉",
+    "title": "人文长句中的语气与论证",
+    "intro": "从博物馆一件旧制服的故事入手，练习翻译过去假设、强调和比较，分清口述、证据与推断。",
+    "tags": [
+      "虚拟条件句",
+      "强调句",
+      "否定范围",
+      "比较结构",
+      "译文自评"
+    ],
+    "minutes": 38,
+    "passage": "On the day our town museum put a railway porter's coat on display, a woman stood before the glass for nearly an hour. She was looking at the lining. When a guide asked whether she had known the man who wore the coat, she shook her head. “I knew the woman who mended it,” she said.\n\nHad the coat been displayed as the donor intended, with its buttons fastened and its collar turned up, the neat row of green stitches would have been hidden from view. A loose button had led the assistant preparing the case to leave the coat open. What looked to most visitors like a minor detail was, to the woman at the glass, the beginning of a story about her mother.\n\nFor years, the museum had kept records of the men to whom the railway issued uniforms, but of the women who repaired them it had kept almost no record. The visitor remembered a kitchen table covered in heavy blue cloth. “My mother used green thread when she had no black left,” she recalled. That others might have done the same was a possibility the curator could hardly ignore.\n\nIt was not until a second visitor brought in a receipt bearing both the porter's name and the address of the first visitor's childhood home that the museum changed the label. Even then, the new text stopped short of saying who had sewn the stitches. It gave the daughter's account and invited readers to compare it with the receipt.\n\nThe point of printing the daughter's words beside a photograph of the receipt was less to settle the question of who held the needle than to show how such a question might be pursued. The coat still hangs open. A small mirror now lets children see the lining without having to stand on tiptoe.",
+    "glossary": [
+      {
+        "word": "porter",
+        "meaning": "n. 搬运工"
+      },
+      {
+        "word": "lining",
+        "meaning": "n. 衣服的里子，衬里"
+      },
+      {
+        "word": "stitch",
+        "meaning": "n. 一针，针脚"
+      },
+      {
+        "word": "case",
+        "meaning": "n. 陈列柜，展柜"
+      },
+      {
+        "word": "curator",
+        "meaning": "n. 博物馆的策展人，馆员"
+      },
+      {
+        "word": "account",
+        "meaning": "n. 叙述，讲述"
+      }
+    ],
+    "sections": [
+      {
+        "title": "决定语气之前，先认清谁在说话",
+        "body": "一件展品可以同时留下实物痕迹、当事人的回忆和博物馆的说明。把这三类材料分列在草稿上。看得见的线迹可以用陈述句。女儿谈母亲时，要保留“她回忆说”这样的来源。馆方能否据此确认缝衣人的身份，要看作者用了什么动词和情态词。\n\n翻译人文叙事时，先分辨人物是在回忆事实、设想另一种过去，还是表达尚未排除的可能性。中文没有一套和英语一一对应的时态词尾，可以用“当时”“本来”“或许”等词标出区别。"
+      },
+      {
+        "title": "例题 · 给倒装的条件句补上 if",
+        "body": "试译 Had the date not been written on the envelope, we might have mistaken the draft for a reply.\n\n第一步，把 Had 放回主语 the date 之后，补成 If the date had not been written on the envelope。第二步，把这个假设同后半句的 might have mistaken 连起来。请留意，过去未实现的条件引出的是一种可能后果。第三步，按 mistake A for B 还原误认的方向，草稿是真实身份，回信是可能的误判。\n\n合译为“要是信封上当时没写日期，我们或许就会把这份草稿误当成回信。”若把 might 译成“一定”，说话人的把握就被夸大了。"
+      },
+      {
+        "title": "找回被提前的成分",
+        "body": "读到 but、yet 后面的介词短语，先耐心找到后方的主语和谓语，再试着把介词短语放回原位。例如 Of his early life we know very little. 可还原成 We know very little of his early life. 中文可以顺着原句译成“至于他的早年经历，我们知之甚少”。\n\n另一个常见框架是 It was not until ... that ...。先抽出 that 后真正发生的事，再补上起点。译成“直到……才……”时，查一遍“才”跟着哪个动作，避免把时间先后译反。"
+      },
+      {
+        "title": "用重读判断比较的落点",
+        "body": "遇到 less A than B，先检查两边能否并列。若两边是两个目的，通常是作者认为第二个目的更重要，中文可以用“与其说是为了甲，不如说是为了乙”。若两边比较实际数量，例如 less wool than cotton，则要译出羊毛用量少于棉花用量。\n\n具体物件也可能借代人的动作。看见 pen、needle 等词时，先弄清上下文关心的是哪件事，再决定保留“执笔”“拿针”的画面，还是直接说“写作”“缝补”。"
+      },
+      {
+        "title": "易错辨析与自评",
+        "body": "almost no record 留出了极少量记录的可能。hardly ignore 说的是很难忽视。只要漏掉一个程度副词，就可能从“几乎没有”滑到“完全没有”，或把“不得不考虑”译成“没怎么考虑”。\n\n每道整句练习附四个自评点。盖住译文后，先读自己写的中文，检查人物能否对上、先后是否清楚、猜想有没有被写成定论。再按意思逐点计分，每点一分。同义表达都可以，单处错误只扣一次。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "Had the door been closed, ... 表过去假设时怎样还原？",
+        "back": "还原为 If the door had been closed, ...，可译“要是当时门关着，……”。"
+      },
+      {
+        "front": "might have done 在过去虚拟条件句的主句中怎样处理？",
+        "back": "译出未实现条件下的可能后果，如“本来或许会……”，避免断言必然发生。"
+      },
+      {
+        "front": "怎样快速处理 It was not until A that B？",
+        "back": "先确定 B 是发生的事，再译“直到 A，B 才发生”。"
+      },
+      {
+        "front": "could hardly ignore a possibility 表示怎样的态度？",
+        "back": "很难忽视这种可能性，意味着需要考虑它，尚未确认它属实。"
+      },
+      {
+        "front": "以两个目的为比较对象时，less to do A than to do B 的重点在哪里？",
+        "back": "重心在 B，常译为“与其说是为了做甲，不如说是为了做乙”。"
+      },
+      {
+        "front": "stop short of saying something 应该怎样译？",
+        "back": "说到某处便有所保留，没有进一步说出或断言某事。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "讲解员问一位参观者是否认识穿那件外套的人。她摇头后说 “I knew the woman who mended it.” 其中 it 指什么？",
+        "options": [
+          "讲解员正在看的说明牌",
+          "装外套的展柜",
+          "搬运工穿过的那件外套",
+          "这位参观者所穿的衣服"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。前句出现 the man who wore the coat，回答换了人物和动作，把同一件衣服从“谁穿过”转向“谁缝补过”。",
+        "difficulty": 1
+      },
+      {
+        "stem": "若将 Had the coat been displayed as the donor intended, ... 还原成带 if 的条件从句，应选哪项？",
+        "options": [
+          "If the coat had been displayed as the donor intended, ...",
+          "If the donor had displayed the coat as the museum intended, ...",
+          "If the coat was being displayed as the donor intended, ...",
+          "If the coat had displayed what the donor intended, ..."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。句首 Had 是提前的助动词，放回 the coat 后保留 had been displayed 的过去完成时被动结构。B 倒换了意愿的来源，D 把外套写成了展示者。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在 A loose button had led the assistant preparing the case to leave the coat open. 中，哪个译法理清了动作之间的关系？",
+        "options": [
+          "为了准备展柜，助手特意把外套上的纽扣弄松。",
+          "助手敞开展柜，准备处理外套上一颗松动的纽扣。",
+          "助手留下一颗松动的纽扣，随后打开了展柜。",
+          "一颗纽扣松了，负责布置展柜的助手便让外套敞着。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。lead somebody to do something 表示促使某人做某事。preparing the case 修饰 assistant，leave 的宾语是 coat，open 说明外套保持的状态。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在 the men to whom the railway issued uniforms 中，哪个改写保留了发放者、物品和领取者的关系？",
+        "options": [
+          "The men issued uniforms to the railway.",
+          "The railway issued uniforms to the men.",
+          "The railway issued the men to other departments.",
+          "The men returned their uniforms to the railway."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。issue something to somebody 表示把某物发给某人。关系代词 whom 指 the men，把 to whom 放回句末即可看出领取者是谁。",
+        "difficulty": 1
+      },
+      {
+        "stem": "女儿回忆母亲在没有黑线时会用绿线。That others might have done the same was a possibility the curator could hardly ignore. 哪项译法最稳妥？",
+        "options": [
+          "馆员几乎没有考虑其他人也用绿线的可能。",
+          "其他人显然都用过绿线，馆员无法否认。",
+          "馆员很难忽视一种可能性，别人或许也这样做过。",
+          "馆员认为别人不大可能这样做，便没有理会。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。That 引出整个主语从句，might have done 在这里表示对过去的推测。hardly 修饰 ignore，形成“很难忽视”的意思。A 把馆员的态度译反了。",
+        "difficulty": 2
+      },
+      {
+        "stem": "新说明牌引述了女儿的回忆。如何理解 Even then, the new text stopped short of saying who had sewn the stitches. 中的 Even then？",
+        "options": [
+          "强调说明牌在收到收据之前已经写好",
+          "表示新说明牌马上就会公布缝衣人的姓名",
+          "表示故事到此为止，读者不必再查证",
+          "强调即便有了收据，新说明仍未断定针脚出自谁手"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。then 承接有人提供收据的情节，even 突出让步。stop short of saying 表示没有进一步断言，文中也未承诺日后一定公布姓名。",
+        "difficulty": 2
+      },
+      {
+        "stem": "在 It gave the daughter’s account and invited readers to compare it with the receipt. 中，前一句谈的是新说明牌的文字。两个 it 依次指什么？",
+        "options": [
+          "说明牌上的新文字、女儿的叙述",
+          "女儿的叙述、说明牌上的新文字",
+          "收据、女儿的叙述",
+          "说明牌上的新文字、收据"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。句首 It 承接 the new text，说明新文字引述了什么。compare 后的 it 回指刚提到的 account，读者需要把这段叙述与收据比对。",
+        "difficulty": 2
+      },
+      {
+        "stem": "把下句译成中文，注意叙述视角和语气。\n\nHad the coat been displayed as the donor intended, with its buttons fastened and its collar turned up, the neat row of green stitches would have been hidden from view.",
+        "solution": "先还原 if 引导的过去假设，再把 with 短语拆成两个并列状态，最后交代这个假设会产生的结果。\n\n可译为“当初要是按捐赠者的意思，把这件外套的扣子扣好、衣领竖起再展出，那一排整齐的绿色针脚就会被遮住，谁也看不到了。”",
+        "explain": "四项各 1 分。① 表明是对过去情形的假设。② 按捐赠者的意愿展出。③ 扣好扣子并竖起衣领。④ 整齐的一排绿色针脚本会被遮住。若用“当时就是这样展出的”，会和后来看到针脚的情节冲突。",
+        "difficulty": 3
+      },
+      {
+        "stem": "把下句译成中文，注意叙述视角和语气。\n\nWhat looked to most visitors like a minor detail was, to the woman at the glass, the beginning of a story about her mother.",
+        "solution": "把两个视角分别标在 most visitors 和 the woman at the glass 旁。主语从句说前者如何看待这处细节，was 后面的部分把读者带到后者的回忆中。\n\n可译为“在大多数参观者看来，这不过是个小细节。可对站在展柜玻璃前的那位女士来说，这个细节却引出了一段关于她母亲的故事。”",
+        "explain": "四项各 1 分。① 大多数参观者的看法。② 他们觉得细节不起眼。③ 展柜前这位女士另有感受。④ 这个细节引出了关于她母亲的故事。her 指这位女士，不能写成捐赠者的母亲。",
+        "difficulty": 2
+      },
+      {
+        "stem": "把下句译成中文，注意叙述视角和语气。\n\nFor years, the museum had kept records of the men to whom the railway issued uniforms, but of the women who repaired them it had kept almost no record.",
+        "solution": "先还原 the railway issued uniforms to the men，再把 but 后提前的 of the women ... 放回 record 之后。repaired them 中的 them 代指 uniforms。\n\n可译为“多年来，哪些男子从铁路部门领过制服，博物馆一直都有记录。至于缝补这些制服的女性，馆里却几乎没有留下记录。”",
+        "explain": "四项各 1 分。① 多年来博物馆一直保存记录。② 记录涉及从铁路部门领取制服的男子。③ 另一组人是缝补这些制服的女性。④ 关于她们的记录几乎没有。almost 要给少量记录留下余地。",
+        "difficulty": 3
+      },
+      {
+        "stem": "把下句译成中文，注意叙述视角和语气。\n\nIt was not until a second visitor brought in a receipt bearing both the porter's name and the address of the first visitor's childhood home that the museum changed the label.",
+        "solution": "先抽出 the museum changed the label，再找促成时间转折的事件。bearing 修饰收据，both ... and ... 并列收据上的两条信息。\n\n可译为“直到第二位参观者带来一张收据，博物馆才更改了展品说明牌。收据上既有那位搬运工的姓名，也有第一位参观者儿时的家庭住址。”",
+        "explain": "四项各 1 分。① 第二位参观者带来收据。② 收据载有搬运工的姓名。③ 还有第一位参观者儿时的家庭住址。④ 博物馆直到这时才改说明牌。要区分送来收据的人和收据上的住址所关联的人。",
+        "difficulty": 3
+      },
+      {
+        "stem": "把下句译成中文，注意叙述视角和语气。\n\nThe point of printing the daughter's words beside a photograph of the receipt was less to settle the question of who held the needle than to show how such a question might be pursued.",
+        "solution": "先把 printing ... beside ... 译成一个动作。再找出两个并列目的，settle 是给出答案，show how ... might be pursued 是展示可能的探究方法，重心在后者。\n\n可译为“把女儿的话印在收据照片旁边，与其说是为了断定当初是谁动针缝补的，不如说是为了展示人们可以怎样追查这类问题。”",
+        "explain": "四项各 1 分。① 女儿的讲述和收据照片并排呈现。② 第一个目的是确定缝补者的身份。③ 第二个目的是展示可能的探究途径。④ 第二个目的更重要。若译成两个同等目的，便漏掉了 less ... than ... 的轻重之分。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

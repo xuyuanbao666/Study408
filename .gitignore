@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.vite/
+*.log
+*.local
+.env*
+src/catalog.generated.json
+public/data/
+playwright-report/
+test-results/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,228 @@
+[
+{
+  "id":"e17a",
+  "subject":"en",
+  "track":["1","2"],
+  "group":"写作",
+  "title":"活动通知与变更通知",
+  "intro":"把活动安排写成读者能照着做的通知，分清报名截止与活动时间，学会交代临时变更。",
+  "tags":["通知格式","活动安排","报名截止","地点变更","写作自评"],
+  "minutes":26,
+  "sections":[
+    {
+      "title":"动笔前，替读者问三个问题",
+      "body":"读到一张英文公告，学生通常先判断自己能不能参加，再看时间地点，最后才决定要做什么准备。拿到题目，先圈出对象、活动、行动三个要素。比如读书社请大一学生参加换书会，要求报名并带书到场。对象是大一学生，报名和带书是两项独立的行动，写了其中一项还不够。\n\n面向多人张贴的通知可以用 Notice 作标题，正文直接说事，末尾署发布单位。题目给了发布日期就照写。若指定标题、署名或版式，先遵守题面要求。"
+    },
+    {
+      "title":"把两条时间线分开",
+      "body":"先列活动时间和场地，再列报名截止时间和渠道。活动从下午三点持续到五点，可写 from 3 to 5 p.m.。报名最晚到十月十五日下午六点，可写 by 6 p.m. on October 15。把后者放在提交动作旁边，读者就能看出它限制的是报名。\n\n逐条检查动词的宾语。只写 Please register.，读者仍不知道在哪里登记。若要求邮件报名，就写清把哪些资料发到哪个地址。题目没要求收集的信息也不用自行添加。"
+    },
+    {
+      "title":"例题 · 读书社换书会",
+      "body":"假设今天是十月八日。读书社面向大一学生举办换书会，十月十八日十五至十七时在学生活动中心二〇四室举行。每人带一本读过的小说和一张匿名推荐卡。限三十人，最迟于十月十五日十八时将姓名和书名发至 swap@example.org，次日邮件确认。写一则约一百词的通知。\n\n先用一句话合并对象、活动、时间和地点。第二句写准备事项，另起一段处理报名。注意匿名只适用于推荐卡，报名仍需提供姓名。"
+    },
+    {
+      "title":"原创示例 · 两段写清现场和报名",
+      "body":"Notice\nOctober 8\n\nThe Reading Club invites all first-year students to a book swap in Room 204 of the Student Center from 3 to 5 p.m. on October 18. Bring a novel you have read and a short note explaining why you would recommend it. Please leave your name off the note so that readers can guess who recommended the book.\n\nTo reserve a place, email your name and the title of your novel to swap@example.org by 6 p.m. on October 15. We have room for 30 participants and will confirm places by email on October 16.\n\nReading Club"
+    },
+    {
+      "title":"易错点 · 改地点和改日期用不同的词",
+      "body":"若活动只从二〇四室移到三〇一室，写 The book swap has been moved from Room 204 to Room 301. 再补一句 The date and time remain the same. 用 from 引出原地点，用 to 引出新地点，顺序写反就会把人带错地方。\n\npostpone 表示推迟，不能单独用它表达换教室。若活动推迟到十月二十日，可写 The book swap has been postponed until October 20. 若已报名者无须重新登记，也应明确告知。"
+    },
+    {
+      "title":"自评 · 遮住题目再读一遍",
+      "body":"只看自己写的通知，试着填出一名读者的日程。谁能去？几号、几点到哪里？带什么？最迟何时、用什么方式、提交什么？由谁发布？每答不出一项，先回题面核实，再补上缺失的信息。\n\n最后把所有数字和专名逐个对回原题。若篇幅过长，先删泛泛的赞美或重复的邀请，保留限制条件、截止时间和联系方式。"
+    }
+  ],
+  "cards":[
+    {"front":"写活动通知前，先从读者角度问哪三个问题？","back":"我能参加吗？活动何时、在哪里举行？报名和到场各要做什么？"},
+    {"front":"怎样表达“十月十五日下午六点前，含六点整”？","back":"by 6 p.m. on October 15。by 表示不晚于该时刻。"},
+    {"front":"如何写“将你的姓名和书名发到指定邮箱”？","back":"Email your name and the book title to swap@example.org. 注意资料放在 email 后，收件地址由 to 引出。"},
+    {"front":"如何写“活动从甲室改到乙室，日期和时间不变”？","back":"The event has been moved from Room A to Room B. The date and time remain the same."},
+    {"front":"通知中的标题、署名和正文各承担什么功能？","back":"标题表明文种或主题，署名标明发布者，正文交代参加条件、安排与行动要求。具体格式以题面为准。"}
+  ],
+  "questions":[
+    {
+      "stem":"图书馆要在公告栏张贴通知，邀请本校所有研究生参加数据库培训。哪句开头准确说明了对象和活动？",
+      "options":["The library invites all students to a workshop on databases.","The library invites all graduate students at our university to a workshop on databases.","The library invites first-year graduate students to a workshop on databases.","The library invites all graduate students at our university to a library tour."],
+      "answer":[1],
+      "explain":"B 同时限定本校研究生并点明数据库培训。A 扩大到所有学生，C 缩小到研一学生，D 把培训换成了参观。",
+      "difficulty":1
+    },
+    {
+      "stem":"报名系统接受截至五月九日中午十二点整的申请，十二点整提交仍有效。选出最准确的填法。Please submit your application ____ noon on May 9.",
+      "options":["after","before","at","by"],
+      "answer":[3],
+      "explain":"D 的 by 表示不晚于指定时刻。before 严格说来排除了该时刻，at 只指正午这一刻，after 则把先后关系颠倒了。",
+      "difficulty":1
+    },
+    {
+      "stem":"志愿者报名截止日为六月二日，培训在六月六日上午九至十一点举行。哪句时间安排符合题意？",
+      "options":["Register by June 2. Training runs from 9 to 11 a.m. on June 6.","Register on June 6. Training runs from 9 to 11 a.m. on June 2.","Register by June 2. Training starts at 11 a.m. on June 6.","Register by June 6. Training runs from 9 to 11 a.m. that day."],
+      "answer":[0],
+      "explain":"A 将截止日期紧跟在 Register 后，又用 from 与 to 写出培训时段。B 交换了日期，C 把结束时间当成开始时间，D 将报名期限推迟到了培训当天。",
+      "difficulty":1
+    },
+    {
+      "stem":"社团要求报名者把姓名和可值班的时段一起发至 help@example.org。哪条指令能让读者准确照办？",
+      "options":["Email your name to help@example.org and choose a shift when you arrive.","Email your preferred shift to help@example.org and sign in at the desk.","Email your name and the times you are available to help@example.org.","Email your name and the times you are available to the club president."],
+      "answer":[2],
+      "explain":"C 交代了两项信息和指定收件地址。A、B 都把一项报名信息留到现场，D 未写出题目给定的邮箱。",
+      "difficulty":2
+    },
+    {
+      "stem":"讲座从北楼十二室改到南楼二十室，开讲时间仍为下午两点。哪句变更通知准确？",
+      "options":["The talk has been moved from Room 12 in the North Building to Room 20 in the South Building. It still starts at 2 p.m.","The talk has been moved from Room 20 in the South Building to Room 12 in the North Building. It still starts at 2 p.m.","The talk in Room 12 of the North Building has been postponed until 2 p.m.","The talk will start in Room 12 in the North Building at 2 p.m. and continue in Room 20 in the South Building."],
+      "answer":[0],
+      "explain":"A 的 from 和 to 分别引出原地点和新地点，still 标出时间不变。B 的方向相反，C 表示推迟，D 让读者以为活动中途才要换场。",
+      "difficulty":2
+    },
+    {
+      "stem":"活动换场地后，原报名继续有效，未报名者仍可登记。哪句结尾最符合安排？",
+      "options":["Everyone must register again for the new venue.","Registration has closed, but previous bookings remain valid.","Only new participants need to register again.","Existing bookings remain valid, and new participants can still register."],
+      "answer":[3],
+      "explain":"D 的两部分分别回应已报名者和新参加者。A 要求所有人重报，B 关闭了新报名，C 用 again 暗示新参加者以前已经登记过。",
+      "difficulty":2
+    },
+    {
+      "stem":"讲座允许旁听，但只有提前登记者能领取讲义。哪句最准确地保留了这两项条件？",
+      "options":["Only those who register in advance may attend the talk and receive a handout.","Anyone may attend the talk and receive a handout without registering.","Anyone may attend the talk, but only those who register in advance will receive a handout.","Anyone may attend the talk, but only those who register after it will receive a handout."],
+      "answer":[2],
+      "explain":"C 用 but 将入场资格和领取资格分开，only 只限制拿讲义的人。A 把限制扩大到了入场，B 取消了限制，D 把提前登记换成了事后登记。",
+      "difficulty":3
+    },
+    {
+      "stem":"一则通知已完整交代活动内容，现需压缩字数。题目要求保留名额上限、确认方式和自带物品。以下四句中最应删去哪一句？",
+      "options":["The workshop is limited to 24 students.","It will surely be a truly wonderful experience for everyone.","We will confirm your place by email.","Please bring a pencil and a ruler."],
+      "answer":[1],
+      "explain":"B 是笼统评价，删后不影响读者决策。A 给出人数上限，C 说明如何获知报名结果，D 是到场前的准备要求，均有明确用途。",
+      "difficulty":1
+    },
+    {
+      "stem":"修改通知正文。原稿为 The interview has been put off. Please come to Hall A on May 12. 实际安排为面试日期五月十二日和上午十点的开始时间均不变，地点从 A 厅改到 B 厅，原预约仍有效。用两至三句英文重写，不必写标题和署名。",
+      "solution":"The interview has been moved from Hall A to Hall B. It will still begin at 10 a.m. on May 12. All existing appointments remain valid.\n\n自评共 4 分。准确写出原地点和新地点得 1 分，明确日期不变得 1 分，写对开始时间得 1 分，说明原预约有效得 1 分。",
+      "explain":"先删去表示延期的 put off，再把 Hall A 放到 from 后，Hall B 放到 to 后。也可用 will take place in Hall B instead of Hall A。自评分仅供练习，措辞不同但意思完整即可。",
+      "difficulty":2
+    },
+    {
+      "stem":"独立写作。以 Campus Garden Club 名义写一则约 100 词的英文通知，招募 20 名本校学生参加四月二十日上午九至十一点的校园种植活动，集合地点为图书馆东门。参与者要自带手套，社团提供工具。报名者须在四月十七日下午五点前将姓名和院系发至 garden@example.org，社团将于四月十八日邮件确认。使用 Notice 作标题，无须写发布日期。",
+      "solution":"Notice\n\nThe Campus Garden Club is looking for 20 students from our university to help plant flowers on April 20. We will meet at the east entrance to the library at 9 a.m. and finish at 11 a.m. Please bring your own gloves. The club will provide all the tools you need for planting.\n\nTo sign up, email your name and department to garden@example.org by 5 p.m. on April 17. We will email you on April 18 to confirm whether you have a place. If you have any questions about the activity, please write to the same address.\n\nCampus Garden Club\n\n自评共 10 分。标题与署名 1 分，对象、人数与任务 2 分，日期、时段与集合点 2 分，手套与工具分工 1 分，报名资料、邮箱与截止时刻 2 分，确认方式与日期 1 分，语言清楚连贯 1 分。",
+      "explain":"把四月十七日、十八日、二十日分别对回报名、确认和种植。再核查 east entrance、your own gloves、the club will provide 三处，防止写错方位或颠倒分工。分值用于自评。",
+      "difficulty":3
+    }
+  ]
+},
+{
+  "id":"e17b",
+  "subject":"en",
+  "track":["1","2"],
+  "group":"写作",
+  "title":"道歉信中的责任与补救",
+  "intro":"学会为具体失误致歉，简短说明原因和实际影响，提出能兑现的补救办法并请对方确认。",
+  "tags":["道歉信","原因与影响","补救措施","礼貌协商","写作自评"],
+  "minutes":27,
+  "sections":[
+    {
+      "title":"先确定自己欠对方什么",
+      "body":"审题时把原来的约定、发生的偏差、对方受到的影响各写成一句中文。例如，答应周一中午前看完同学的幻灯片，却到周二才反馈，同学只好在没收到意见的情况下排练。写清这三件事，补救方向就比较明确了。\n\n用称呼拉近合适的距离。给熟悉的同学可写 Dear Maya,，给题目中称为 Professor Chen 的老师可写 Dear Professor Chen,。末尾用合适的结束语和题目指定的姓名。"
+    },
+    {
+      "title":"开头点明失误，原因说到够用为止",
+      "body":"为已经发生的失误致歉，可用 I apologize for missing the deadline. 其中 for 是介词，后接名词或动名词。也可直接写 I am sorry I missed the deadline. 这里接的是完整从句。两种写法选一种就够了。\n\n说明自己记错日期后，补一句本应如何做，例如 I should have checked your message. 这能体现责任。若对方已经独自排练，写明这一影响比反复堆叠 very 和 deeply 更能传达歉意。"
+    },
+    {
+      "title":"例题 · 迟交幻灯片修改意见",
+      "body":"你是李明，昨天中午本应把幻灯片修改意见发给同学 Maya，却因记错日期误了约定，导致她没能带着你的建议排练。你已审阅完毕，随信附上意见和一张改进的图表，想约她今天下午四点视频讨论。写一封约一百词的英文道歉信。\n\n先区分已完成和待商量的事。附件现在就能查看，用 have attached。四点只是你的提议，用 if 引出选择，结尾请她确认。"
+    },
+    {
+      "title":"原创示例 · 把附件和邀约分开写",
+      "body":"Dear Maya,\n\nI am sorry I missed yesterday’s noon deadline for reviewing your slides. I marked the wrong date on my calendar and should have checked it against your message. That left you to rehearse without my feedback.\n\nI have attached my comments and a revised chart for slide six. The labels were hard to read, so I made them larger. If it would help, I can join a video call at 4 p.m. today to go over the changes with you. Please let me know whether that time works for you.\n\nBest wishes,\nLi Ming"
+    },
+    {
+      "title":"易错点 · 道歉、遗憾与请对方改期",
+      "body":"I am sorry to hear that you missed the meeting. 通常表示得知对方错过会议后感到遗憾。若缺席的是自己，应写 I am sorry I missed the meeting. 留意两个句子里 missed 的主语。\n\n原约定已经被自己打乱，再写 You must meet me tomorrow. 就把补救成本推给了对方。可以先给出自己能做到的方案，再问 Would tomorrow morning work for you? 若对方不方便，允许对方另提时间。"
+    },
+    {
+      "title":"自评 · 让收信人知道下一步",
+      "body":"盖住题干读信，找出四处能直接回答问题的原句。你为哪件事道歉？这给我造成了什么影响？你已经做了什么或准备何时完成？现在需要我确认什么？如果题目只要求告知补救结果，最后一问可换成“我从哪里能拿到结果”。\n\n最后核对时间顺序。过去的失误、随信提供的材料、尚待确认的安排要能区分。别把未完成的工作写成已经完成，也别凭空承诺对方一定接受。若超出目标篇幅，先压缩事情的经过，留下最能解释失误的那一句，再检查补救的时间和方式是否仍然清楚。"
+    }
+  ],
+  "cards":[
+    {"front":"如何用 apologize 向某人为某事致歉？","back":"apologize to someone for something 或 for doing something。例如 I apologize to you for missing our meeting."},
+    {"front":"怎样用一句话承认自己本应核对日期？","back":"I should have checked the date. 这里的 should have done 表示过去本应做却没有做。"},
+    {"front":"同学因你迟交反馈而独自排练，如何具体说明影响？","back":"You had to rehearse alone without my feedback. 用具体后果说明你理解对方的处境。"},
+    {"front":"怎样区分“已随信附上”和“稍后发送”？","back":"I have attached my notes. 表示笔记已附上。I will send my notes by noon. 表示将最迟在中午发送。"},
+    {"front":"提出改约时间后，如何给对方保留选择？","back":"Would Friday afternoon work for you? If not, please suggest another time. 先询问，再允许对方另提时间。"}
+  ],
+  "questions":[
+    {
+      "stem":"你错过了与导师约好的线上会议。以下哪句准确表达了你对自己缺席的歉意？",
+      "options":["I am sorry to hear that you missed our online meeting.","I regret that our online meeting was canceled.","I am sorry I missed our scheduled online meeting.","I was surprised that you could not join our online meeting."],
+      "answer":[2],
+      "explain":"C 明确由 I 承担缺席责任。A、D 都写成了对方缺席，B 表示会议被取消，改变了事实。",
+      "difficulty":1
+    },
+    {
+      "stem":"选择语法正确的补全方式。I owe you an apology for ____ your book without asking.",
+      "options":["borrowing","borrow","to borrow","borrowed"],
+      "answer":[0],
+      "explain":"A 正确。for 是介词，后面的动词要用动名词形式。without asking 也体现了同样的结构。",
+      "difficulty":1
+    },
+    {
+      "stem":"老师已在邮件中写明截止日期，你自己看错了。哪句最能在说明原因的同时承担责任？",
+      "options":["You could have sent another reminder about the deadline.","The deadline was never mentioned in your email.","Everyone in the class found the date confusing.","I misread the date in your email and should have checked it again."],
+      "answer":[3],
+      "explain":"D 说明了误读日期这一原因，并承认自己应当复核。A 把责任推向老师，B 与已知事实冲突，C 擅自代全班作判断。",
+      "difficulty":1
+    },
+    {
+      "stem":"你忘记把采访提纲发给队友，导致她不得不临时自己拟问题。哪句最具体地说明了这一影响？",
+      "options":["I know this may have caused some inconvenience.","You had to prepare the interview questions yourself at short notice.","I had to prepare the interview questions myself at short notice.","You had to cancel the interview and arrange a new one."],
+      "answer":[1],
+      "explain":"B 中的 yourself 和 at short notice 分别对应独自完成和时间仓促。A 没有点出具体后果，C 写错了受影响的人，D 增加了并未发生的取消和改约。",
+      "difficulty":2
+    },
+    {
+      "stem":"你已经把修订稿附在本封邮件里，录音将在今晚八点前另发。哪句能准确区分两项进度？",
+      "options":["I will send the revised draft and the recording by 8 p.m. tonight.","I have attached the revised draft and the recording to this email.","I have attached the revised draft and will send the recording by 8 p.m. tonight.","I have attached the recording and will send the revised draft by 8 p.m. tonight."],
+      "answer":[2],
+      "explain":"C 用 have attached 说明修订稿已随信发出，用 will send 标明录音尚待发送。A、B 将两项进度混为一谈，D 则颠倒了材料。",
+      "difficulty":2
+    },
+    {
+      "stem":"原约定因你临时有事而取消。你周五下午三点有空，但尚不清楚对方是否方便。选出既提出具体时间又允许对方另选时间的结尾。",
+      "options":["Would 3 p.m. on Friday work for you? If not, please suggest another time.","Our new meeting is at 3 p.m. on Friday. Please be on time.","Please let me know when you are free in the next few weeks.","I have booked Friday at 3 p.m. for us, as we agreed."],
+      "answer":[0],
+      "explain":"A 给出具体可行的时间并留出调整空间。B 把提议写成安排，C 没有给出自己的时间，D 虚构了双方已达成的约定。",
+      "difficulty":2
+    },
+    {
+      "stem":"你借用同学的录音笔时弄坏了开关。对方明天要采访，你有一支可正常使用的备用录音笔，维修时间尚不确定。哪项补救既能应对眼前需要，又没有作出无依据的承诺？",
+      "options":["I promise the repair shop will fix your recorder before tomorrow morning.","I can ask about the repair after your interview tomorrow.","I can lend you my spare recorder after the interview and pay for repairs.","I can bring you my spare recorder tonight and contact the repair shop about yours."],
+      "answer":[3],
+      "explain":"D 把备用设备送达时间放在采访之前，且只承诺自己能控制的联系维修店这一动作。A 保证了未知的维修结果，B、C 都没解决明天采访时缺设备的问题。",
+      "difficulty":3
+    },
+    {
+      "stem":"为一封道歉信排列正文。① Would that time suit you? ② I am sorry I missed our practice session this morning. ③ I can come to the studio at 2 p.m. tomorrow to make up for it. ④ I set my alarm for the wrong hour, so you had to practice alone. 哪种顺序让原因、补救和指代最清楚？",
+      "options":["②③④①","②④③①","①③②④","④①②③"],
+      "answer":[1],
+      "explain":"B 先说明缺席，再解释原因和影响，随后提出补练时间，最后用 that time 回指明天下午两点。A 让解释插到了提议和确认之间，C、D 在提出时间前就询问该时间是否合适。",
+      "difficulty":2
+    },
+    {
+      "stem":"修改道歉信正文。原稿为 Sorry about the report. You should have reminded me. I will send it soon. 实际情况是你自己记错日期，耽误了搭档合并文件。你能在今天下午三点前发出报告。用三至四句英文写清失误、原因、影响和补救。",
+      "solution":"I am sorry I missed the deadline for sending you my report. I wrote down the wrong date. This delayed your work on combining the files. I will email you the report by 3 p.m. today.\n\n自评共 4 分。点明迟交并致歉 1 分，承担记错日期的责任 1 分，说明合并文件受阻 1 分，写清发送方式与最晚时间 1 分。",
+      "explain":"把笼统的 about the report 换成具体失误，删去要求对方提醒的指责，再用 by 3 p.m. today 取代 soon。只要意思准确，原因和影响也可以合并在同一句中。分值用于自评。",
+      "difficulty":2
+    },
+    {
+      "stem":"独立写作。你是李明，答应昨晚把借来的相机还给同学 Alex，却忘了带去，导致对方没能拍摄今天早晨的校园活动。写一封约 100 词的英文道歉信。说明原因和影响，提出今天中午把相机送到图书馆正门，或按对方方便的时间地点送还。你还可以帮忙向活动组织者询问是否有照片可分享。请对方确认归还安排，署名 Li Ming。",
+      "solution":"Dear Alex,\n\nI am sorry I failed to return your camera last night as promised. I left it on my desk when I went out to meet you. I know you missed the chance to photograph this morning’s campus event because of my mistake.\n\nI can bring the camera to the main entrance of the library at noon today. Would that work for you? If not, please tell me when and where I can bring it to you. I can also ask the organizers whether they have any photos of the event they could share with you.\n\nBest wishes,\nLi Ming\n\n自评共 10 分。称呼、结束语和署名 1 分，点明原约定与失误并致歉 2 分，原因和影响 2 分，首次归还方案的时间地点 2 分，允许另约并请求确认 1 分，提出代询照片 1 分，语言清楚且语气得体 1 分。",
+      "explain":"先补救迟还相机，再回应错失拍摄机会这一后果。组织者是否有可分享的照片尚不确定，因此示例写 ask ... whether，没有直接保证能拿到照片。分值仅供练习自评。",
+      "difficulty":3
+    }
+  ]
+}
+]

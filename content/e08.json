@@ -1,0 +1,519 @@
+[
+  {
+    "id": "e08a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "人工鱼礁能让更多鱼存活吗",
+    "intro": "从一张水下照片追到多海湾对照，练习识别作者的隐含前提，分清局部聚集与存活改善。",
+    "tags": [
+      "海洋生态",
+      "隐含前提",
+      "反事实推理",
+      "作者态度"
+    ],
+    "minutes": 28,
+    "passage": "Few things make a better advertisement for an artificial reef than a photograph of fish crowding around its concrete arches. The difficulty comes when the same photograph is offered as an account of what the reef has added to the sea. A fish can enter the picture simply by leaving a ledge beyond its frame.\n\nImagine a town that has paid for a row of such arches in a sheltered bay. A year later, divers count twice as many young fish at the site as they did before construction. At a natural ledge nearby, numbers have fallen. It is tempting to subtract the loss at the ledge from the gain at the arches and put the balance down to the project. That calculation assumes, among other things, that the two sites between them cover the territory through which the fish move.\n\nEven a perfect map of their travels would leave a question open. Suppose every new arrival at the arches came from the ledge. Some of those fish might find shelter at the arches on a night when they would otherwise have been eaten. What begins as a change of address could eventually make a difference to the number of fish that reach adulthood.\n\nAs it plans a second round of construction, how might the town spend its next research grant? I would put a good part of it into bays where the council plans to build nothing. By following young fish into adulthood across several similar bays, starting well before construction in any of them, researchers could see how survival changed where arches were installed and how it changed elsewhere. A season unusually rich in food, for instance, might improve survival throughout the region.\n\nSuch comparisons have their limits. If the council reserves the arches for bays where water quality is already improving, the project may get credit for a trend that predates it. The modest photograph still deserves a place in the town hall. Its caption, though, would serve the public better if it named the place where the fish were counted and left the question of how many owed their lives to the arches for another day.",
+    "glossary": [
+      {
+        "word": "artificial reef",
+        "meaning": "n. 人工鱼礁"
+      },
+      {
+        "word": "concrete arch",
+        "meaning": "n. 混凝土拱架"
+      },
+      {
+        "word": "ledge",
+        "meaning": "n. 岩脊，突出的岩石平台"
+      },
+      {
+        "word": "sheltered bay",
+        "meaning": "n. 避风海湾"
+      },
+      {
+        "word": "put A down to B",
+        "meaning": "把 A 归因于 B"
+      },
+      {
+        "word": "territory",
+        "meaning": "n. 活动范围，领地"
+      },
+      {
+        "word": "otherwise",
+        "meaning": "adv. 在另一种情况下，否则"
+      },
+      {
+        "word": "adulthood",
+        "meaning": "n. 成年期"
+      },
+      {
+        "word": "research grant",
+        "meaning": "n. 科研经费"
+      },
+      {
+        "word": "reserve A for B",
+        "meaning": "把 A 留给 B"
+      },
+      {
+        "word": "predate",
+        "meaning": "v. 早于，先于"
+      },
+      {
+        "word": "caption",
+        "meaning": "n. 图片说明，图注"
+      },
+      {
+        "word": "owe one’s life to",
+        "meaning": "因……而保住性命"
+      }
+    ],
+    "sections": [
+      {
+        "title": "初读任务 · 给照片写一句图注",
+        "body": "先不查词，读完这则假想案例，给镇政府的照片写一句图注。再看自己用了哪个动词。若写了“新增”“挽救”，就圈出文中能支持它的证据。第一遍只标每段的研究对象，分清照片里的鱼、在海湾内活动的鱼和最终活到成年的鱼。建议先做前五题，再回来看下面的精读。"
+      },
+      {
+        "title": "第一、二段 · 数量增减能相抵吗",
+        "body": "首段把同一张照片放到两个场合。做广告，拱架周围聚满鱼，画面很有说服力。评估工程贡献，镜头外的岩脊就成了问题。依据句是 A fish can enter the picture simply by leaving a ledge beyond its frame. 一条鱼只要离开画框外的岩脊，就能游进镜头。\n\n第二段的 the balance 指两处数量增减相抵后的净差额。举例来说，拱架处从 30 条增至 60 条，岩脊处从 50 条减至 40 条，两处合计从 80 条变成 100 条，净增 20 条。若另有 20 条从观察范围外游入，账面增量就有了另一种解释。among other things 提示活动范围只是计算所需的条件之一。"
+      },
+      {
+        "title": "第三段 · 读出 otherwise 省去的条件",
+        "body": "依据句是 Some of those fish might find shelter at the arches on a night when they would otherwise have been eaten. 先提取主干 Some of those fish might find shelter，再把 when 引导的部分接回 night。otherwise 代入“要是当晚没有这种庇护”。整句可译为，其中一些鱼或许会在拱架下躲过一夜，若无这处庇护，它们当晚本会被吃掉。\n\n这样就能理解 change of address 的用意。即使追踪证明所有新来的鱼都来自岩脊，工程仍有可能通过提供庇护，影响幼鱼活到成年的数量。"
+      },
+      {
+        "title": "第四、五段 · 例题与推理步骤",
+        "body": "例题，为什么研究经费要花到没有施工计划的海湾？先找研究指标。第四段的 how survival changed 把问题落在存活情况的变化上。再找可比对象。施工前就开始跟踪相似海湾的幼鱼，施工后比较两类海湾。最后用食物充足的季节检验答案。若各湾存活情况都好转，工程湾的变化可能有一部分来自整个地区的共同条件。\n\n第五段把目光移回选址。若优先挑选水质本就在变好的海湾，研究者仍可能把已有趋势的功劳记给工程。"
+      },
+      {
+        "title": "易错辨析 · 作者认可到哪一步",
+        "body": "留意末段的 still 和 though。作者愿意在镇政厅保留照片，同时要求图注交代计数地点，暂缓回答有多少鱼因工程才活下来。做态度题时，要把“照片能记录什么”和“工程究竟有多大作用”分开。选项若从证据有限直接推出工程无效，就跨过了结尾保留的问题。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "an account of what the reef has added to the sea 怎么理解？",
+        "back": "对人工鱼礁给海洋带来了多少增量的说明。what 引导的从句作 of 的宾语。"
+      },
+      {
+        "front": "put the balance down to the project 在文中指什么？",
+        "back": "把两处计数增减相抵后的净变化归因于工程。put A down to B 表示把 A 归因于 B。"
+      },
+      {
+        "front": "they would otherwise have been eaten 暗含什么条件？",
+        "back": "如果没有得到那处庇护，它们当时本会被吃掉。would have been eaten 表示对过去另一种可能结果的推想。"
+      },
+      {
+        "front": "a change of address 在鱼礁文章里比喻什么？",
+        "back": "鱼从原来的岩脊迁到拱架附近。迁移本身不提供数量增加的直接证据，却可能改变以后的存活机会。"
+      },
+      {
+        "front": "为什么要追踪相似的未施工海湾？",
+        "back": "用它们的同期变化判断地区性条件可能带来的影响，再看施工湾是否有额外改善。"
+      },
+      {
+        "front": "a trend that predates it 中 it 指什么？",
+        "back": "it 指 the project，整个短语指工程启动之前已经出现的趋势。文中是海湾水质逐步好转。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The first paragraph suggests that a photograph of a crowded reef can be misleading when it is used to show",
+        "options": [
+          "where fish gather around the arches.",
+          "how much the reef has increased the fish population.",
+          "what the concrete structures look like.",
+          "why a picture of the reef appeals to advertisers."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。依据句在第一段，“A fish can enter the picture simply by leaving a ledge beyond its frame.” 镜头里的鱼可能从画面外游来。照片能记录聚集地点和拱架外观，A、C 都没有触及数量增加的解释。D 把广告的吸引力当成了作者质疑的对象。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which possibility most directly challenges the calculation proposed in paragraph 2?",
+        "options": [
+          "The arches and the ledge initially held different numbers of fish.",
+          "The town spent less on the arches than it had planned.",
+          "The divers used the same counting method at both sites.",
+          "Fish from a third site moved into the area being counted."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第二段末句点明计算的前提，“the two sites between them cover the territory through which the fish move”。若鱼来自第三处，两地合计数就会受到外来迁入的影响。A 中两地起点不同，仍可各自计算增减。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In paragraph 3, the author supposes that every arrival came from the ledge in order to show that",
+        "options": [
+          "a move alone may have consequences for survival.",
+          "fish tend to abandon natural shelters permanently.",
+          "mapping the routes taken by fish is impossible.",
+          "a fall in numbers at the ledge implies a rise in deaths."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第三段先假定新来的鱼全部来自岩脊，再说“Some of those fish might find shelter at the arches”。迁移可能改变此后被捕食的风险。C 误解了 Even a perfect map，作者暂且承认追踪可以做到十分精确。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What is the point of the reference to a season rich in food in paragraph 4?",
+        "options": [
+          "To explain how to select a site for the first reef.",
+          "To suggest a cheaper way of feeding young fish.",
+          "To illustrate a change that could benefit fish in several bays at once.",
+          "To identify the cause of the decline at the natural ledge."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第四段依据句是“A season unusually rich in food, for instance, might improve survival throughout the region.” 例子说明无工程的海湾也可能受益。D 把假设的地区性利好当成了某处计数下降的已知原因。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which title best captures the argument of the passage?",
+        "options": [
+          "How to Photograph Fish Beneath Concrete Arches",
+          "From a Crowded Reef to a Claim About Survival",
+          "Why Towns Should Replace Natural Ledges",
+          "A Case for Limiting Research to a Single Bay"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。首段提出“what the reef has added to the sea”，结尾暂缓判断“how many owed their lives to the arches”。文章从聚集现象追问存活贡献。A 只取开头的照片，C 没有依据，D 与多海湾比较的建议相反。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In paragraph 2, to “put the balance down to the project” means to",
+        "options": [
+          "deduct building costs from the research grant.",
+          "keep the two sites equal in size.",
+          "attribute the net change in fish numbers to the project.",
+          "record the money still owed to the builders."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。前一句谈两处鱼的数量变化，紧接着出现“subtract the loss at the ledge from the gain at the arches”。因此 balance 是相抵后的净变化，put X down to Y 表示把 X 归因于 Y。A、D 把数量语境误读成了财务语境。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which feature of the council's selection process would most concern the author?",
+        "options": [
+          "It favors bays with an existing trend toward cleaner water.",
+          "It requires surveys to begin before construction.",
+          "It leaves some similar bays without arches.",
+          "It funds the tracking of fish until adulthood."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第五段的“water quality is already improving”与“a trend that predates it”说明水质改善早于工程。若只为这种海湾施工，后续改善就可能被误算成工程效果。B、C、D 都是第四段所建议的研究安排。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Suppose the share of young fish reaching adulthood rose from 40% to 50% in bays with new arches and from 35% to 45% in similar bays without them. Which reading best follows paragraph 4?",
+        "options": [
+          "The arches account for the full ten-point rise in the first group.",
+          "The five-point final difference measures the effect of construction.",
+          "The lower starting figure makes a comparison of changes impossible.",
+          "Both groups gained ten percentage points, so the figures show no extra gain in the first group."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。依据是第四段的“how survival changed where arches were installed and how it changed elsewhere”。按百分点计算，50 减 40 与 45 减 35 都得 10。B 的 5 个百分点差距在施工前就有了。这组数字未显示额外增幅，仍不足以断言工程在任何条件下都无效。",
+        "difficulty": 3
+      },
+      {
+        "stem": "The author's proposed caption in the last paragraph reflects a preference for",
+        "options": [
+          "reporting the observation while leaving its wider implications open.",
+          "keeping the location secret until the project has been evaluated.",
+          "removing photographs from public discussions of the reef.",
+          "crediting the arches with the survival of all fish in the picture."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。末句建议图注“named the place where the fish were counted”并把存活贡献问题留待以后。B 要求隐去地点，C 忽略了照片仍值得保留，D 则把所有拍到的鱼都算作获救的鱼。",
+        "difficulty": 2
+      },
+      {
+        "stem": "用中文回答。假如追踪证实拱架旁的幼鱼全部来自邻近岩脊，能否据此断定工程对幼鱼存活没有帮助？结合第三至第五段，写出理由、一种检验办法和该办法的一项局限。",
+        "solution": "不能。追踪解决了鱼从哪里来的问题。部分幼鱼移到拱架后可能借此躲过捕食，从而活到成年。可在施工前就开始追踪若干相似海湾的幼鱼，比较施工湾与未施工湾在施工前后存活率的变化。若工程集中在水质早已好转的海湾，原有改善趋势仍可能影响比较。",
+        "explain": "共 5 分。明确不能据此断定得 1 分，说明庇护可能改变存活得 1 分，写出从施工前开始追踪得 1 分，比较两类海湾存活率的变化得 1 分，指出选址与原有水质趋势可能混淆得 1 分。关键依据分别是第三段的“might find shelter”、第四段的“starting well before construction”和末段的“a trend that predates it”。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e08b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "购物返款与行为预测",
+    "intro": "跟随一位买水壶的顾客，分析拖延、预期与实际回款之间的关系，练习让步题和类比题。",
+    "tags": [
+      "经济行为",
+      "让步转折",
+      "例证作用",
+      "类比推理",
+      "数字推断"
+    ],
+    "minutes": 27,
+    "passage": "When a shop advertises a kettle for forty pounds with a ten-pound rebate, what price should a customer use to compare it with a rival kettle? Thirty pounds looks like an easy answer. Yet the shop charges forty at the till. To collect the difference, the buyer must send in a photograph of the receipt and the serial number on the base of the kettle within a fortnight.\n\nConsider a shopper who fully intends to do so. Tonight the kettle is full of boiling water. Tomorrow it is in use again, and on Saturday the receipt is in the pocket of a coat at the cleaner's. Each postponement costs very little while another day remains. What the shopper failed to allow for at the till was how often another day would look more convenient than the present one.\n\nA merchant might reasonably object that some customers put a low value on ten pounds and knowingly let the offer lapse. Their failure to apply would tell us little about their ability to anticipate their own behavior. The more revealing evidence would be a gap between what buyers with money at stake expect to collect and what they actually collect.\n\nSuppose buyers could sell their right to the rebate at the checkout. A clerk offers each of them eight pounds in cash for it. Those who turn down the cash have given up something real to keep their claim. If, over many purchases, these buyers recover an average of only five pounds per claim, their confidence begins to look expensive.\n\nEven here a word of caution is in order. Someone might take genuine pleasure in pursuing a bargain, much as a gardener enjoys growing beans that cost less at the market. A useful follow-up would be to ask buyers, once the deadline had passed, whether they wished they had taken the cash. An unclaimed rebate acquires a rather different meaning when the buyer says she would gladly make the same choice again.",
+    "glossary": [
+      {
+        "word": "kettle",
+        "meaning": "n. 水壶"
+      },
+      {
+        "word": "rebate",
+        "meaning": "n. 购物后可申领的部分返款"
+      },
+      {
+        "word": "at the till",
+        "meaning": "在收银台结账时"
+      },
+      {
+        "word": "receipt",
+        "meaning": "n. 购物小票，收据"
+      },
+      {
+        "word": "serial number",
+        "meaning": "n. 序列号"
+      },
+      {
+        "word": "fortnight",
+        "meaning": "n. 两周，十四天"
+      },
+      {
+        "word": "postponement",
+        "meaning": "n. 推迟，延期"
+      },
+      {
+        "word": "allow for",
+        "meaning": "考虑到，把……计入"
+      },
+      {
+        "word": "lapse",
+        "meaning": "v. 到期失效"
+      },
+      {
+        "word": "anticipate",
+        "meaning": "v. 预料，预见"
+      },
+      {
+        "word": "at stake",
+        "meaning": "面临得失，有风险"
+      },
+      {
+        "word": "claim",
+        "meaning": "n. 申领权，申领请求"
+      },
+      {
+        "word": "turn down",
+        "meaning": "拒绝"
+      },
+      {
+        "word": "in order",
+        "meaning": "合适的，恰当的"
+      },
+      {
+        "word": "pursue a bargain",
+        "meaning": "争取优惠，设法买到便宜货"
+      }
+    ],
+    "sections": [
+      {
+        "title": "初读任务 · 分清三笔钱",
+        "body": "这是一则假想购物案例。第一遍读完，在纸上按时间列出结账时付的钱、申领成功能拿回的钱，以及转让申领权能立即拿到的钱。再圈出第四段平均数前的主语，看看它指哪一群人。建议先做前五题，精读时再核对每一步推断。做态度题时尤其要注意作者用了哪些词表示推测，哪些条件在文中只是设想。"
+      },
+      {
+        "title": "第一、二段 · 结账时漏算了什么",
+        "body": "第一段中，at the till 把付款时点钉在收银台。顾客先付 40 英镑，在两周内按要求提交材料并拿到返款，净支出才降到 30 英镑。第二段把申领拆成一个个日常决定。水壶里装着开水，第二天又要用，周六小票还在送洗的外套里。每次都有理由再等一天。\n\n依据句是 What the shopper failed to allow for at the till was how often another day would look more convenient than the present one. 先找 was。前面整个 what 从句作主语，后面的 how often 从句说明漏算的内容。顾客结账时没有料到，自己会如此频繁地觉得改天再办更方便。"
+      },
+      {
+        "title": "第三段 · 让步之后找证据",
+        "body": "读到 A merchant might reasonably object 时，先写出商家的解释。有些人觉得 10 英镑不值得费事，明知会过期也不申领。假如他们结账时就预计自己不会申领，最终没拿到钱恰好符合预期。\n\n接着看 The more revealing evidence。作者想比较买家以为自己能拿回多少和实际拿回多少。with money at stake 修饰 buyers，说明他们做选择会牵涉实际金钱得失。"
+      },
+      {
+        "title": "第四段 · 例题与计算",
+        "body": "例题，拒绝转让的人平均少拿了多少钱？先把选择写成两条路径。立即转让，每份申领权换 8 英镑。保留权利，这群人每份平均收回 5 英镑。两条路径相差 8 减 5，即 3 英镑。若只看水壶的净支出，两条路径分别是 32 英镑和平均 35 英镑。\n\n容易误选 5 英镑，因为有人拿最高返款 10 英镑作参照。题目问的是放弃眼前现金的代价，参照应取当时可以确定拿到的 8 英镑。"
+      },
+      {
+        "title": "第五段 · 易错辨析与类比",
+        "body": "依据句是 Someone might take genuine pleasure in pursuing a bargain, much as a gardener enjoys growing beans that cost less at the market. 市场上的豆子更便宜，园丁仍然享受亲手种豆的过程。对应到购物，享受争取优惠的过程也可能影响选择。\n\n结尾的追问针对事后是否后悔。愿意重选同一路径，会削弱“少拿钱就一定选错了”的判断。它仍不能告诉我们，买家当初对返款金额的预测究竟有多准。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "a kettle for forty pounds with a ten-pound rebate 何时才净花 30 英镑？",
+        "back": "先付 40 英镑，再成功申领 10 英镑返款后，净支出才是 30 英镑。"
+      },
+      {
+        "front": "allow for 在计划或预测语境中是什么意思？",
+        "back": "把某个因素考虑在内。文中漏算的是自己会多频繁地觉得改日处理更方便。"
+      },
+      {
+        "front": "knowingly let the offer lapse 表达怎样的选择？",
+        "back": "明知优惠将过期也不去申领。若当初就预计自己会放弃，最终未申领便符合预期。"
+      },
+      {
+        "front": "with money at stake 在文中修饰谁，有什么用？",
+        "back": "修饰 buyers。顾客要在即时现金和保留申领权之间取舍，决定涉及实际金钱得失。"
+      },
+      {
+        "front": "a word of caution is in order 通常预告什么？",
+        "back": "有必要提醒读者谨慎。下文会补充限制条件或另一种解释。"
+      },
+      {
+        "front": "much as a gardener enjoys growing beans 中 much as 如何翻译？",
+        "back": "在这里表示“正如……一样”，引出类比。作者借园丁的乐趣说明争取优惠的过程也可能带来满足。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What makes thirty pounds an uncertain figure for the shopper in paragraph 1?",
+        "options": [
+          "The rival shop may change its price without notice.",
+          "The price of the kettle depends on its serial number.",
+          "The buyer must take further action to recover ten pounds.",
+          "The seller may demand a fee for processing the receipt."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第一段指出“the shop charges forty at the till”，接着用“To collect the difference”引出两周内提交材料的要求。能否按要求申领影响最终净支出。D 提到的手续费在文中没有出现。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The details about the boiling water and the coat in paragraph 2 illustrate how",
+        "options": [
+          "small obstacles can repeatedly make a later date seem preferable.",
+          "buyers can learn to organize their receipts more efficiently.",
+          "buyers may deliberately choose products with difficult rebate terms.",
+          "the inconvenience of shopping makes a rival kettle more attractive."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第二段的“how often another day would look more convenient than the present one”概括了这些细节的作用。每一次小麻烦都使改日再办显得合理。B 把举例目的改成了传授收纳技巧。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author give the merchant a voice in paragraph 3?",
+        "options": [
+          "To show how shopkeepers calculate the cost of rebates.",
+          "To explain why merchants prefer photographs to paper receipts.",
+          "To argue that buyers generally place too high a value on cash.",
+          "To acknowledge that a buyer may foresee and accept the loss of a rebate."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第三段商家提出有些顾客“knowingly let the offer lapse”。如果本来就觉得不值得去领，没申领可能完全符合预期。C 把 low value 的方向读反，且把部分顾客扩大为一般顾客。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why would declining the clerk's cash offer be informative in the proposed exercise?",
+        "options": [
+          "It guarantees that the buyer will submit a claim on time.",
+          "It shows a willingness to give up an immediate payment to keep the claim.",
+          "It allows the researcher to measure exactly how much cash the buyer expects to recover.",
+          "It ensures that each buyer faces the same practical obstacles at home."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第四段说“Those who turn down the cash have given up something real to keep their claim.” 买家放弃了可以立即拿到的 8 英镑。C 中 exactly 过强，单次取舍无法精确测出预期金额，选择还可能包含过程中的乐趣。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which statement best expresses the main argument of the passage?",
+        "options": [
+          "Customers can secure the lowest net price by selling every rebate claim.",
+          "Expired offers show that shops have made the claims process too complicated.",
+          "To judge buyers' foresight, we need evidence about their choices and what they value.",
+          "Enjoyment explains why most people prefer rebates to cash discounts."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第三段提出比较“what buyers with money at stake expect to collect and what they actually collect”，末段又引入过程带来的乐趣。全文追问怎样判断顾客是否高估了自己。D 把一种可能动机扩大成多数人的偏好。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In the phrase “failed to allow for” in paragraph 2, “allow for” is closest in meaning to",
+        "options": [
+          "give permission for.",
+          "make an exception for.",
+          "set a deadline for.",
+          "take into account."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第二段以“What the shopper failed to allow for at the till was how often another day would look more convenient than the present one.”解释顾客预先漏算了什么。allow for 在此表示考虑到、把某因素计入。A 是把 allow 单独作“允许”来理解。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Suppose the buyers in paragraph 4 retained exactly 100 claims and collected an average of exactly five pounds per claim. Each successful claim paid ten pounds and the rest paid nothing. How many claims paid out?",
+        "options": [
+          "50",
+          "20",
+          "80",
+          "100"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第四段的依据是“an average of only five pounds per claim”。100 份保留的申领权共收回 500 英镑，每份成功申领可收回 10 英镑，故有 50 份成功。C 把收银台提出的 8 英镑转让价混进了实际返款计算。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In the comparison in paragraph 5, what corresponds to the gardener's pleasure in growing beans?",
+        "options": [
+          "The convenience of receiving cash at the checkout.",
+          "The satisfaction of trying to secure a bargain.",
+          "The relief of finding the missing receipt.",
+          "The certainty of paying less than a rival shop charges."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第五段由“take genuine pleasure in pursuing a bargain”引出种豆的类比。种植和争取优惠都可能让参与过程本身产生价值。D 只谈货币收益，还把它说成确定结果。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which finding would most strengthen the view that buyers who declined the cash had overestimated their chances of collecting the rebate?",
+        "options": [
+          "Most of them had bought a kettle from the shop before.",
+          "Many of them used the kettle on the day of purchase.",
+          "Most of them said they would enjoy pursuing a bargain even if they received nothing.",
+          "They predicted an average success rate of 90% at checkout, but only half of their claims paid out."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第三段把预期和实际结果之间的差距视为更有说服力的证据。同一群人事前预计平均成功率为 90%，事后只有一半成功，直接支持群体层面高估的解释。C 补充的是过程价值，无法据此判断成功率预测的高低。",
+        "difficulty": 3
+      },
+      {
+        "stem": "用中文回答。第四段中，保留申领权的人平均每份收回 5 英镑，为什么作者还要在过期后问他们是否希望当初收下现金？请算出平均现金差额，再结合末段的类比说明追问的作用和局限。",
+        "solution": "立即转让每份可得 8 英镑，保留后平均只收回 5 英镑，平均少拿 3 英镑。园丁可能享受种豆，即使买豆更便宜。同理，买家也可能享受争取折扣的过程。追问有助于了解买家事后是否后悔，判断少拿钱是否也意味着他们觉得选择不值得。但事后仍愿重选，无法单独证明当初对成功概率或返款金额的估计准确。",
+        "explain": "共 5 分。以现金报价为参照算出 3 英镑得 1 分，解释种豆的乐趣得 1 分，联系买家追求优惠的过程价值得 1 分，说明事后追问能了解是否后悔得 1 分，区分事后评价与事前预测得 1 分。依据是第四段“eight pounds in cash”和末段“whether they wished they had taken the cash”。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

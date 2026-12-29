@@ -1,0 +1,512 @@
+[
+  {
+    "id": "e09a",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "阅读理解",
+    "title": "工作时间与排班选择权",
+    "intro": "对照两家店的排班变化，学会区分工时总量和时间安排，找出一项观察能支持的结论。",
+    "tags": [
+      "细节对照",
+      "指代判断",
+      "因果推断",
+      "观点态度",
+      "工作时间"
+    ],
+    "minutes": 26,
+    "passage": "On paper, Leila and Ben gained exactly the same thing when the repair shop where they worked changed its timetable. In return for staying an extra hour each day from Monday to Thursday, both could leave four hours early on Friday. Ben began taking his father fishing. Leila, who usually picked up her daughter from school, had to pay a neighbor to do so on four afternoons a week.\n\nAsk the owner whether the change was a success and you might hear that the number of repairs completed each week held steady. Ask Leila and you would probably hear about the cost of those four trips. Both answers are useful. The trouble begins when one is allowed to stand in for the other.\n\nConsider a different arrangement. At a small printing firm, the manager used to ask staff to work late at short notice whenever a large order came in. The extra hours were paid, but a worker who signed up for a Tuesday evening course could never be sure of getting there. Now, a month in advance, employees choose evenings when they are willing to stay late if needed. Two people cover each evening. Everyone else is free to make plans.\n\nThe firm still pays for roughly the same number of extra hours. Yet attendance at evening classes has improved among its employees. It would be tempting to credit the new schedule alone. A nearby college, however, began offering more evening courses at about the same time. Without knowing what happened to other local workers whose schedules stayed the same, we should be careful about drawing that conclusion.\n\nThere is a simple way to start a conversation about working time. After asking someone how many hours they worked last week, try two more questions. When did they find out what those hours would be? How much say did they have in the matter? For someone trying to keep a promise, the answers to those last two questions may matter as much as the number of hours on a payslip.",
+    "glossary": [
+      {
+        "word": "on paper",
+        "meaning": "按纸面条件看，理论上"
+      },
+      {
+        "word": "in return for",
+        "meaning": "作为……的交换条件"
+      },
+      {
+        "word": "pick up",
+        "meaning": "接人，接走"
+      },
+      {
+        "word": "hold steady",
+        "meaning": "保持稳定"
+      },
+      {
+        "word": "stand in for",
+        "meaning": "代替，暂时代替"
+      },
+      {
+        "word": "at short notice",
+        "meaning": "提前很短时间才通知，临时通知"
+      },
+      {
+        "word": "sign up for",
+        "meaning": "报名参加"
+      },
+      {
+        "word": "in advance",
+        "meaning": "预先，提前"
+      },
+      {
+        "word": "cover",
+        "meaning": "v. 负责某一时段的工作，值班"
+      },
+      {
+        "word": "attendance",
+        "meaning": "n. 出席，上课出勤情况"
+      },
+      {
+        "word": "credit",
+        "meaning": "v. 把功劳归给，认为某事促成了好结果"
+      },
+      {
+        "word": "have a say",
+        "meaning": "有发言权，能参与决定"
+      },
+      {
+        "word": "payslip",
+        "meaning": "n. 工资单"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先按人物记账",
+        "body": "读第一段时，先圈出 On paper，预判后面会出现实际体验的差别。修理店的安排可以直接算一遍。周一到周四，每天多上一小时，合计多四小时。周五提前四小时下班，一周总工时的变化为零。两人得到的是同一段连续的空闲时间。\n\n再把姓名和动作配对。Ben 可以带父亲去钓鱼，莱拉却要付钱请邻居接孩子。留意 do so 回指接孩子这一动作。把“周五提前走”改写成“每周少工作四小时”，就漏算了前四天。"
+      },
+      {
+        "title": "把省略的成分补回来",
+        "body": "第二段连续两次用 Ask 开头。Ask the owner ... and you might hear ... 可以译成“如果你去问店主……你可能会听说……”。第二次 Ask Leila 后省去了相同的问题。两人都在评价同一项安排。\n\n店主用每周完成的维修量衡量成效，莱拉关心接送支出。把 one 和 the other 分别理解为店主和莱拉的回答，就能读出作者担心的是用一种回答代替另一种。两条信息完全可以同时成立。"
+      },
+      {
+        "title": "比较两次排班调整",
+        "body": "第三段换到印刷公司，先看 used to 和 Now 把时间分成两截。过去有大订单就临时通知加班。现在员工提前一个月挑选自己方便待命的晚上，每晚安排两人。if needed 限定了真正加班的条件。被排到某晚，只说明那晚可能需要留下。\n\n第四段开头把加班总量补上。公司支付的加班时数大致相同，变化在于员工能提前知道哪些晚上可以自由安排。别把这家公司的制度套到前面的修理店。"
+      },
+      {
+        "title": "例题 · 出勤改善能证明什么",
+        "body": "假设选项声称“新排班独自促成了出勤改善”。先定位 attendance，再向后看两句。It would be tempting to ... 提出了一个诱人的解释，however 随即引出同期新增的晚间课程。课程选择变多也可能让上课更方便。\n\n要检验这个解释，可以找同样有机会选这些课、排班却维持原样的当地员工，比较两组调整前后的出勤变化。若两组改善幅度相近，单凭印刷公司的变化就很难把功劳全归给排班。若印刷公司改善更多，排班发挥作用的说法会得到支持，仍需考虑两组的其他差异。"
+      },
+      {
+        "title": "易错点 · 留住结尾的语气",
+        "body": "末段先问总工时，再问提前多久知情、能参与多少决定。say 在这里作名词，指发言权。may 表示可能，as much as 表示同等程度。作者只说对想守约的人，后两问可能和工时总数一样重要。读到“对所有人都更重要”“可以取消工时统计”这类选项，要逐一核对对象和比较级。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "In return for staying an extra hour 中，哪一部分是付出的条件？",
+        "back": "for 后的 staying an extra hour 表示付出的代价。主句说明换来的好处。"
+      },
+      {
+        "front": "Ask someone ... and you might hear ... 怎样译得自然？",
+        "back": "如果你问某人……你可能会听到……。祈使句在这里相当于条件。"
+      },
+      {
+        "front": "A stands in for B 中，谁代替谁？",
+        "back": "A 代替 B。先确认主语，再看 for 后面被替代的对象。"
+      },
+      {
+        "front": "at short notice 与 a month in advance 区别在哪里？",
+        "back": "前者表示临时才通知，后者表示提前一个月。两者都谈准备时间。"
+      },
+      {
+        "front": "It would be tempting to credit X alone. 后接 however，阅读时应留意什么？",
+        "back": "把好结果全归给 X 很诱人。下文往往给出其他解释，限制这一归因。"
+      },
+      {
+        "front": "How much say did they have in the matter? 怎么理解？",
+        "back": "这件事他们能做多少主？say 作不可数名词，表示参与决定的权利。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What changed for both Leila and Ben under the repair shop’s new timetable?",
+        "options": [
+          "They gained four hours of free time over the week.",
+          "They worked longer on four days to finish earlier on Friday.",
+          "They could choose which afternoon to take off.",
+          "They received extra pay for working longer on Thursdays."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第 1 段的 staying an extra hour each day from Monday to Thursday 与 leave four hours early on Friday 要合起来看。前四天共增加四小时，正好抵掉周五减少的时间。A 把周五的收益当成全周的净收益，C、D 都缺少依据。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What does “do so” in the first paragraph refer to?",
+        "options": [
+          "Take Ben’s father fishing.",
+          "Stay at the repair shop for another hour.",
+          "Pay for a trip to the school.",
+          "Collect Leila’s daughter from school."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第 1 段中 who usually picked up her daughter from school 交代莱拉原先做的事。pay a neighbor to do so 表示付钱让邻居接手这件事。C 混淆了付款人和受托人，付钱的是莱拉。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author put the owner’s possible answer next to Leila’s?",
+        "options": [
+          "To show that a change can be judged by different measures.",
+          "To explain why repairs took longer under the new timetable.",
+          "To suggest that the owner underestimated the demand for repairs.",
+          "To establish how much the shop should pay for child care."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第 2 段用 Both answers are useful. 承认两种评价的价值。店主看维修量，莱拉看家庭支出。B 把维修件数稳定误读成维修耗时增加，D 则引入了文中没有讨论的补贴标准。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The phrase “stand in for” in Paragraph 2 is closest in meaning to _____.",
+        "options": [
+          "cast doubt on",
+          "draw attention to",
+          "take the place of",
+          "provide support for"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第 2 段说 The trouble begins when one is allowed to stand in for the other. 既然两种回答各有价值，问题就出在只取一种来代替另一种。D 表示为另一种回答提供支持，解释不了 trouble。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What made it difficult for a printing firm employee to attend a Tuesday evening course in the past?",
+        "options": [
+          "The college often changed its class times.",
+          "The firm offered no pay for extra hours.",
+          "The employee had to cover every Tuesday evening.",
+          "A large order could bring a last-minute request to work late."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第 3 段中的 at short notice whenever a large order came in 说明临时加班打乱了安排。C 把不确定的要求说成固定值班，B 与 The extra hours were paid 直接冲突。",
+        "difficulty": 1
+      },
+      {
+        "stem": "An employee is one of the two people covering next Wednesday evening under the new system. What can we infer?",
+        "options": [
+          "The employee must work extra hours that evening.",
+          "The employee has agreed to stay late that evening if necessary.",
+          "The employee will have the following evening off.",
+          "The employee can change the time of a large order."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第 3 段说明 employees choose evenings when they are willing to stay late if needed。员工事先同意必要时留下。A 忽视了 if needed，C 则把当晚的安排延伸到了第二天。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why does the author mention the nearby college in Paragraph 4?",
+        "options": [
+          "To show how the printing firm selected its training provider.",
+          "To identify another possible reason for better attendance.",
+          "To explain why the firm began paying for overtime.",
+          "To argue that the college should offer fewer evening courses."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第 4 段的 A nearby college, however, began offering more evening courses at about the same time. 说明课程供给也变了，可能影响出勤。A 凭空补出了培训合作关系，C 忽略了旧制度下加班已有报酬。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which information would best help assess the effect of the printing firm’s new schedule on class attendance?",
+        "options": [
+          "Changes in attendance among similar local workers whose schedules were unchanged.",
+          "The cost of printing course materials before and after the change.",
+          "The number of courses offered in a distant city last year.",
+          "The number of employees who preferred working on Mondays to working on Fridays."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第 4 段末句点出 other local workers whose schedules stayed the same。这组人同样可能受当地增开课程影响，排班却没有变化。比较两组出勤的前后变化，才有助于判断排班的作用。C 所在地区不同，B、D 都没有观察出勤。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which question best captures the author’s main concern throughout the passage?",
+        "options": [
+          "How can firms reduce the amount they spend on overtime?",
+          "Should employers give every worker Friday afternoon off?",
+          "How much can workers plan and influence the timing of their work?",
+          "Should evening classes be held closer to places of work?"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第 5 段连问 When did they find out what those hours would be? 和 How much say did they have in the matter? 分别对应可预期性和参与决定的程度。B 只抓住第一家店的具体安排，无法涵盖印刷公司一例。",
+        "difficulty": 2
+      },
+      {
+        "stem": "用中文说明，为什么“每周工时相同”不足以判断一项排班是否合适？分别引用修理店和印刷公司的一个细节，再写出作者建议追问的两个问题。",
+        "solution": "修理店把周五的四小时移到前四天。Ben 可以带父亲钓鱼，莱拉却要另付接孩子的费用。同一安排给不同家庭带来的后果不同。印刷公司的加班时数大致不变，员工如今可以提前一个月选择待命的晚上，方便安排其他时间。还应追问员工提前多久知道自己的工作时段，以及本人能在多大程度上参与决定。",
+        "explain": "共 4 分。依据第 1 段说明提前下班与家庭安排的关系，得 1 分。依据第 3 至 4 段说明加班量大致相同而排班可提前确定，得 1 分。第 5 段的 When did they find out 和 How much say 各对应 1 分。若把出勤改善全部归功于排班，忽略了同期增开课程这一因素。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e09b",
+    "subject": "en",
+    "track": [
+      "2"
+    ],
+    "group": "阅读理解",
+    "title": "慢旅行与行程留白",
+    "intro": "跟着一位游客重看河岸仓库，从前后照应、让步和结尾的反差中读出作者对慢旅行的理解。",
+    "tags": [
+      "叙事散文",
+      "细节复现",
+      "语义推断",
+      "作者态度",
+      "主旨概括"
+    ],
+    "minutes": 25,
+    "passage": "On my first morning in Bellwick I passed the town clock three times before noon. I was following a leaflet called A Slow Walk through Bellwick. It took me down quiet streets and kept me well away from traffic. It also listed fourteen things to notice. By the time I reached the river, I could remember the numbers printed beside the sights more clearly than the sights themselves.\n\nThat afternoon I missed the little ferry to the other bank. A woman on the landing was sketching the same warehouse over and over. When I asked why, she pointed to the windows. Every few minutes a boat would appear in the glass before it came into view around the bend. For the next half hour I had the pleasure of seeing each boat twice.\n\nBack home I discovered that the morning walk had taken me past that very warehouse. In fact, it was number nine. The leaflet even mentioned its handsome windows. I had given them just enough attention to establish that I was standing in the right place.\n\nOne response to an experience like mine is to throw away the guidebook. I would keep it. It was the leaflet, after all, that had led me to the river. And a traveler with only an hour between trains may need very good directions to spend even ten minutes by the water. What deserves a second look is the idea that a route is a series of obligations.\n\nA friend who designs walks now leaves a space on each map. On her latest map she marked two possible stops between the station and the market and put a blank line under them. “What would you go back for?” she wrote beside it. “People sometimes write down a sound,” she told me. “Try putting that on a map.”\n\nI suspect that a passenger on an express train who spends twenty minutes watching a storm move across a field may be traveling more slowly, in the sense I have in mind, than I was that first morning on foot.",
+    "glossary": [
+      {
+        "word": "leaflet",
+        "meaning": "n. 小册子，宣传折页"
+      },
+      {
+        "word": "sight",
+        "meaning": "n. 景点，值得一看的事物"
+      },
+      {
+        "word": "the other bank",
+        "meaning": "河对岸"
+      },
+      {
+        "word": "landing",
+        "meaning": "n. 码头，登岸处"
+      },
+      {
+        "word": "sketch",
+        "meaning": "v. 画速写，画草图"
+      },
+      {
+        "word": "warehouse",
+        "meaning": "n. 仓库"
+      },
+      {
+        "word": "come into view",
+        "meaning": "进入视野，映入眼帘"
+      },
+      {
+        "word": "bend",
+        "meaning": "n. 弯道，此处指河湾"
+      },
+      {
+        "word": "that very",
+        "meaning": "恰好就是那个，正是那个"
+      },
+      {
+        "word": "establish",
+        "meaning": "v. 查明，确认"
+      },
+      {
+        "word": "deserve a second look",
+        "meaning": "值得重新审视"
+      },
+      {
+        "word": "obligation",
+        "meaning": "n. 义务，必须做的事"
+      },
+      {
+        "word": "in the sense I have in mind",
+        "meaning": "按我心中所指的那层含义"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先还原两次看窗的经过",
+        "body": "这篇文章按作者发现事情的顺序讲述。第一段是上午按折页游览，第二段是下午错过渡船，第三段写回家后的发现。读到 had taken me past 时，把时间拨回当天上午。过去完成时说明经过仓库发生在回家发现真相之前。\n\n现在按事件顺序复述一遍。上午作者看过九号景点的窗户，只为确认位置。下午在码头，一位画速写的女士让作者注意到窗户里有船的倒影。回家后，作者才意识到这两次看到的是同一座仓库。"
+      },
+      {
+        "title": "例题 · 为什么一条船能看见两次",
+        "body": "先找原句中的 before。它前面写 a boat would appear in the glass，船先出现在玻璃里。后面写 it came into view around the bend，船绕过河湾后，人才直接看见它。把两个场景连起来，就能推出先看倒影、后看实船。\n\n这里的 would 写过去反复发生的情景，可以译成“每隔几分钟，就会有一条船……”。如果选项说作者坐了两趟渡船，先查动作的主语。原文写的是看船，作者当时还在码头。"
+      },
+      {
+        "title": "分清作者提到和赞成的观点",
+        "body": "第四段的 One response 提出一种可能的反应，接着作者用 I would keep it. 亮明态度。后面的 after all 引出理由。靠着折页，作者才走到了河边。转车只有一小时的旅客，更可能需要清楚的路线指引。\n\n接着看 What deserves a second look。整个 what 从句作主语，is 后面的 the idea 是要重新审视的观念。that 从句说明它的具体内容，即把一条游览路线当成一连串必须完成的任务。"
+      },
+      {
+        "title": "地图上的空行有什么用",
+        "body": "第五段出现了另一种地图。先圈 possible，两个停靠点都可以选。再看空行旁的提问“你愿意为什么再回来一趟？”这个问题把决定权留给读者。有人填的是一种声音，这种个人记忆很难用地图上预先标好的地点概括。\n\n联系第一段的十四项清单，作者早上记得最清楚的是编号。朋友提供的空行则让游客自己挑出值得记住的体验。两处细节共同解释了作者为什么愿意保留指南。"
+      },
+      {
+        "title": "易错点 · 结尾的比较对象",
+        "body": "末句先暂时略去 who 引导的定语从句和两处逗号之间的插入语，抓住 a passenger ... may be traveling more slowly ... than I was。再补回乘客看风暴的二十分钟，就知道慢指的是肯花时间观察。比较的另一方是第一天上午步行打卡的作者。may 保留了可能性，不能据此断言坐火车的人一定观察得更仔细。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "the numbers ... more clearly than the sights themselves 比较的是什么？",
+        "back": "比较记忆的清晰程度。比起景点本身，作者对编号记得更清楚。"
+      },
+      {
+        "front": "Every few minutes a boat would appear ... 中的 would 表示什么？",
+        "back": "过去反复发生的情形。可译为“每隔几分钟就会有一条船出现”。"
+      },
+      {
+        "front": "that very warehouse 中的 very 作何解释？",
+        "back": "very 在名词前强调身份完全相同，整组词意为“恰恰就是那座仓库”。"
+      },
+      {
+        "front": "just enough attention to establish ... 中的 establish 怎么译？",
+        "back": "确认。作者只看了几眼，刚够确认自己到了指定位置。"
+      },
+      {
+        "front": "What deserves a second look is the idea that ... 的主语是什么？",
+        "back": "What deserves a second look 是主语从句，意为“值得重新审视的事”。that 从句说明观念的内容。"
+      },
+      {
+        "front": "in the sense I have in mind 在比较句中有什么作用？",
+        "back": "限定关键词的含义。本文把“慢”理解为愿意花时间观察，读比较句时应按这一含义判断。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What does the author recall most clearly about the sights by the end of the morning walk?",
+        "options": [
+          "Their distance from the town clock.",
+          "The traffic on the streets around them.",
+          "The numbers beside them in the leaflet.",
+          "The sounds heard on the way to them."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第 1 段的 I could remember the numbers printed beside the sights more clearly than the sights themselves 明确比较了编号与景点本身。A 利用了开头的钟，但作者只交代经过它的次数。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why was the author able to see each boat twice while waiting at the landing?",
+        "options": [
+          "The windows reflected each boat before it came around the bend.",
+          "Each boat crossed the river and returned within half an hour.",
+          "The woman drew a picture of each boat as it went past.",
+          "The author watched the boats from both banks of the river."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第 2 段的 a boat would appear in the glass before it came into view around the bend 交代了先看见玻璃里的倒影、再直接看见船的顺序。C 把女士反复画的仓库换成了船。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What did the author discover after returning home?",
+        "options": [
+          "The leaflet had given the wrong number for the warehouse.",
+          "The woman at the landing had helped produce the leaflet.",
+          "The warehouse windows had been left out of the leaflet.",
+          "The morning route had already taken the author past the warehouse."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第 3 段的 the morning walk had taken me past that very warehouse 说明作者上午就途经同一座仓库。C 与 The leaflet even mentioned its handsome windows. 恰好相反。",
+        "difficulty": 1
+      },
+      {
+        "stem": "According to Paragraph 3, the author’s main reason for looking at the windows that morning was to _____.",
+        "options": [
+          "decide whether to sketch the building",
+          "check that the location matched the guide",
+          "find out when the next ferry would arrive",
+          "compare the windows with those across the river"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第 3 段的 just enough attention to establish that I was standing in the right place 表明作者只想确认位置。A 把下午那位女士的活动移到了作者身上。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is the purpose of mentioning a traveler with only an hour between trains?",
+        "options": [
+          "To suggest that short trips are more rewarding than long ones.",
+          "To illustrate how good directions can make time for a personal experience.",
+          "To explain why the author missed the afternoon ferry.",
+          "To show why the railway station should be moved closer to the river."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第 4 段说旅客 may need very good directions to spend even ten minutes by the water。时间有限时，清楚的指引能让旅客腾出时间去水边。这是对 I would keep it. 的补充论证。A 强加了长短旅途的优劣比较。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which practice would the author most likely question, according to Paragraph 4?",
+        "options": [
+          "Choosing a walk that avoids busy streets.",
+          "Carrying a guidebook to an unfamiliar town.",
+          "Using a map to find a riverside path.",
+          "Treating every stop on a suggested route as a duty."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第 4 段末句是 What deserves a second look is the idea that a route is a series of obligations. 这里的 obligations 指被当作任务的景点。B 和 C 都是借助指南找路，作者明确肯定了这种用途。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What does the blank line on the friend’s map invite travelers to do?",
+        "options": [
+          "Record something they personally find worth returning for.",
+          "Estimate the time needed to walk between the stops.",
+          "Rank the two suggested stops in order of importance.",
+          "Report mistakes in the directions to the market."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第 5 段问 What would you go back for? 有人甚至写下一种声音，说明答案可以超出地图已有的景点。C 把开放提问缩成了给两个停靠点排序。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In the last paragraph, what makes the train passenger a potentially “slower” traveler than the author on foot?",
+        "options": [
+          "The passenger has chosen a longer route across the country.",
+          "The passenger can see the field from several different angles.",
+          "The passenger gives sustained attention to a changing scene.",
+          "The passenger is waiting for a storm to pass before getting off."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第 6 段的 spends twenty minutes watching a storm move across a field 突出了持续观察。in the sense I have in mind 提醒读者按作者赋予“慢”的含义来理解。D 无中生有地增加了等风暴过去再下车的计划。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which title best expresses the central idea of the passage?",
+        "options": [
+          "Slow Travel Begins with What We Notice",
+          "Why Walking Beats Taking the Train",
+          "Bellwick’s Forgotten Buildings and Their History",
+          "How to Fit Fourteen Sights into One Morning"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第 1 段记住编号，第 2 至 3 段重新看见窗户里的船，第 6 段又用 watching a storm move across a field 说明快车上的乘客也能专注观察。A 能把三处连在一起。B 按交通方式分高下，D 把开头暴露的问题当成了作者要教的方法。",
+        "difficulty": 2
+      },
+      {
+        "stem": "用中文解释，作者为何愿意保留旅行指南，却欣赏朋友在地图上留一行空白的做法？分别结合河边经历和地图上的提问作答。",
+        "solution": "指南把作者带到了河边，清楚的指引也能帮助时间有限的人腾出时间观察。若只顾按编号确认位置，游客可能像作者上午那样错过窗户里有趣的倒影。朋友问游客愿意为什么再来一趟，让他们自己记下值得回味的体验，哪怕只是一种声音。指南可以帮人找到地方，游客仍能自己决定在哪里停留、留意什么。",
+        "explain": "共 4 分。第 4 段 led me to the river 对应指南的帮助，第 3 段 standing in the right place 对应按清单打卡的局限，第 5 段 What would you go back for? 对应个人选择，各 1 分。说明路线指引和自主观察可以并存，再得 1 分。",
+        "difficulty": 3
+      }
+    ]
+  }
+]
