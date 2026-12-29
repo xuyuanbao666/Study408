@@ -23,6 +23,7 @@ import {
   daysBetween,
   dateShort,
   groupNames,
+  includes,
   meta,
   names,
   numerals,
@@ -214,7 +215,14 @@ export function Home() {
     time = todo.filter((t) => !t.done).reduce((v, t) => v + t.minutes, 0)
   const next = todo.find((t) => !t.done && t.type !== 'custom')
   const diff = s.prefs.target ? daysBetween(today, s.prefs.target) : 0
-  const last = s.last && s.reading[s.last] !== undefined && !s.finished[s.last] && meta[s.last] ? s.last : ''
+  const last =
+    s.last &&
+    s.reading[s.last] !== undefined &&
+    !s.finished[s.last] &&
+    meta[s.last] &&
+    includes(meta[s.last], s.prefs)
+      ? s.last
+      : ''
   const resumable = s.session && !s.session.done
   const link = resumable
     ? 'solve'
@@ -254,7 +262,7 @@ export function Home() {
             </button>
           </div>
           <h1 className={s.prefs.nickname.trim().length > 5 ? 'long-name' : ''}>
-            {now.getHours() < 6
+            {now.getHours() < 5
               ? '夜深了'
               : now.getHours() < 11
                 ? '早上好'

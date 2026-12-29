@@ -1,4 +1,14 @@
-import { Component, Suspense, lazy, useState, useEffect, useRef, useCallback, type ReactNode } from 'react'
+import {
+  Component,
+  Suspense,
+  lazy,
+  useState,
+  useLayoutEffect,
+  useEffect,
+  useRef,
+  useCallback,
+  type ReactNode,
+} from 'react'
 import { createRoot } from 'react-dom/client'
 import {
   Search,
@@ -12,8 +22,8 @@ import {
   ChartNoAxesColumn,
   Settings,
 } from 'lucide-react'
-import { meta } from './data'
-import { initStore, useStudy, change, useWarning, flush } from './store'
+import { fetchPart, meta, unitId, portable } from './data'
+import { initStore, useStudy, change, useWarning, flush, current } from './store'
 import { Context, Modal, IconButton, Loading, Load, NotFound, NoteDialog, type Overlay } from './ui'
 import { Home } from './home'
 import { Plan, PlanDialog } from './planner'
@@ -207,7 +217,35 @@ function App() {
     clearTimeout(timer.current)
     timer.current = window.setTimeout(() => setMessage(''), 2900)
   }, [])
+  const exam = s.session
   useEffect(() => {
+    if (!exam || exam.done || !exam.end || path[0] === 'solve') return
+    let live = true
+    let timer = 0
+    const finish = async () => {
+      if (!live || Date.now() < exam.end) return
+      const parts = Array.from(new Set(exam.keys.map((k) => meta[unitId(k)].subject)))
+      try {
+        const [{ completeSet }] = await Promise.all([import('./attempt'), ...parts.map(fetchPart)])
+        const running = current().session
+        if (!live || running?.start !== exam.start || running.done) return
+        completeSet()
+        toast('考试时间已到，可在刷题中心查看结果')
+      } catch {
+        if (live) timer = window.setTimeout(finish, 20000)
+      }
+    }
+    timer = window.setTimeout(finish, Math.max(0, exam.end - Date.now()))
+    window.addEventListener('focus', finish)
+    window.addEventListener('online', finish)
+    return () => {
+      live = false
+      clearTimeout(timer)
+      window.removeEventListener('focus', finish)
+      window.removeEventListener('online', finish)
+    }
+  }, [exam?.start, exam?.done, exam?.end, path[0]])
+  useLayoutEffect(() => {
     const move = () => {
       setPath(route())
       open(null)
@@ -231,10 +269,11 @@ function App() {
       follow = () => sys(pref.matches)
     pref.addEventListener('change', follow)
     window.addEventListener('hashchange', move)
+    if (route().join('/') !== path.join('/')) move()
     window.addEventListener('keydown', keys)
     window.addEventListener('online', online)
     window.addEventListener('offline', online)
-    if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+    if (!portable && import.meta.env.PROD && 'serviceWorker' in navigator) {
       navigator.serviceWorker
         .register('./sw.js', { scope: './', updateViaCache: 'none' })
         .then((reg) => {
@@ -283,7 +322,7 @@ function App() {
           {warning} <button onClick={() => open({ type: 'settings' })}>打开设置</button>
         </div>
       )}
-      {offline && <div className="warning">当前离线 · 学习记录仍保存在本机</div>}
+      {!portable && offline && <div className="warning">当前离线 · 学习记录仍保存在本机</div>}
       {update && (
         <div className="warning">
           有新版课程与功能　
@@ -309,7 +348,7 @@ function App() {
         </Boundary>
       </main>
       <footer className="wrap footer">
-        <span>研途 408　·　考研自习室</span>
+        <span>研途 408　·　{portable ? '单文件离线版' : '考研自习室'}</span>
         <button onClick={() => open({ type: 'settings' })}>进度保存在本机　·　备份与设置</button>
       </footer>
       {layer?.type === 'plan' && <PlanDialog />}

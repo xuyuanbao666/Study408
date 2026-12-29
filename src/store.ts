@@ -28,7 +28,49 @@ export function useStudy() {
 }
 export const current = () => state
 export const useWarning = () => useSyncExternalStore(watch, () => notice)
-type Saved = { version: number; value: Store }
+type Saved = { version: number; value: Store; writer?: string; serial?: number }
+// A navigation can cancel an IndexedDB transaction. Only keep the uncommitted
+// snapshot in this tab; never replay it over another tab's newer transaction.
+const pendingKey = scope + ':pending'
+let serial = 0
+function checkpoint() {
+  if (locked) return
+  serial++
+  try {
+    sessionStorage.setItem(pendingKey, JSON.stringify({ base: version, writer: tab, serial, value: state }))
+  } catch {
+    // A full or disabled session store must not block normal IndexedDB writes.
+    clearCheckpoint()
+  }
+}
+function clearCheckpoint() {
+  try {
+    sessionStorage.removeItem(pendingKey)
+  } catch {
+    /* storage unavailable */
+  }
+}
+function restoreCheckpoint(prev: Saved | undefined) {
+  try {
+    const raw = sessionStorage.getItem(pendingKey)
+    if (!raw) return false
+    const cached = JSON.parse(raw)
+    const sameWriter = prev?.writer && cached.writer === prev.writer
+    if ((sameWriter && (prev?.serial ?? 0) >= cached.serial) || (!sameWriter && cached.base !== version)) {
+      clearCheckpoint()
+      return false
+    }
+    const restored = stateSchema.safeParse(cached.value)
+    if (!restored.success) {
+      clearCheckpoint()
+      return false
+    }
+    state = restored.data
+    return true
+  } catch {
+    return false
+  }
+}
 async function read(): Promise<Saved | undefined> {
   if (db) return db.get('main', 'current')
   const item = localStorage.getItem(scope)
@@ -36,6 +78,7 @@ async function read(): Promise<Saved | undefined> {
 }
 const warnConflict = () => {
   locked = true
+  clearCheckpoint()
   notice = '另一标签页已更新学习记录。本页已暂停写入，请先导出备份，再刷新页面。'
   announce()
 }
@@ -44,14 +87,16 @@ export const flush = async () => {
   await chain
 }
 function persist() {
-  if (locked || dirty) return
+  if (locked) return
+  checkpoint()
+  if (dirty) return
   dirty = true
   chain = chain
     .then(async () => {
       const snapshot = state
       dirty = false
       if (locked) return
-      const payload: Saved = { version: version + 1, value: snapshot }
+      const payload: Saved = { version: version + 1, value: snapshot, writer: tab, serial }
       if (db) {
         const tx = db.transaction('main', 'readwrite')
         const stored = (await tx.store.get('current')) as Saved | undefined
@@ -70,6 +115,7 @@ function persist() {
         localStorage.setItem(scope, JSON.stringify(payload))
       }
       version = payload.version
+      if (snapshot === state && serial === payload.serial) clearCheckpoint()
       broadcast?.postMessage({ version, tab })
     })
     .catch(() => {
@@ -103,17 +149,19 @@ export async function initStore() {
   } catch {
     notice = '浏览器未开放数据库，正在使用容量较小的本地存储。请定期备份。'
   }
+  let recovered = false
   try {
     const prev = await read()
     if (prev) {
       state = stateSchema.parse(prev.value)
       version = prev.version
     }
+    recovered = restoreCheckpoint(prev)
   } catch {
     locked = true
     notice = '本机现有记录无法读取。为保护原记录，已暂停覆盖，请检查浏览器权限并保留旧备份。'
   }
-  if (!state.tasks[dayKey()]) {
+  if (recovered || !state.tasks[dayKey()]) {
     ensureDay(state)
     persist()
   }

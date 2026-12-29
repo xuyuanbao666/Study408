@@ -2,7 +2,13 @@ import { createHash } from 'node:crypto'
 import { readFileSync, readdirSync, statSync, writeFileSync } from 'node:fs'
 const files = readdirSync('dist', { recursive: true })
   .map((f) => f.replaceAll('\\', '/'))
-  .filter((f) => statSync('dist/' + f).isFile() && !/\.(ttf|woff|map)$/.test(f) && f !== 'sw.js')
+  .filter(
+    (f) =>
+      statSync('dist/' + f).isFile() &&
+      !/\.(ttf|woff|map)$/.test(f) &&
+      f !== 'sw.js' &&
+      f !== 'Study408.html',
+  )
   .sort()
 const hash = createHash('sha256')
 const bytes = files.reduce((n, f) => {

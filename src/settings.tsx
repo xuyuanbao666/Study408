@@ -10,12 +10,23 @@ import {
   RefreshCw,
   ExternalLink,
 } from 'lucide-react'
-import { download, dayKey, meta, unitId, fetchLibrary, question, letters, go, includes } from './data'
+import {
+  portable,
+  download,
+  dayKey,
+  meta,
+  unitId,
+  fetchLibrary,
+  question,
+  letters,
+  go,
+  includes,
+  collection,
+} from './data'
 import { useStudy, change, replaceData, current } from './store'
 import { blank, type Prefs, stateSchema } from './schema'
 import { useUI, Modal } from './ui'
 import { Tracks } from './planner'
-import { generatePlan } from './plan'
 export function backup() {
   download(
     JSON.stringify({ app: 'study408', created: new Date().toISOString(), state: current() }, null, 2),
@@ -55,8 +66,17 @@ export function Settings() {
     [pending, setPending] = useState(false)
   const close = () => open(null)
   useEffect(() => {
-    if ('serviceWorker' in navigator)
-      navigator.serviceWorker.getRegistration().then((r) => setReady(!!r?.active))
+    if (!portable && 'serviceWorker' in navigator) {
+      let active = true
+      navigator.serviceWorker.ready
+        .then(() => {
+          if (active) setReady(true)
+        })
+        .catch(() => {})
+      return () => {
+        active = false
+      }
+    }
   }, [])
   const importFile = async (f: File | undefined) => {
     if (!f) return
@@ -109,12 +129,19 @@ export function Settings() {
     change((d) => {
       d.prefs = p
       const key = dayKey()
-      for (const t of d.tasks[key])
-        if (!t.done && t.unit && !includes(meta[t.unit], p)) {
-          const fresh = generatePlan(d).find((a) => a.sub === t.sub)
-          if (fresh) Object.assign(t, fresh)
-          else t.unit = undefined
+      const used = new Set(d.tasks[key].filter((t) => t.unit && includes(meta[t.unit], p)).map((t) => t.unit))
+      for (const t of d.tasks[key]) {
+        if (t.done || !t.unit || includes(meta[t.unit], p)) continue
+        const choices = collection(meta[t.unit].subject, p).filter((m) => !used.has(m.id))
+        const replacement = choices.find((m) => !d.finished[m.id]) || choices[0]
+        t.unit = replacement?.id
+        if (replacement) {
+          used.add(replacement.id)
+          t.title =
+            replacement.title +
+            (t.type === 'practice' ? ' · 专项练习' : t.type === 'cards' ? ' · 记忆卡' : '')
         }
+      }
       d.tasks[key] = d.tasks[key].filter((t) => t.unit || ['words', 'due', 'custom'].includes(t.type))
       if (d.last && meta[d.last] && !includes(meta[d.last], p)) d.last = ''
     })
@@ -223,23 +250,51 @@ export function Settings() {
       </div>
       <div className="form-block">
         <h3>离线学习</h3>
-        <p className="muted">
-          {ready ? '离线资源已安装。' : '首次打开请保持网络连接，待网页完成离线资源下载。'}
-          可在浏览器菜单中选择“安装应用”或“添加到主屏幕”。外部参考资料和部分设备的发音仍需网络。
-        </p>
-        {import.meta.env.PROD && 'serviceWorker' in navigator && (
-          <button disabled={pending} className="btn small" onClick={syncOffline}>
-            <RefreshCw />
-            检查更新
-          </button>
+        {portable ? (
+          <p className="muted">
+            当前是单文件离线版，课程、题库、词卡和实验均已包含。更换设备或移动文件前请导出备份。网页版和离线版各自保存进度。外部资料和部分语音服务仍需联网。
+          </p>
+        ) : (
+          <>
+            <p className="muted">
+              {ready ? '离线资源已安装。' : '首次打开请保持网络连接，等待网页完成离线资源下载。'}
+              可通过浏览器菜单安装到主屏幕。外部参考资料和部分设备的发音仍需网络。
+            </p>
+            <p className="muted">
+              也可以联网下载单文件版到电脑，用浏览器直接打开。文件不含个人记录，请通过上面的备份功能迁移进度。
+            </p>
+            {import.meta.env.PROD && (
+              <div className="tools">
+                <a className="btn small" href="./Study408.html" download="研途408-离线自习室.html">
+                  <Download />
+                  下载单文件离线版
+                </a>
+                {'serviceWorker' in navigator && (
+                  <button disabled={pending} className="btn small" onClick={syncOffline}>
+                    <RefreshCw />
+                    检查更新
+                  </button>
+                )}
+              </div>
+            )}
+          </>
         )}
       </div>
       <div className="form-block">
         <h3>关于研途 408</h3>
         <p className="muted">
-          <a className="positive" target="_blank" rel="noopener noreferrer" href="./notices.txt">
-            开源组件声明
-          </a>
+          {portable ? (
+            <button
+              className="text-btn"
+              onClick={() => download(document.getElementById('licenses')?.textContent || '', 'notices.txt')}
+            >
+              开源组件声明
+            </button>
+          ) : (
+            <a className="positive" target="_blank" rel="noopener noreferrer" href="./notices.txt">
+              开源组件声明
+            </a>
+          )}
           　免费学习项目 ·
           V1.0。本站提供原创讲解和模拟练习，内容经工具辅助编写与复核，仍可能存在疏漏。卷种分类仅供安排学习，请以报考年度正式大纲为准。
         </p>

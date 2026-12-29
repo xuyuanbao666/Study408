@@ -1,5 +1,5 @@
 import { chromium, firefox, webkit } from 'playwright'
-import { existsSync, readFileSync, mkdirSync } from 'node:fs'
+import { readFileSync, mkdirSync } from 'node:fs'
 import { serve } from './serve.mjs'
 const config = process.env.STUDY_URL ? { url: process.env.STUDY_URL } : await serve()
 const which = process.env.ENGINE || 'chromium'
@@ -127,9 +127,14 @@ async function sweep() {
     }
     console.log('Read complete curriculum', counts)
   }
+  // Use a known deep link regardless of which page the viewport sweep visited last.
+  await visit('lesson/c03a', '.lesson-body')
+  const expected = catalog.find((m) => m.id === 'c03a').title
+  await p.waitForFunction((t) => document.querySelector('.lesson-body h1')?.innerText === t, expected)
   await c.setOffline(true)
   await p.reload({ waitUntil: 'domcontentloaded' })
-  await el('main .lesson-body,main .lab-shell,.lab-cards').waitFor()
+  await el('.lesson-body h1').waitFor()
+  check((await el('.lesson-body h1').innerText()) === expected, 'offline deep link', 'offline')
   await visit('lesson/p01a', '.lesson-body')
   check(
     (await el('h1').innerText()) === catalog.find((k) => k.id === 'p01a').title,
@@ -282,13 +287,11 @@ async function journey() {
     h = helpers(q)
   await h.open()
   await h.click('偏好与数据')
-  await q
-    .locator('input[type=file]')
-    .setInputFiles({
-      name: 'test.json',
-      mimeType: 'application/json',
-      buffer: Buffer.from('{"app":"study408","state":{}}'),
-    })
+  await q.locator('input[type=file]').setInputFiles({
+    name: 'test.json',
+    mimeType: 'application/json',
+    buffer: Buffer.from('{"app":"study408","state":{}}'),
+  })
   await q.waitForTimeout(150)
   check(await h.btn('导入备份').isVisible(), 'bad backup ignored')
   await q
@@ -337,6 +340,16 @@ async function clockTest() {
   check((await el('.scores').innerText()).includes('/ 2'), 'timed exam auto submits')
   await visit('quiz/cs', '.builder')
   check(await el('.past').isVisible(), 'exam history')
+  await p.getByText('模拟考试', { exact: true }).first().click()
+  await el('#how-many').fill('2')
+  await el('#duration').fill('1')
+  await click('开始考试')
+  await el('.option').click()
+  await visit('plan', '.plan-week')
+  await p.clock.fastForward(62000)
+  await visit('quiz/cs', '.builder')
+  await p.locator('.past .index-link').nth(1).waitFor()
+  check((await p.locator('.past .index-link').count()) === 2, 'timer while viewing other pages')
   await p.clock.fastForward(86400000)
   await visit('review/due', '.review-list')
   check((await el('.review-list').innerText()).includes('重做'), 'wrong items due next day')

@@ -51,12 +51,17 @@ export const words: Word[] = []
 type Key = Subject | 'words'
 const requested: Partial<Record<Key, Promise<void>>> = {}
 const ready = new Set<Key>()
+export const portable = import.meta.env.MODE === 'portable'
+async function readPart(key: Key) {
+  if (portable) return JSON.parse(document.getElementById('pack-' + key)!.textContent!)
+  const r = await fetch(new URL(index.manifest[key], document.baseURI))
+  if (!r.ok) throw Error('课程文件加载失败 ' + r.status)
+  return r.json()
+}
 export function fetchPart(key: Key): Promise<void> {
   if (!requested[key])
-    requested[key] = fetch(new URL(index.manifest[key], document.baseURI))
-      .then(async (r) => {
-        if (!r.ok) throw Error('课程文件加载失败 ' + r.status)
-        const items = await r.json()
+    requested[key] = readPart(key)
+      .then((items) => {
         if (key === 'words') words.splice(0, words.length, ...items)
         else for (const u of items) lessons[u.id] = { ...meta[u.id], ...u }
         ready.add(key)
