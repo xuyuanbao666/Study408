@@ -1,0 +1,116 @@
+[
+{
+  "id": "e25a",
+  "subject": "en",
+  "track": ["1"],
+  "group": "完形填空",
+  "title": "雨量记录里消失的雨水",
+  "intro": "跟随研究者排查两组雨量数据的差异，用转折、指代和对照观察判断每个空需要表达的意思。",
+  "tags": ["天气观察","篇章衔接","动词搭配","证据推断"],
+  "minutes": 26,
+  "passage": "At seven each morning, volunteers in Bellford check the rain gauges in their gardens. Even on dry mornings they enter a zero. An empty box, (1) ____, gives no indication that anyone has looked. A small detail of (2) ____ can thus affect what researchers make of the figures.\n\nWhen Mara Lin set out to (3) ____ rainfall in the east of town with that in the west, she found that the western gardens consistently reported less. Two western observers had left many boxes empty. The software had interpreted those blanks (4) ____ zeros. Once Lin (5) ____ her analysis to dates for which every garden had a reading, the gap narrowed. It did not, (6) ____, disappear.\n\nIn one observer's notebook, an arrow beside an entry from five years earlier (7) ____ to a note in the margin. “Moved gauge under apple tree to make room for beans.” A sharp drop in the readings (8) ____ with the move. Could the leaves be (9) ____ some of the rain before it reached the gauge?\n\nTo test this (10) ____, Lin placed a second gauge in the open. The observer read both at seven each morning for a month and exchanged their positions halfway (11) ____ the trial. On every wet day the gauge under the tree gave the lower reading. The lower reading was tied to the same (12) ____, whichever instrument stood there. That made a fault in either gauge a less (13) ____ explanation.\n\nLin could (14) ____ the size of the effect for that month. An exact figure for each previous month was (15) ____ her reach. Why not simply apply the same correction (16) ____ the entire period? For one thing, the tree had grown. For another, its branches were (17) ____ in winter.\n\nLin (18) ____ the original figures as they were and added a warning. The town's new form invites observers to (19) ____ any changes to the site. Decades from now, a few words about a tree may be just as (20) ____ to a researcher as a column of numbers.",
+  "glossary": [
+    {"word":"rain gauge","meaning":"n. 雨量计"},
+    {"word":"make of","meaning":"理解，看待（某种情况）"},
+    {"word":"entry","meaning":"n. 一条记录"},
+    {"word":"margin","meaning":"n. 页边空白"},
+    {"word":"in the open","meaning":"在露天的开阔处"},
+    {"word":"reading","meaning":"n. 仪表读数"},
+    {"word":"for one thing","meaning":"一方面，首先（引出一个理由）"}
+  ],
+  "sections": [
+    {"title":"先判断记录到底说了什么","body":"读这篇完形时，先在草稿纸上给两种记录各写一句中文。表格里填了零，说明有人去看过，记录的雨量为零。格子空着，读者连当天有没有人去看都不能确定。两者在纸面上都没有一个正数，传递的信息却有差别。后文涉及软件处理时，回到这两句话就能判断它做了什么。\n\n第一遍可先跳过空格，圈出反复出现的两个名词。遇到 figures，先找它指的是哪一组数。遇到 reading，看看旁边有没有仪器和观测时间，这里的意思是一次测量所得的读数。"},
+    {"title":"例题 · 用均值验证句间关系","body":"另看一组记录。甲地三天的雨量依次是六毫米、空白、六毫米，乙地三天都是六毫米。有人把空白算成零，便得到甲地日均四毫米、乙地日均六毫米。如果只比较两地都有观测的第一天和第三天，两地均值就都是六毫米。\n\n试填 The apparent difference vanished ____ we compared only the days with readings from both sites. 假设备选词为 when、unless、although、before。这里先换数据，再看到差异消失，用 when 表示这一变化发生的时间。unless 引出例外条件，although 需要让步关系，before 则把结果放到了处理之前。这里的计算只能说明所选日期的情况，依然不能断定甲地第二天的真实雨量。"},
+    {"title":"读懂交换位置的用意","body":"设有两支温度计，第一支在窗边，第二支在室内。交换前窗边的第一支读数较高，交换后窗边的第二支读数较高。写出两次读数较高的仪器和地点，再找保持不变的那一列，就知道证据更支持哪种解释。\n\n迁移到文章里，读到 whichever 时，把它和后面的主谓成分合起来理解为“无论是哪一个……”。让步从句告诉你什么可以变，主句则告诉你什么没有随之改变。"},
+    {"title":"易错点 · 把局部结果推到全年","body":"看到表示变化程度的动词，要区分“差距缩小”和“差距消失”。前者还给下一段留下问题，后者通常需要作者另起话题。遇到问句也别急着认同其中的建议，先看后面列举的理由是在支持建议，还是说明建议有局限。\n\n复查时把 for that month、each previous month 和 in winter 分别标出来。试验覆盖的时间、希望推算的时间、环境发生变化的时间各不相同。能解释一次观测偏差，并不等于能给过去每个月都算出同样可靠的修正值。"}
+  ],
+  "cards": [
+    {"front":"为什么观测表上的空格不能直接当成零？","back":"零是一次明确的观测结果，空格可能意味着没有观测或没有填写。"},
+    {"front":"如何理解 what researchers make of the figures？","back":"研究者如何理解这些数字。make of 在这里表示理解或评价。"},
+    {"front":"如何快速分辨 reading 的“阅读”和“读数”两义？","back":"先看搭配和场景。仪器、刻度、观测时间旁的 reading 通常指一次测量得到的读数。"},
+    {"front":"whichever instrument stood there 传达什么关系？","back":"无论哪一台仪器放在那里。它引出让步关系，说明主句的情况不随仪器身份改变。"},
+    {"front":"for one thing 和 for another 如何连起来读？","back":"两个短语并列引出不同理由，可译为“一来……二来……”。"},
+    {"front":"何时要警惕用一次试验结果回推过去？","back":"当试验条件随季节、时间或地点发生变化时，应先核查过去是否也具备同样的条件。"}
+  ],
+  "questions": [
+    {"stem":"第 1 空  An empty box, ____, gives no indication that anyone has looked.","options":["for instance","by contrast","as a result","in other words"],"answer":[1],"explain":"B 正确。零值能证明有人查看过，空格无法提供这条信息。两句对照，选 by contrast。D 表示换句话说，会把两种记录误当成同义。","difficulty":2},
+    {"stem":"第 2 空  A small detail of ____ can thus affect what researchers make of the figures.","options":["gardening","equipment","arithmetic","record-keeping"],"answer":[3],"explain":"D 正确。上文只谈如何填写表格，record-keeping 概括记录方式。C 指算术，此时还没有进行任何运算。","difficulty":1},
+    {"stem":"第 3 空  Lin set out to ____ rainfall in the east of town with that in the west.","options":["compare","replace","confuse","supply"],"answer":[0],"explain":"A 正确。compare A with B 表示把两地雨量作比较。replace A with B 也能接 with，但意为用后者替换前者，与发现两地差异的目的不符。","difficulty":2},
+    {"stem":"第 4 空  The software had interpreted those blanks ____ zeros.","options":["into","for","by","as"],"answer":[3],"explain":"D 正确。interpret A as B 表示把 A 理解成 B。into 常和 turn 搭配表示转变，这里说软件如何解读空格。","difficulty":1},
+    {"stem":"第 5 空  Lin ____ her analysis to dates for which every garden had a reading.","options":["attributed","restricted","restored","related"],"answer":[1],"explain":"B 正确。restrict sth. to 将范围限定在某一部分。只有各处记录齐全的日期才入选，排除了空格的影响。A 表示归因，无法表达筛选。","difficulty":2},
+    {"stem":"第 6 空  The gap narrowed. It did not, ____, disappear.","options":["moreover","therefore","however","likewise"],"answer":[2],"explain":"C 正确。差距缩小容易使人期待问题已经解决，后句却说差距仍在，需用 however 转折。缩小并不能推出必然不消失，故不用 therefore。","difficulty":2},
+    {"stem":"第 7 空  An arrow beside an entry ... ____ to a note in the margin.","options":["pointed","responded","amounted","objected"],"answer":[0],"explain":"A 正确。主语是纸上画的箭头，point to 指向页边的备注。amount to 表示总计或相当于，不能描述箭头的方向。","difficulty":1},
+    {"stem":"第 8 空  A sharp drop in the readings ____ with the move.","options":["competed","interfered","coincided","complied"],"answer":[2],"explain":"C 正确。coincide with 表示时间上恰好一致。读数骤降和移动仪器同时发生，作者接着检验其原因。interfere with 表示妨碍，因果方向也不合。","difficulty":2},
+    {"stem":"第 9 空  Could the leaves be ____ some of the rain before it reached the gauge?","options":["measuring","forecasting","generating","intercepting"],"answer":[3],"explain":"D 正确。从雨到达仪器之前这一时间线索和读数偏低的现象判断，问题是树叶会不会拦截部分雨水。generating 表示产生，无法解释雨量为何减少。","difficulty":2},
+    {"stem":"第 10 空  To test this ____, Lin placed a second gauge in the open.","options":["procedure","hypothesis","instruction","definition"],"answer":[1],"explain":"B 正确。this 回指上句提出的可能解释，即树叶会拦雨。可用试验验证的解释叫 hypothesis。procedure 指操作流程，上一句没有介绍流程。","difficulty":2},
+    {"stem":"第 11 空  The observer exchanged their positions halfway ____ the trial.","options":["through","among","beyond","against"],"answer":[0],"explain":"A 正确。halfway through 表示某过程进行到一半。这里指一个月的试验进行到一半时交换位置。beyond 会把时间推到试验范围之外。","difficulty":1},
+    {"stem":"第 12 空  The lower reading was tied to the same ____, whichever instrument stood there.","options":["observer","instrument","location","date"],"answer":[2],"explain":"C 正确。交换后仍是树下测得的值较低，固定的是地点。两台仪器由同一个人读取，观察者不能区分同一天的两次读数。","difficulty":3},
+    {"stem":"第 13 空  That made a fault in either gauge a less ____ explanation.","options":["detailed","plausible","technical","complicated"],"answer":[1],"explain":"B 正确。若偏差完全由某台仪器读数持续偏低造成，较低读数应随它移动。实际结果使故障说的可信度下降，plausible 表示有道理的、可信的。试验没有改变解释的复杂程度。","difficulty":3},
+    {"stem":"第 14 空  Lin could ____ the size of the effect for that month.","options":["estimate","eliminate","exaggerate","conceal"],"answer":[0],"explain":"A 正确。利用同月两台仪器的读数可以估计影响有多大。eliminate 指消除问题，观察差值本身不能消除树叶的影响。","difficulty":2},
+    {"stem":"第 15 空  An exact figure for each previous month was ____ her reach.","options":["within","alongside","beyond","against"],"answer":[2],"explain":"C 正确。beyond her reach 表示她无法获得。下文提到树长大了，季节也会改变枝叶状况，因而无法据此精确还原以往各月的数值。within 会把意思反过来。","difficulty":2},
+    {"stem":"第 16 空  Why not simply apply the same correction ____ the entire period?","options":["with","into","on","to"],"answer":[3],"explain":"D 正确。apply A to B 表示把某种方法或修正用于某个对象。这里的 A 是同一修正值，B 是整个时段。into 表示进入或转变，不符合这里的搭配。","difficulty":1},
+    {"stem":"第 17 空  For another, its branches were ____ in winter.","options":["heavy","ripe","bare","loose"],"answer":[2],"explain":"C 正确。前文提出叶片可能拦雨，此处要说明冬季与试验时的枝叶状况不同。bare 指光秃无叶，能解释为什么修正量可能随季节变化。","difficulty":2},
+    {"stem":"第 18 空  Lin ____ the original figures as they were and added a warning.","options":["classified","left","regarded","replaced"],"answer":[1],"explain":"B 正确。leave sth. as it is 表示保留原样。研究者无法精确修正旧数据，于是保留原值并提示风险。replace 意为替换，与 as they were 所强调的原状矛盾。","difficulty":2},
+    {"stem":"第 19 空  The new form invites observers to ____ any changes to the site.","options":["prevent","predict","reverse","report"],"answer":[3],"explain":"D 正确。旧记录中的一条搬动说明帮助研究者解释读数，新表格便请观察者报告场地变化。prevent 表示阻止，表格解决的是信息缺失问题。","difficulty":1},
+    {"stem":"第 20 空  A few words about a tree may be just as ____ to a researcher as a column of numbers.","options":["valuable","familiar","visible","puzzling"],"answer":[0],"explain":"A 正确。研究者靠文字备注发现了数据差异的原因，故文字与数字对研究都很有价值。puzzling 意为令人困惑的，恰好与备注帮助解惑的作用相反。","difficulty":2},
+    {"stem":"用中文解释为什么软件问题修正后，研究者还要交换两台雨量计的位置，以及她为什么保留了历史原值。","solution":"筛掉缺测日期后，两地差距缩小但仍存在。互换仪器后，偏低的读数仍来自树下，说明偏差更可能与地点有关，单台仪器故障的解释变弱。树木的大小和叶量会变化，一个月的对照结果无法精确还原以往各月的情况，所以保留原值并附上说明。","explain":"共 4 分。指出差距仍在、说明交换后偏低值随地点走、说明仪器故障的可能性降低、说明树木变化限制历史推算，各得 1 分。若答“证明仪器绝无故障”，第三点不得分。","difficulty":3}
+  ]
+},
+{
+  "id": "e25b",
+  "subject": "en",
+  "track": ["2"],
+  "group": "完形填空",
+  "title": "校园修车活动的新目标",
+  "intro": "从一封感谢信看校园修车活动怎样改进，练习根据人物动作、海报承诺和活动结果选择恰当的词。",
+  "tags": ["校园活动","动作顺序","习惯搭配","人物意图"],
+  "minutes": 23,
+  "passage": "By six on Friday evening, a long line had formed outside the campus bike shed. The student volunteers were under (1) ____ to keep the line moving. Noor had barely explained what was wrong with her bike (2) ____ a volunteer took the front wheel from her hands. Ten minutes later, the flat tyre was fixed.\n\nThat evening Noor sent the organisers a short email. “Thanks for the repair. Could I come back next week and learn to do it (3) ____?”\n\nAt first, the team took her message as a (4) ____ for an extra session. Then someone read the poster (5) ____ so that everyone in the room could hear it. “Free repairs! Learn to fix your own bike!” The repair had been free, as (6) ____, but what about the second line? The number of bikes repaired told the team (7) ____ about what visitors had learned.\n\nThe following Friday they tried a different (8) ____. Visitors could (9) ____ between two tables, one labelled “Fix it for me” and the other “Teach me”. At the second table the tools lay on the visitor's (10) ____ of the workbench, within easy reach.\n\nLetting people try was harder than it (11) ____. “Whenever somebody struggled, I wanted to take (12) ____,” said Will, a volunteer. He taught himself to count slowly to five (13) ____ offering a hint. Often, by the time he reached five, the visitor had already (14) ____ the problem.\n\nTeaching took longer, so the team could (15) ____ fewer people each evening. To see whether the extra time was (16) ____ spent, Will gave each learner a spare wheel with the same fault and asked them to (17) ____ the repair without help.\n\nNoor, who had come back for a lesson, was (18) ____ the first to finish. When Will reached for the wheel, she held (19) ____ to it. “Would you mind if I (20) ____ the next person how to do it?”",
+  "glossary": [
+    {"word":"bike shed","meaning":"n. 自行车棚"},
+    {"word":"flat tyre","meaning":"n. 瘪了的轮胎"},
+    {"word":"session","meaning":"n. 一场活动，一节课"},
+    {"word":"workbench","meaning":"n. 工作台"},
+    {"word":"within easy reach","meaning":"伸手就能够到"},
+    {"word":"hint","meaning":"n. 提示"},
+    {"word":"spare","meaning":"adj. 备用的"}
+  ],
+  "sections": [
+    {"title":"按时间拆开两次活动","body":"先把时间词圈出来。第一个周五发生了修车和写信两件事，接着是组织者讨论来信，第二个周五才开始试行新安排。每遇到一个动作，就问谁在动手、谁在旁边看。第一段的志愿者从学生手里接过车轮，这个细节比“十分钟修好”更能解释后面的邮件。\n\n读信时把感谢和请求分开。感谢对应已经完成的事，请求对应仍未满足的愿望。再看海报，把上面两句宣传语分别与来信核对，便能明白组织者为什么要重新审视活动。"},
+    {"title":"例题 · 从动作起点判断介词","body":"试填 At the cooking club, Li watched the teacher once. Then she reached ____ the knife, but it was too far away. 选项为 for、into、over、through。先读末尾，刀离得太远，说明她想拿刀，却还没有拿到。reach for 表示伸手去拿，因此选 for。reach into 后面应接手伸进去的空间，reach over 或 reach through 则需要一个要越过或穿过的物体。\n\n回到文章最后两句，把动作逐个译出来。先有人伸手，再有另一个人回应。若把第一个动作译成“已经拿到”，就会误判车轮此刻在谁手中，也很难解释紧跟着的请求。"},
+    {"title":"从双引号里寻找说话人的意图","body":"读直接引语时，可先把礼貌表达暂时拿掉，保留动作和对象。比如 Could I borrow your pump? 形式上询问自己能否借打气筒，实际是在提出请求。若下一句写对方递来了打气筒，就能用这个回应核实前面的判断。\n\n还要留意代词。邮件中的 I 是写信人，志愿者回忆中的 I 换成了讲述者。遇到自己做、替人做、教人做这几种意思，先确定主语，再决定反身代词或动词短语应当指向谁。"},
+    {"title":"易错点 · 修好的车能说明什么","body":"假设一场活动中，志愿者独自修好了十辆车，另一场活动中，五名参加者各自在指导下修好了一辆。要比较修车总量，看十和五就够了。要判断参加者离开后能否独立操作，还需让他们在没有提示的情况下再做一次。\n\n做题时把活动目标写在数字旁边。看到耗时增加、接待人数下降，先别给活动下结论。后文如果安排了第二次操作，就检查这次操作保留了什么条件，撤掉了哪种帮助，以及它究竟能检验什么能力。\n\n最后再读一遍末句，留意提出请求的学生这一次打算扮演什么角色。角色的变化能解释她为什么还要留住车轮。"}
+  ],
+  "cards": [
+    {"front":"如何理解 keep the line moving？","back":"让队伍持续向前移动，也就是尽快接待排队等候的人。"},
+    {"front":"来信中的感谢和请求分别说明什么？","back":"感谢说明修车服务已经完成，请求表明来信人还想掌握独立修车的方法。"},
+    {"front":"reach for the wheel 与 take the wheel 有何区别？","back":"前者只说伸手去拿车轮，后者表示拿走或接过车轮。"},
+    {"front":"by the time he reached five 怎样翻译？","back":"到他数到五的时候。这个时间点可用来判断另一动作是否已经完成。"},
+    {"front":"如何理解 Would you mind if I ...?","back":"可译为“如果我……，你介意吗？”常用来礼貌地征求对方同意。"},
+    {"front":"怎样检验参加者能否独立完成刚学的操作？","back":"提供同样的任务，撤去提示，观察参加者能否自己完成。"}
+  ],
+  "questions": [
+    {"stem":"第 1 空  The student volunteers were under ____ to keep the line moving.","options":["control","review","pressure","repair"],"answer":[2],"explain":"C 正确。门外已经排起长队，志愿者感到有压力，要加快接待速度。under pressure to do sth. 表示迫于压力要做某事。under repair 指物品在修理中，主语不能是志愿者。","difficulty":1},
+    {"stem":"第 2 空  Noor had barely explained what was wrong with her bike ____ a volunteer took the front wheel.","options":["when","than","unless","until"],"answer":[0],"explain":"A 正确。had barely done ... when ... 表示刚做完前一件事，后一件事就发生了。than 常与 no sooner 连用，不能因为中文都有“刚……就……”而互换。","difficulty":2},
+    {"stem":"第 3 空  Could I come back next week and learn to do it ____?","options":["himself","yourself","themselves","myself"],"answer":[3],"explain":"D 正确。主语是写信人 I，强调自己动手，用反身代词 myself。yourself 指向收信人，与请求学习的人不一致。","difficulty":1},
+    {"stem":"第 4 空  The team took her message as a ____ for an extra session.","options":["refund","request","reward","receipt"],"answer":[1],"explain":"B 正确。邮件里用 Could I ...? 询问能否再来学习，团队起初把它理解为加开一场的请求。refund 表示退款，这项活动免费，来信也没有要求退钱。","difficulty":2},
+    {"stem":"第 5 空  Someone read the poster ____ so that everyone in the room could hear it.","options":["silently","privately","ahead","aloud"],"answer":[3],"explain":"D 正确。目的从句明确说要让所有人听到，因此需要大声读出。silently 是默读，read ahead 是提前往下读，均与目的不合。","difficulty":1},
+    {"stem":"第 6 空  The repair had been free, as ____, but what about the second line?","options":["promised","requested","suspected","required"],"answer":[0],"explain":"A 正确。海报第一句明确承诺免费，as promised 表示如承诺的那样。邮件没有要求免单，所以 as requested 缺少依据。","difficulty":2},
+    {"stem":"第 7 空  The number of bikes repaired told the team ____ about what visitors had learned.","options":["everything","enough","little","much"],"answer":[2],"explain":"C 正确。车修好了，来信人仍然没有学会，可见修车数量几乎不能说明来访者学到了什么。little 表示很少，其他三项均把已知信息说得过多。","difficulty":2},
+    {"stem":"第 8 空  The following Friday they tried a different ____.","options":["approach","address","subject","price"],"answer":[0],"explain":"A 正确。后面讲的是分成两个服务台，让来访者按需要接受服务，概括为一种新做法。address 指地点，price 指价格，文中都没有说发生了这些改变。","difficulty":1},
+    {"stem":"第 9 空  Visitors could ____ between two tables, one labelled “Fix it for me” and the other “Teach me”.","options":["share","choose","divide","connect"],"answer":[1],"explain":"B 正确。两个标牌给出了两种服务，choose between A and B 表示在两者中选择。divide 常用 divide sth. between ...，这里没有需要分配的东西。","difficulty":1},
+    {"stem":"第 10 空  The tools lay on the visitor's ____ of the workbench, within easy reach.","options":["height","length","side","surface"],"answer":[2],"explain":"C 正确。on someone’s side of the workbench 表示在工作台靠近某人的一侧，呼应伸手可及。length 和 height 分别表示长度和高度，均不能说明工具放在哪一方。","difficulty":2},
+    {"stem":"第 11 空  Letting people try was harder than it ____.","options":["told","heard","spoke","sounded"],"answer":[3],"explain":"D 正确。harder than it sounded 表示做起来比听上去难。后文解释志愿者难以忍住接手的冲动。heard 的主语应是听者，这里 it 指让别人尝试这件事。","difficulty":2},
+    {"stem":"第 12 空  Whenever somebody struggled, I wanted to take ____.","options":["off","over","after","apart"],"answer":[1],"explain":"B 正确。take over 表示接手，符合志愿者想替对方完成修理的冲动。take apart 指拆开某物，通常要有宾语，也不能解释他后来刻意等待的做法。","difficulty":2},
+    {"stem":"第 13 空  He taught himself to count slowly to five ____ offering a hint.","options":["after","before","since","upon"],"answer":[1],"explain":"B 正确。数到五时，有些人已经解决了问题，说明他把提示推迟到数完以后。before 表示先数数再提示，after 则把顺序颠倒。","difficulty":2},
+    {"stem":"第 14 空  By the time he reached five, the visitor had already ____ the problem.","options":["solved","caused","reported","ignored"],"answer":[0],"explain":"A 正确。志愿者暂缓提示是为了给对方自己解决问题的机会。reported 只表示说出问题，来访者开始修理之前就已经知道问题所在。","difficulty":1},
+    {"stem":"第 15 空  Teaching took longer, so the team could ____ fewer people each evening.","options":["employ","attract","recruit","serve"],"answer":[3],"explain":"D 正确。教学占用的时间增加，在相同的一个晚上能接待的人就变少，serve 表示为人提供服务。attract 描述吸引多少人前来，不能由接待速度直接推出。","difficulty":2},
+    {"stem":"第 16 空  To see whether the extra time was ____ spent, Will gave each learner a spare wheel.","options":["widely","heavily","well","equally"],"answer":[2],"explain":"C 正确。time well spent 表示花得值得的时间。接下来的独立操作检验教学成效。equally 强调平均分配，文中没有比较每个人分到的时间。","difficulty":2},
+    {"stem":"第 17 空  Will gave each learner a spare wheel with the same fault and asked them to ____ the repair without help.","options":["repeat","describe","watch","postpone"],"answer":[0],"explain":"A 正确。备用车轮有相同故障，目标是让学员在没有帮助的情况下再修一次。describe 只是口头描述，无法解释为什么每人都要有一只待修的车轮。","difficulty":2},
+    {"stem":"第 18 空  Noor, who had come back for a lesson, was ____ the first to finish.","options":["between","across","through","among"],"answer":[3],"explain":"D 正确。among the first to finish 意为最先完成的一批人之一。between 常用于界定两个或多个明确对象之间的关系，此处没有列举这些对象。","difficulty":2},
+    {"stem":"第 19 空  When Will reached for the wheel, she held ____ to it.","options":["off","back","on","out"],"answer":[2],"explain":"C 正确。hold on to sth. 表示抓住某物不放。她还想用车轮教下一个人。hold back 可表示忍住或阻止，不能与这里的 to it 组成所需搭配。","difficulty":2},
+    {"stem":"第 20 空  Would you mind if I ____ the next person how to do it?","options":["explained","showed","described","suggested"],"answer":[1],"explain":"B 正确。show sb. how to do sth. 表示向某人示范怎样做。礼貌提议里用过去式 showed。若选 explained，接受说明的人前面需要有 to，如 explained to the next person how to do it。","difficulty":3},
+    {"stem":"结合来信和最后一段，用中文说明两次活动对 Noor 有什么不同的意义。再指出组织者用什么办法检验教学效果。","solution":"第一次，志愿者替 Noor 修好了轮胎，她仍然想学会自己修。第二次，她独立完成了修理，还提出为下一位参加者做示范。组织者给学员同样有故障的备用车轮，要求他们在没有帮助的情况下再修一次，以此检验他们能否独立操作。","explain":"共 4 分。第一次只得到修车服务、第二次能独立修理、主动提出帮助下一人、用同样故障且不给帮助的任务检验学习效果，各得 1 分。文中只写了她提出请求，未交代教学是否真的发生。","difficulty":3}
+  ]
+}
+]

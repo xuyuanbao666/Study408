@@ -18,7 +18,7 @@ const unique = (arr, name) => {
   }
 }
 const all = units.flatMap((u) => u.questions)
-assert.equal(units.length, 168)
+assert.equal(units.length, 248)
 unique(
   units.map((u) => u.id),
   'lesson',
@@ -92,7 +92,33 @@ for (const u of units) {
     return v
   })
 }
-assert.equal(words.length, 1000)
+assert.equal(words.length, 3000)
+words.sort((a, b) => a[0].localeCompare(b[0], 'en'))
+const manuals = load('src/labNotes')
+assert.equal(manuals.length, 60)
+for (const [i, l] of manuals.entries()) {
+  const k = 'l' + String(i + 1).padStart(2, '0')
+  assert.equal(l.id, k)
+  assert(fs.existsSync('src/labs/' + k + '.tsx'), k)
+  assert(l.goal && l.steps.length >= 3 && l.theory.length >= 2 && l.checks.length === 3, k)
+  for (const q of l.checks) {
+    assert(
+      q.stem &&
+        q.options.length === 4 &&
+        Number.isInteger(q.answer) &&
+        q.answer >= 0 &&
+        q.answer < 4 &&
+        q.explain,
+      k,
+    )
+    unique(q.options, k)
+  }
+  for (const t of l.theory) {
+    nonempty(t.title, k)
+    nonempty(t.body, k)
+  }
+}
+console.log('Labs', manuals.length, 'checks', manuals.flatMap((l) => l.checks).length)
 unique(
   words.map((w) => w[0].trim().toLowerCase()),
   'word',

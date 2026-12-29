@@ -1,0 +1,253 @@
+[
+  {
+    "id": "e23a",
+    "subject": "en",
+    "track": ["2"],
+    "group": "阅读理解",
+    "title": "职场导师的第一次示范",
+    "intro": "跟着设计新人妮娜的两次客户沟通，练习辨认例证的作用，判断一段经历能支持多强的结论。",
+    "tags": ["职场导师", "例证作用", "长难句", "推理判断", "主旨题"],
+    "minutes": 26,
+    "passage": "On her first Friday at a small design firm, Nina had coffee with the creative director. The company had matched every new employee with a senior colleague for a monthly conversation. Nina left with a reading list and an invitation to call whenever she needed advice. The following Monday, a client asked her to make a poster “more local.” She spent an afternoon trying out different colors. It never occurred to her to call the director.\n\nWhen a colleague later asked why, Nina explained that she had no trouble asking for help with a difficult task. What she couldn't do was decide whether the request was difficult or whether everyone else knew exactly what it meant. By the time she could put her problem into words, she had already sent off the poster.\n\nFor the next round of meetings, the firm kept the same pairs but changed what they brought to the table. Both people were to bring a piece of unfinished work. The more experienced designer would go first. Nina's director showed her two rough covers for a travel guide and admitted he had no idea what the editor meant by “lighter.” He then drafted a question for the editor. Did she want a brighter image or a less serious tone?\n\nA week later, another client asked Nina for a “quieter” design. Before opening her design software, she sent the client two sketches from her notebook and asked which came closer. This time the client pointed to the empty space around the title. The colors, it turned out, were fine.\n\nIt would be tempting to declare the new arrangement a success. But the firm had no record of how other newcomers handled similar requests, and Nina was gaining experience anyway. What the episode does illustrate is a difference between offering advice and making a judgment visible. A newcomer who hears “Ask if you're unsure” must still decide when to ask. Watching an experienced colleague make that decision gives her something to go on.",
+    "glossary": [
+      {"word": "match A with B", "meaning": "v. phr. 将甲与乙配对"},
+      {"word": "occur to sb.", "meaning": "v. phr. 某人想到，浮现在某人脑海中"},
+      {"word": "put ... into words", "meaning": "v. phr. 把……表达清楚"},
+      {"word": "send off", "meaning": "v. phr. 寄出，发出"},
+      {"word": "rough", "meaning": "adj. 初步的，未完成的"},
+      {"word": "draft", "meaning": "v. 起草，拟写"},
+      {"word": "tone", "meaning": "n. 风格，基调"},
+      {"word": "sketch", "meaning": "n. 草图，速写"},
+      {"word": "tempting", "meaning": "adj. 诱人的，让人很想尝试的"},
+      {"word": "episode", "meaning": "n. 一段经历，片段"},
+      {"word": "judgment", "meaning": "n. 判断，判断力"},
+      {"word": "something to go on", "meaning": "phr. 可据以判断或行动的线索"}
+    ],
+    "sections": [
+      {
+        "title": "先读两次客户要求",
+        "body": "第一遍先找时间词，把五段串起来。第一段写入职后的第一次会面和随后的任务，第二段回头解释妮娜为什么没给总监打电话，第三段转入下一轮会面，第四段出现另一位客户，第五段才是作者的评价。\n\n把两位客户的形容词并排记下。第一位要求海报更有地方特色，妮娜自己试了一个下午的配色。第二位希望设计更安静些，妮娜先发两张草图请对方挑。情境相近，行动顺序变了。"
+      },
+      {
+        "title": "长句拆解 · 困难到底在哪儿",
+        "body": "第二段 What she couldn't do was decide ... 中，句首的 What 引导主语从句，表示“她做不到的事”。主句的系动词是 was，后面的 decide 说明具体做不到什么。再看两个并列的 whether，分别引出她拿不准的两种情况。\n\n整句可译为“她拿不准的是，这个要求本身就难懂，还是别人都清楚它究竟是什么意思。”结合上句的 had no trouble，可知她碰到明确的难题时愿意求助。她卡在判断眼前的疑惑值不值得问。"
+      },
+      {
+        "title": "例题 · 为什么总监先拿出封面",
+        "body": "假设题目问“总监展示半成品，有什么教学作用？”先圈出第三段的 admitted 和 drafted。总监先承认自己也不懂编辑的意思，再把含混的 lighter 拆成画面更亮、风格更轻松两种可能，拟好问题请编辑澄清。\n\n再看第四段，妮娜换了表达方式，用两张草图让客户指认偏好。两人的共同做法是把猜测变成对方能够回答的问题。因此应选“展示如何处理不确定的要求”。“教新人制作旅游指南封面”只复述了道具，解释不了下一段。"
+      },
+      {
+        "title": "末段的结论分两层",
+        "body": "先读 tempting 后面那个很容易让人相信的判断，再看 But 引出的两条限制。公司缺少其他新人的处理记录，妮娜自己也在积累经验。因此，即使她这次问得更早，也无法据此算出制度带来的效果。\n\n接着找 does illustrate。这里 does 起强调作用，把读者的注意力引回作者肯定的那一点。单说“拿不准就问”仍把判断时机的任务留给新人。看见前辈怎样作出判断，新人才有了可以参照的过程。"
+      },
+      {
+        "title": "易错点 · 同一个词放回谁的话里",
+        "body": "第二段的 everyone else knew 出现在 whether 后面，表达妮娜的猜测。第三段的 brighter image 和 less serious tone 是总监提出的备选解释，文中没有给出编辑的答复。第四段标题周围的留白才是客户亲自指出的偏好。做细节题时，在选项旁写上“谁说的”和“确认了吗”，就能分清猜测、提议和反馈。"
+      }
+    ],
+    "cards": [
+      {"front": "It never occurred to her to call the director. 该怎样理解？", "back": "她压根没想到给总监打电话。句首 it 是形式主语，真正的主语是后面的不定式短语。"},
+      {"front": "have no trouble doing sth. 表示什么？", "back": "做某事没有困难。妮娜遇到明确的难题时，开口求助对她来说并不难。"},
+      {"front": "看到 by the time ... had already done，怎样排时间先后？", "back": "过去完成时表示已经发生的动作。妮娜先发出了海报，后来才想清楚如何描述自己的困惑。"},
+      {"front": "如何概括总监和妮娜澄清客户要求的共同做法？", "back": "把模糊要求拆成可以比较的选项，再请对方指出更接近其意图的一项。"},
+      {"front": "What the episode does illustrate 中的 does 有什么作用？", "back": "强调 illustrate，表示“这段经历的确说明了……”，引出证据足以支持的判断。"},
+      {"front": "give someone something to go on 在文中是什么意思？", "back": "给某人一个可供判断或行动的依据。这里指新人能参照前辈的做法，决定何时提问。"}
+    ],
+    "questions": [
+      {
+        "stem": "What does the opening paragraph highlight about Nina's first few days at work?",
+        "options": ["She had too little time to complete the assigned reading.", "She had access to advice but did not think of using it.", "She received conflicting instructions from two senior colleagues.", "She was expected to get approval for each color she tried."],
+        "answer": [1],
+        "explain": "B 正确。第一段 an invitation to call 表明有求助渠道，It never occurred to her 表明她当时没想到去用。阅读清单确实出现过，但文中没说有完成期限，A 添加了时间压力。",
+        "difficulty": 1
+      },
+      {
+        "stem": "According to paragraph 2, what was particularly difficult for Nina?",
+        "options": ["Judging whether the request would puzzle other people too.", "Finding a colleague who had worked for the same client.", "Admitting to others that a task was beyond her ability.", "Remembering the exact words the client had used."],
+        "answer": [0],
+        "explain": "A 正确。第二段两个 whether 表明她不清楚要求本身难懂，还是只有她没听明白。C 看似符合职场常识，但与 had no trouble asking for help with a difficult task 冲突。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What changed in the firm's next round of mentoring meetings?",
+        "options": ["New employees were paired with different senior colleagues.", "Clients were invited to comment on the final designs.", "The firm began to hold meetings every week.", "Both participants had to bring work still in progress."],
+        "answer": [3],
+        "explain": "D 正确。第三段 Both people were to bring a piece of unfinished work 对应 work still in progress。kept the same pairs 排除 A。第四段的一周后指接到另一项任务的时间，不能据此选 C。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author describe two possible meanings of “lighter” in paragraph 3?",
+        "options": ["To identify the style the editor eventually chose.", "To explain a change in the travel guide's intended audience.", "To show how an unclear instruction can be turned into a specific question.", "To compare the quality of the director's two cover designs."],
+        "answer": [2],
+        "explain": "C 正确。第三段总监从 he had no idea 走到 drafted a question，分别提出画面亮度和整体基调两种解释。文章没有交代编辑最终的选择，A 把备选解释写成了已确认的意见。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What did Nina learn from the second client's response in paragraph 4?",
+        "options": ["The space around the title mattered to the client.", "The client preferred to have the title removed.", "The client wanted her to choose softer colors.", "The space in her notebook was too limited for the design."],
+        "answer": [0],
+        "explain": "A 正确。第四段 pointed to the empty space around the title 直接点明客户在意的部分。C 是凭 quieter 猜配色，末句 The colors ... were fine 已排除这种理解。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why does the author mention that Nina “was gaining experience anyway”?",
+        "options": ["To show why the director had decided to end the meetings.", "To account for the firm's choice of a new client.", "To question whether Nina had been a newcomer at the start.", "To suggest another explanation for the change in Nina's behavior."],
+        "answer": [3],
+        "explain": "D 正确。第五段用 But 限制前一句对制度成效的判断。即便不调整会面方式，新人也会随着工作经历增长而改变做法。经验增长因此是另一种可能的解释，文中没有提到终止会面。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In the last sentence, “something to go on” most nearly means",
+        "options": ["a new task to take over.", "a reason to continue a meeting.", "a basis for making a choice.", "a promise of further training."],
+        "answer": [2],
+        "explain": "C 正确。第五段前一句提出 decide when to ask，紧接着的 that decision 回指提问时机。观看前辈做判断能给新人提供参照。B 把 go on 机械地理解成让会议继续，脱离了 decision 的语境。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which title best captures the central point of the passage?",
+        "options": ["How Client Feedback Settles Disputes over Color", "What New Designers Can Learn from Watching a Mentor Decide", "Why More Frequent Meetings Produce Better Designers", "How Reading Lists Prepare New Employees for Client Work"],
+        "answer": [1],
+        "explain": "B 正确。第三、四段展示前辈的判断过程和新人相似的行动，第五段用 making a judgment visible 概括其价值。A 和 D 都只抓住局部细节。C 既误读了调整内容，又把效果说得过于确定。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将第二段末句译成中文，并写出句中两个动作发生的先后顺序。By the time she could put her problem into words, she had already sent off the poster.",
+        "solution": "等到她能把自己的困惑说清楚时，她早已把海报发出去了。先发出海报，后想清楚怎样描述问题。",
+        "explain": "共 4 分。译出 by the time 的时间关系得 1 分，put her problem into words 译为“把自己的困惑说清楚”得 1 分，译出海报已经发出得 1 分，明确写对动作先后得 1 分。把 put ... into words 理解成已经当面问了总监会多加原文没有的动作。",
+        "difficulty": 2
+      },
+      {
+        "stem": "仅依据全文，用中文回应“妮娜的变化已经证明新导师制度有效”这一说法。写出一个可观察到的变化、两个证据局限和一个仍能成立的判断。",
+        "solution": "妮娜第一次独自试配色，后来会在打开设计软件前先请客户比较草图。公司没有其他新人处理类似要求的记录，妮娜自身的经验也在增长，因而无法确定变化应归功于制度。这个例子仍能说明，导师可以把判断何时提问的过程展示给新人，供她参照。",
+        "explain": "共 5 分。第一、四段的行动对比得 1 分，第五段的两项局限各得 1 分，指出因果关系尚未确定得 1 分，说明示范能提供判断依据得 1 分。直接断言制度无效同样超出了证据。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e23b",
+    "subject": "en",
+    "track": ["2"],
+    "group": "阅读理解",
+    "title": "二手桌子的成交之谜",
+    "intro": "从一张折叠桌的转卖过程入手，追踪咨询量、成交率和取货失败次数各自能说明什么。",
+    "tags": ["二手交易", "信息定位", "指标辨析", "词义推断", "作者态度"],
+    "minutes": 27,
+    "passage": "For several weeks, one of the most popular items on a neighborhood resale site was a folding table that nobody bought. The price seemed fair, and the photographs showed every scratch. Yet almost everyone who wrote to Amir, the owner, had the same question. Would the table fit in the trunk of a small car?\n\nAmir had listed the length and width of the table as it stood in his kitchen. It had never crossed his mind to measure it with the legs folded. Once he added those figures and a photograph of the table beside a suitcase, the stream of messages dried up. Two days later a buyer arrived in a small car and took the table away.\n\nFor the volunteers who ran the site, the silence was interesting. They had been using the number of messages per listing as a rough measure of buyer interest. By that measure, Amir's revised listing was a disappointment. From Amir's point of view, however, the best question was one he no longer had to answer.\n\nThe volunteers began inviting sellers of large items to include the measurements buyers would need for transport. At the end of the month, the volunteers compared listings for large items with and without these details. Those with measurements had attracted fewer questions per listing, yet a larger share of the items had sold. The volunteers were careful about drawing conclusions. Sellers who took the trouble to provide measurements might also have been quicker to arrange a pickup or more willing to bargain.\n\nOne volunteer suggested requiring measurements for everything on the site. But what would a buyer gain from knowing the exact size of a paperback novel? Even for furniture, a fall in messages could mean that buyers had lost interest. The volunteers decided to keep the invitation and add a different question for sellers. How often had a buyer turned up and left empty-handed because the item would not fit in the car? A drop in those wasted trips would tell them more about the value of the new information.",
+    "glossary": [
+      {"word": "resale", "meaning": "n. 转售，再出售"},
+      {"word": "scratch", "meaning": "n. 划痕，刮痕"},
+      {"word": "trunk", "meaning": "n. 汽车后备厢"},
+      {"word": "cross one's mind", "meaning": "v. phr. 被某人想到，闪过某人的脑海"},
+      {"word": "figure", "meaning": "n. 数字，数值"},
+      {"word": "dry up", "meaning": "v. phr. 逐渐减少直至停止"},
+      {"word": "listing", "meaning": "n. 商品发布信息，商品条目"},
+      {"word": "take the trouble to do sth.", "meaning": "v. phr. 费心去做某事"},
+      {"word": "pickup", "meaning": "n. 取货，提货"},
+      {"word": "bargain", "meaning": "v. 讨价还价，商议价格"},
+      {"word": "paperback", "meaning": "n. 平装书"},
+      {"word": "turn up", "meaning": "v. phr. 出现，到场"},
+      {"word": "empty-handed", "meaning": "adj. 两手空空的，一无所获的"}
+    ],
+    "sections": [
+      {
+        "title": "从开头的反常现象读起",
+        "body": "第一段把 popular 和 nobody bought 放在同一句里。有人关注，却迟迟没人买。下一步要追问的是大家在询问什么。价格看起来公道，照片连划痕都拍得清楚，反复出现的问题却是小车后备厢能否装下桌子。\n\n第二段出现两套尺寸。as it stood in his kitchen 说的是桌子在厨房里支起来时的状态，with the legs folded 说的是收起桌腿后的状态。买家要把桌子运走，第二套数字才直接回应了疑问。"
+      },
+      {
+        "title": "沿着代词和连接词找依据",
+        "body": "第二段的 those figures 指刚才提到的折叠尺寸。看到 figures，先向前找可量化的信息，再问卖家这次补上了什么。价格原先就有，也无法回答买家的运输问题。\n\n第三段的 By that measure 要回到上一句找标准，即每条商品信息收到的消息数。后面的 however 提醒你换到卖家视角。同一段安静期，按旧标准看让人失望，按卖家的体验看却省掉了反复答疑的麻烦。"
+      },
+      {
+        "title": "例题 · 成交比例大等于卖得多吗",
+        "body": "第四段说 a larger share of the items had sold。假设练习中甲组有十件商品，售出六件，乙组有四十件，售出十六件。先用各组售出件数除以各组商品总数，甲组是百分之六十，乙组是百分之四十。再比较售出件数，六件却少于十六件。\n\n所以把原文改写成“有运输尺寸的商品成交比例较高”可以成立，改写成“这一组卖出的总件数更多”则缺少依据。这组演算数字只为辨析措辞，原文没有给出具体件数。"
+      },
+      {
+        "title": "区分观察结果和原因",
+        "body": "先圈第四段的 inviting。卖家可以自行决定是否补充尺寸。再圈 might also，看看愿意补信息的人还可能有什么特点。他们也许更快安排取货，或更愿意议价，这两点都可能促成交易。\n\n做推断题时可以先问，如果两组卖家在别的方面也有差异，成交比例的差异还能全归功于尺寸信息吗？原文保留了其他解释，因此选项里的 caused 或 guaranteed 都需要额外证据。"
+      },
+      {
+        "title": "易错点 · 问清谁提议、谁决定",
+        "body": "末段先写一名志愿者建议所有商品强制填写尺寸，随后用平装小说反问这一要求是否处处有用。团队最后保留了自愿填写的做法，另问卖家有多少买家因车装不下而白跑。\n\n新问题把观察范围缩到运输不合适造成的失败。若咨询变少，既可能是信息更清楚，也可能是买家没兴趣了。若因装不下而白跑的次数减少，就更贴近补充运输尺寸的初衷。末句 would 表示预期，后续结果仍未公布。"
+      }
+    ],
+    "cards": [
+      {"front": "with the legs folded 描述的是什么状态？", "back": "桌腿收拢时的状态。with 后接名词和过去分词，folded 说明桌腿已被折起。"},
+      {"front": "The stream of messages dried up. 怎样翻译？", "back": "原先接连不断的消息渐渐停了。dry up 在这里形容消息不再涌来。"},
+      {"front": "By that measure 通常提示读者回找什么？", "back": "回找前文使用的评价标准。本文指每条商品信息收到的消息数量。"},
+      {"front": "a larger share of the items had sold 为什么未必等于 more items had sold？", "back": "前者比较售出比例，后者比较件数。两组商品总数不同，比例更高的一组也可能卖得更少。"},
+      {"front": "might also have been quicker to arrange a pickup 表达了多强的判断？", "back": "表示一种可能的解释。这些卖家也许安排取货更快，文中没有证实这一点。"},
+      {"front": "末段 those wasted trips 具体指哪些行程？", "back": "买家到场后发现车装不下商品，只好空手回去的行程。范围限于这种运输原因。"}
+    ],
+    "questions": [
+      {
+        "stem": "What did most people who contacted Amir want to know?",
+        "options": ["Whether the scratches could be removed.", "Whether Amir would accept a lower price.", "How many people could sit at the table.", "Whether they could carry the table home in a small car."],
+        "answer": [3],
+        "explain": "D 正确。第一段末句 fit in the trunk of a small car 指小车后备厢能否装下桌子。划痕和价格出现在前文，用来交代商品信息，文章没有说多数人询问这两点。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What does “those figures” in paragraph 2 refer to?",
+        "options": ["The table's original price and its resale price.", "The measurements of the table with its legs folded.", "The length and width of Amir's kitchen.", "The dimensions of the suitcase beside the table."],
+        "answer": [1],
+        "explain": "B 正确。第二段先指出卖家遗漏了 measure it with the legs folded，接着说他补上 those figures。D 混淆了照片里的参照物和被测量的物品，行李箱的尺寸没有给出。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The expression “dried up” in paragraph 2 is closest in meaning to",
+        "options": ["became more polite.", "shifted to a different topic.", "came to a stop.", "reached a wider audience."],
+        "answer": [2],
+        "explain": "C 正确。第二段以 stream 比喻不断发来的消息，第三段紧接着用 the silence 概括后来的情况，可知消息停了。B 表示仍有人发消息讨论别的话题，解释不了 silence。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Why was Amir's revised listing “a disappointment” by the volunteers' original measure?",
+        "options": ["It generated fewer messages, which the volunteers associated with weaker interest.", "It took more than a month to attract a buyer after the revision.", "It left several of the table's scratches out of the photographs.", "It required Amir to spend more time answering the same question."],
+        "answer": [0],
+        "explain": "A 正确。第三段把每条发布信息收到的消息数当作买家兴趣的粗略指标。修改后消息停了，按旧指标自然表现较差。B 把修改前的 several weeks 挪到修改后，第二段明说两天后就有人来取走桌子。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which finding is reported at the end of the month in paragraph 4?",
+        "options": ["Sellers who gave measurements received higher prices.", "A higher proportion of items listed with transport details had sold.", "More large items than small ones had been offered for sale.", "The average time needed to arrange a pickup had fallen."],
+        "answer": [1],
+        "explain": "B 正确。第四段 a larger share 对应 a higher proportion，指成交比例更高。D 借用了 quicker to arrange a pickup，但原句用 might 表示一种可能的解释，团队没有报告平均取货安排时间。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why do the volunteers consider the possibility that some sellers were more willing to bargain?",
+        "options": ["To explain why the site planned to set fixed prices.", "To show that transport costs had become the main concern.", "To argue that photographs should include a price tag.", "To identify another factor that might account for the higher share of sales."],
+        "answer": [3],
+        "explain": "D 正确。第四段先写 careful about drawing conclusions，再列举安排取货更快、更愿意议价。两者都可能让交易更容易达成，从而限制了把成交比例差异归功于尺寸信息的推断。A 所说的统一定价没有依据。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What is the function of the question about a paperback novel in paragraph 5?",
+        "options": ["To challenge the idea of requiring measurements for every item.", "To suggest that books should be removed from the site.", "To explain why buyers prefer paperbacks to larger books.", "To recommend a standard way of measuring small objects."],
+        "answer": [0],
+        "explain": "A 正确。第五段先给出 requiring measurements for everything 的提议，随后反问买平装书能从精确尺寸中得到什么好处。这个例子用来质疑规定的适用范围，B 将质疑填写要求扩大成移除商品。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which observation would most directly address the volunteers' final question about the usefulness of transport measurements?",
+        "options": ["More people viewed listings for used furniture.", "Fewer sellers lowered their prices after receiving messages.", "Fewer buyers went home without an item because it would not fit in their car.", "More buyers asked for photographs before arranging a pickup."],
+        "answer": [2],
+        "explain": "C 正确。末段 those wasted trips 专指买家到了现场才发现车装不下商品、只能空手返回。C 同时保留到场后没带走和车装不下两个条件。A 只反映浏览行为，无法判断运输问题是否减少。",
+        "difficulty": 3
+      },
+      {
+        "stem": "翻译第三段末句，并用一句中文说明 one 指代什么。From Amir's point of view, however, the best question was one he no longer had to answer.",
+        "solution": "然而，在阿米尔看来，最好的问题就是他再也不用亲自回答的问题。one 代替前面的可数名词 question，在这里指买家看过补充信息后就能自行解决的运输疑问。",
+        "explain": "共 4 分。译出卖家视角与转折得 1 分，译出 the best question 得 1 分，准确处理 no longer had to 的“不再需要”得 1 分，指出 one 的指代得 1 分。译成“不愿回答”会把必要性换成主观意愿。",
+        "difficulty": 2
+      },
+      {
+        "stem": "一名卖家说“咨询消息少了，肯定说明补充尺寸有用”。结合第三至五段，用中文写出消息减少的两种可能解释，并说明团队打算怎样进一步判断。",
+        "solution": "买家可能从尺寸信息中找到了答案，省去了询问。也可能是买家对商品失去兴趣，因而不再联系。团队打算询问卖家，有多少次买家到场后因车装不下而空手离开，再看这种白跑的次数是否减少。这个指标更直接地反映运输尺寸能否帮助买家事先判断。",
+        "explain": "共 5 分。两种解释各得 1 分，写出买家到场却没带走商品得 1 分，限定原因为车装不下得 1 分，说清该指标与事先判断能否运输的关系得 1 分。末段的 would tell 指预期，不能写成白跑次数已经下降。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

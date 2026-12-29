@@ -6,6 +6,7 @@ import {
   ChevronUp,
   Check,
   FlaskConical,
+  MonitorPlay,
   Layers,
   PenLine,
   ExternalLink,
@@ -250,6 +251,9 @@ export function LessonPage({ id }: { id: string }) {
           >
             <List />
           </button>
+          <a href={'#/videos/' + id} className="icon-btn" title="关联本机视频" aria-label="关联本机视频">
+            <MonitorPlay />
+          </a>
           <SaveTools id={id} />
           <button
             className="icon-btn type-switch"

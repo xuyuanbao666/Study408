@@ -1,0 +1,101 @@
+[
+  {
+    "id": "e27a",
+    "subject": "en",
+    "track": ["1"],
+    "group": "英译汉",
+    "title": "公交换乘与长句拆译",
+    "intro": "跟着规划人员调查一班早车，练习从五个长句中找出主干，理清从句、倒装和否定范围，再按汉语习惯重组。",
+    "tags": ["主语从句", "省略关系词", "部分倒装", "并列结构", "公共交通"],
+    "minutes": 28,
+    "passage": "For years, the first bus from my neighborhood reached the railway station at six. The first train for the city left at five to six. On the map, the two services met at the same point. In the lives of the people who worked the early shift, they never met at all.\n\nWhat the map failed to show was that a passenger who missed that train by five minutes would have to wait nearly an hour for the next one. To find out how much the mismatch mattered, a planner spent a week interviewing people at the bus stop outside the station. The passengers she most wanted to speak to, however, were precisely those she was least likely to meet there, since many of them had long since given up taking the bus.\n\nAt the city hospital she met a nurse whose older brother drove her to the station each morning and then went home to get his children ready for school. Only when the planner asked what would happen if the bus ran ten minutes earlier did she learn that the arrangement cost the nurse's brother an hour of sleep a day.\n\nThe timetable was eventually changed. Although the number of people boarding the first train hardly changed, several cars that had once pulled up outside the station every morning were no longer to be seen there.\n\nA count of train passengers alone would have suggested that little had been achieved. To measure what passengers had gained, the planner had to consider not only the journeys they now made by bus but also the journeys their relatives no longer had to make by car.",
+    "glossary": [
+      {"word": "service", "meaning": "n. 班车，交通服务"},
+      {"word": "early shift", "meaning": "n. 早班"},
+      {"word": "miss ... by five minutes", "meaning": "迟到五分钟而错过……"},
+      {"word": "mismatch", "meaning": "n. 不匹配，此处指班次衔接不上"},
+      {"word": "precisely", "meaning": "adv. 恰恰，正好"},
+      {"word": "long since", "meaning": "adv. 早已，早就"},
+      {"word": "arrangement", "meaning": "n. 安排，此处指家人每天开车送站"},
+      {"word": "board", "meaning": "v. 登上，搭乘"},
+      {"word": "pull up", "meaning": "停车，停靠"},
+      {"word": "consider", "meaning": "v. 考虑，把……纳入考量"}
+    ],
+    "sections": [
+      {"title": "先弄清两班车的时间", "body": "读开头时，先在草稿纸上写下公交到站和火车开出的时刻。five to six 是差五分到六点，即五点五十五分。公交六点才到，两条路线在地图上交会，乘客却赶不上车。这里的 met 先说地点，再说时间，第二处可译为“衔接不上”。\n\n主观题选取五句。先独立翻译，再对照下文。核对时给每个谓语找主语，另圈出表示范围和程度的词。"},
+      {"title": "例题 · 两层从句怎样落笔", "body": "看第二段首句。先把 What the map failed to show 整体看作主语，was 连接后面的表语从句。先写出“地图上看不出来的是……”。再看 that 后，主语是 a passenger，谓语是 would have to wait。夹在中间的 who 从句限定乘客，译成条件更顺。\n\n最后把 by five minutes 放回“错过火车”这一动作，把 nearly an hour 放回“等车”。合起来就是“地图上看不出来的是，乘客若晚到五分钟，错过了那班火车，就得等上将近一个小时才能坐下一班。”"},
+      {"title": "找出省略的关系词", "body": "第二段末句以 The passengers 开头，直到 were 才出现主句谓语。she most wanted to speak to 末尾的 to 缺宾语，补回的正是那些乘客。those 后面也有一处省略，meet 的宾语仍是那些乘客。两个修饰语分别有“最想”和“最不可能”，译文要保留这层反差。\n\n第三段末句先找 did she learn，把语序还原为 she learned，再把句首 Only when 译成“直到……才……”。if 从句是她提问时提出的假设。"},
+      {"title": "易错点 · 数谁，谁少跑了路", "body": "第四段的 hardly 表示“几乎没有”，不能写成“完全没有”。末段两次出现 journeys，第一次由乘客乘公交完成，第二次由亲属开车完成。no longer 修饰 had to make，表示“从此不必再跑”，并不禁止亲属开车。读回译文时，检查两处出行者是否分清。"},
+      {"title": "全文参考译文", "body": "多年来，我们小区的首班公交车六点到火车站。开往市区的首班火车五点五十五分就开了。地图上，两条线路在同一地点交会。可对上早班的人来说，这两班车从来都衔接不上。\n\n地图上看不出来的是，乘客若晚到五分钟，错过了那班火车，就得等上将近一个小时才能坐下一班。为了弄清班次衔接不上究竟有多大影响，一位交通规划人员在火车站外的公交站做了一周的访谈。可是，她最想交谈的乘客，恰恰是她最不可能在公交站遇见的人，因为其中许多人早就不乘公交车了。\n\n在市医院，她遇到一位护士。每天早晨，护士的哥哥开车送她去车站，再回家帮孩子们做好上学的准备。直到规划人员问起公交车如果提前十分钟发车会怎样，她才得知，这样安排使护士的哥哥每天少睡一个小时。\n\n后来时刻表终于改了。虽说乘坐首班火车的人数几乎没变，但从前每天早晨都在站外停靠的几辆车，如今在那里已经看不到了。\n\n如果只统计火车乘客人数，很可能会以为这次调整成效甚微。要衡量乘客得到了多少好处，规划人员既要考虑他们如今乘公交车走的那些路，也要考虑他们的亲属如今不必再开车跑的那些路。"}
+    ],
+    "cards": [
+      {"front": "five to six 和 five past six 各是几点？", "back": "前者是五点五十五分，后者是六点零五分。to 数离下一个整点还差几分钟。"},
+      {"front": "What the map failed to show was that ... 怎么分层？", "back": "What 引导主语从句，was 后是 that 引导的表语从句。可译为“地图上看不出来的是……”。"},
+      {"front": "the passengers she wanted to speak to 中，句末 to 的宾语是谁？", "back": "宾语是先行词 passengers 所指的人。可在 she 前补 whom 或 that。"},
+      {"front": "Only when ... did she learn ... 怎样还原？", "back": "先认出主句 she learned，再将 only when 的时间限制译为“直到……她才得知……”。"},
+      {"front": "no longer had to drive 与 was no longer allowed to drive 有什么区别？", "back": "前者表示不再需要开车，后者表示不再获准开车。"}
+    ],
+    "questions": [
+      {"stem": "结合首段时刻，The first train for the city left at five to six. 应怎样译？", "options": ["开往市区的首班火车六点零五分开出。", "开往市区的首班火车五点五十五分开出。", "首班火车五点五十五分从市区开出。", "开往市区的首班火车五点到六点之间开出。"], "answer": [1], "explain": "B 正确。five to six 指离六点差五分钟。for the city 表示开往市区，C 把行驶方向译反了。", "difficulty": 1},
+      {"stem": "在第二段首句 What the map failed to show was that ... 中，哪个部分是整个句子的主语？", "options": ["the map", "a passenger", "that 及其后面的从句", "What the map failed to show"], "answer": [3], "explain": "D 正确。was 前面的整个 what 从句充当主语。the map 只是该从句内部的主语，that 从句作表语。", "difficulty": 2},
+      {"stem": "怎样翻译 a passenger who missed that train by five minutes，才能保留 by 的含义？", "options": ["晚到五分钟而没赶上那班火车的乘客", "错过了那趟晚点五分钟的火车的乘客", "在五分钟内错过那班火车的乘客", "错过火车后又等了五分钟的乘客"], "answer": [0], "explain": "A 正确。by 表示相差的量。公交到站时火车已开走五分钟，文中没有说火车晚点，实际候车时间也远超五分钟。", "difficulty": 1},
+      {"stem": "The passengers she most wanted to speak to, however, were precisely those ... 中主句的谓语动词是哪一个？", "options": ["wanted", "speak", "were", "meet"], "answer": [2], "explain": "C 正确。去掉修饰 passengers 的定语从句和插入语 however，留下 The passengers were precisely those ...。wanted 属于定语从句。", "difficulty": 2},
+      {"stem": "在 since many of them had long since given up taking the bus 中，两处 since 分别起什么作用？", "options": ["先交代开始时间，再说明原因", "先引出原因，再与 long 合用表示早已", "两处都引出时间从句", "先引出让步，再交代结束时间"], "answer": [1], "explain": "B 正确。第一处解释为何难在公交站遇到这些人，第二处 long since 指在调查前很久就已如此。译为“因为其中许多人早就不乘公交车了”。", "difficulty": 2},
+      {"stem": "结合护士家人的经历，the arrangement cost the nurse's brother an hour of sleep a day 最贴切的译法是哪一项？", "options": ["护士的哥哥每天要花一小时安排睡眠。", "护士每天为兄弟的睡眠牺牲一小时。", "护士的哥哥每天开车送站恰好耗时一小时。", "这样安排使护士的哥哥每天少睡一小时。"], "answer": [3], "explain": "D 正确。cost 后先接承担代价的人，再接损失的事物。损失的是一小时睡眠，由此无法确定开车耗时。", "difficulty": 2},
+      {"stem": "A count of train passengers alone would have suggested that little had been achieved. 结合上文，怎样译出其假设语气？", "options": ["如果只统计火车乘客人数，很可能会以为这次调整成效甚微。", "独自乘坐火车的人数表明，这次调整毫无成效。", "只要统计火车乘客人数，就能证明调整已经奏效。", "当时仅有一人统计了乘客人数，他认为成效不大。"], "answer": [0], "explain": "A 正确。alone 限定统计依据，would have suggested 表示在这种假设下可能得出的判断。little 表示几乎没有多少，B 又把它绝对化了。", "difficulty": 3},
+      {"stem": "将第二段首句译成汉语，注意两处时间量。\n\nWhat the map failed to show was that a passenger who missed that train by five minutes would have to wait nearly an hour for the next one.", "solution": "地图上看不出来的是，乘客若晚到五分钟，错过了那班火车，就得等上将近一个小时才能坐下一班。", "explain": "自评共 4 分。译出地图未呈现的信息得 1 分，晚到五分钟而误车得 1 分，必须等待近一小时得 1 分，明确等的是下一班火车且语句连贯得 1 分。", "difficulty": 2},
+      {"stem": "翻译下句，保留两处对乘客的描述及其反差。\n\nThe passengers she most wanted to speak to, however, were precisely those she was least likely to meet there, since many of them had long since given up taking the bus.", "solution": "可是，她最想交谈的乘客，恰恰是她最不可能在公交站遇见的人，因为其中许多人早就不乘公交车了。", "explain": "自评共 4 分。最想与之交谈得 1 分，最不可能在公交站遇见得 1 分，保留转折和“恰恰”的反差得 1 分，说明很多人早已放弃乘公交这一原因得 1 分。", "difficulty": 3},
+      {"stem": "将下句译成汉语，分清提问中的假设和规划人员后来得知的事实。\n\nOnly when the planner asked what would happen if the bus ran ten minutes earlier did she learn that the arrangement cost the nurse's brother an hour of sleep a day.", "solution": "直到规划人员问起公交车如果提前十分钟发车会怎样，她才得知，这样安排使护士的哥哥每天少睡一个小时。", "explain": "自评共 4 分。“直到……才……”得 1 分，提问中保留提前十分钟的假设得 1 分，分清提问者和损失睡眠的人得 1 分，译准每天少睡一小时得 1 分。前文的 older brother 已交代长幼。", "difficulty": 3},
+      {"stem": "将下句译成汉语，注意人数和车辆的变化。\n\nAlthough the number of people boarding the first train hardly changed, several cars that had once pulled up outside the station every morning were no longer to be seen there.", "solution": "虽说乘坐首班火车的人数几乎没变，但从前每天早晨都在站外停靠的几辆车，如今在那里已经看不到了。", "explain": "自评共 4 分。让步关系得 1 分，首班火车乘客人数几乎没变得 1 分，几辆车从前每天早晨在站外停靠得 1 分，如今看不到这些车得 1 分。once 在此指从前。", "difficulty": 2},
+      {"stem": "翻译末句，分别写清两组出行者、交通方式和出行需要。\n\nTo measure what passengers had gained, the planner had to consider not only the journeys they now made by bus but also the journeys their relatives no longer had to make by car.", "solution": "要衡量乘客得到了多少好处，规划人员既要考虑乘客如今乘公交车走的那些路，也要考虑他们的亲属如今不必再开车跑的那些路。", "explain": "自评共 4 分。衡量受益情况这一目的得 1 分，译出两方面都要考虑得 1 分，乘客如今乘公交出行得 1 分，亲属省去开车接送的行程得 1 分。no longer had to 表示需求消失。", "difficulty": 3}
+    ]
+  },
+  {
+    "id": "e27b",
+    "subject": "en",
+    "track": ["2"],
+    "group": "英译汉",
+    "title": "自助洗衣店里的邻里交往",
+    "intro": "把一段洗衣店见闻译成自然连贯的中文，练习补出省略的动作、找准代词所指，保留叙述者推测的口吻。",
+    "tags": ["段落翻译", "指代还原", "语气强弱", "社会观察"],
+    "minutes": 23,
+    "passage": "The first time I took my washing to the new laundromat on our street, I brought a book. I expected to be left alone. Before I had finished the first page, a man asked me to keep an eye on his clothes while he went to buy some milk. When he came back, he offered to do the same for me. I had nowhere to go, but I stepped outside for a few minutes anyway. It seemed a pity to turn down the first favor anyone in the neighborhood had offered me. Over the next few weeks I noticed how often such requests were made. What struck me was how little the clothes needed watching. Most of the time the owner was only a few steps away, chatting at the door. I began to suspect that asking a stranger for a small favor was one way of giving that stranger a reason to speak to you the next time you met.",
+    "glossary": [
+      {"word": "washing", "meaning": "n. 待洗或洗好的衣物，此处指待洗的衣物"},
+      {"word": "laundromat", "meaning": "n. 自助洗衣店"},
+      {"word": "leave someone alone", "meaning": "不打扰某人，让某人独处"},
+      {"word": "keep an eye on", "meaning": "照看，帮忙看着"},
+      {"word": "offer to do", "meaning": "主动提出做某事"},
+      {"word": "turn down", "meaning": "拒绝，谢绝"},
+      {"word": "favor", "meaning": "n. 帮忙，恩惠"},
+      {"word": "strike", "meaning": "v. 给……留下深刻印象，使……感到意外"},
+      {"word": "suspect", "meaning": "v. 猜想，觉得可能"}
+    ],
+    "sections": [
+      {"title": "通读一遍，给故事分三层", "body": "第一层写第一次来洗衣店，叙述者本想独自看书，却有人来请帮忙。第二层写两个人互换角色，接着把时间推到此后几周。第三层写叙述者从反复观察中生出的猜想。翻译时用“还没……就……”“回来后”“接下来的几周”“我渐渐觉得”串起顺序。\n\n英文通篇用第一人称，译文保留“我”。开头的 washing 是带去洗的衣物，brought a book 是带了本书，两件东西不能合成“带了一本洗衣指南”。"},
+      {"title": "例题 · 谁为谁看衣服", "body": "试译 When he came back, he offered to do the same for me. 先回看上句，男子去买牛奶，请“我”照看他的衣服。接着辨认 do the same 省去了什么。此处双方互换位置，能够为“我”做的相同事情是看衣服。\n\n第一遍可以写“他回来后，主动提出为我做同样的事”。再把动作补足，改成“他回来后，主动提出也帮我看着衣服”。这样下句“我”为什么能出去就很清楚了。"},
+      {"title": "让中文读者看懂这次回礼", "body": "nowhere to go 表示没什么地方要去。anyway 承接前面的 but，可合译为“可我还是……”。下一句补说缘由，先提出这是附近头一回有人主动帮“我”，再写拒绝好意未免可惜。注意区分两个方向，ask someone for a favor 是请人帮忙，offer someone a favor 是主动帮别人。"},
+      {"title": "易错点 · 保留分寸和观察角度", "body": "how often 感叹请求很常见，how little 则强调衣服几乎用不着人看管。前后放在一起，才能看出叙述者为什么好奇。the owner 在此承接 clothes，指衣服的主人。\n\n结尾的 suspect 带有推测意味。one way 只提出一种可能，不能写成“人们请别人帮忙都是为了交朋友”。you 指泛泛的任何人，译成“你”或“彼此”都可以。"},
+      {"title": "整段参考译文", "body": "头一回拿着衣服去我们这条街上新开的自助洗衣店时，我带了本书。我以为不会有人打扰我。第一页还没看完，就有个男子说他要去买点牛奶，请我帮他看着衣服。他回来后，主动提出也帮我看着衣服。我没什么地方要去，可还是出去待了几分钟。这是附近头一回有人主动提出帮我的忙，回绝这番好意，未免有点可惜。接下来的几周里，我注意到人们常常提出这样的请求。让我意外的是，那些衣服几乎用不着人看管。大多数时候，衣服的主人就在几步开外的门口跟人聊天。我渐渐觉得，请陌生人帮个小忙，或许也能给对方一个由头，下次见面时就可以跟你搭句话了。"}
+    ],
+    "cards": [
+      {"front": "I expected to be left alone. 在带书去洗衣店的语境中如何译？", "back": "我以为不会有人打扰我。这里指独处，语气平静。"},
+      {"front": "如何区分 ask someone for a favor 和 offer to do someone a favor？", "back": "前者是请别人帮自己的忙，后者是主动提出帮别人的忙。"},
+      {"front": "遇到 do the same，怎样补出中文动作？", "back": "回看前句的动作，再核对本句的执行者和受益人。双方可能已互换位置。"},
+      {"front": "The clothes hardly need watching 和 The clothes need to be watched 有何差别？", "back": "前者是几乎不用照看，后者是需要照看。need doing 表示需要被做某事。"},
+      {"front": "I began to suspect ... 和 I was certain ... 语气有何不同？", "back": "前者是逐渐产生猜想，可译成“我渐渐觉得……也许……”。后者表示确信。"}
+    ],
+    "questions": [
+      {"stem": "结合叙述者带书去洗衣店的细节，I expected to be left alone. 最自然的译法是哪一项？", "options": ["我盼着有人把我独自留在店外。", "我担心自己会遭人遗弃。", "我以为不会有人打扰我。", "我料想自己会独自离开。"], "answer": [2], "explain": "C 正确。leave someone alone 在此表示让某人安静独处。后文有人请“我”帮忙，打破了这一预期。D 将被动结构误读为自己离开。", "difficulty": 1},
+      {"stem": "Before I had finished the first page, a man asked me to keep an eye on his clothes ... 怎样翻译能准确交代事件顺序？", "options": ["第一页还没看完，就有个男子请我帮他看着衣服。", "我刚看完第一页，就有个男子请我帮他看着衣服。", "在那男子看完第一页前，我请他帮我看着衣服。", "在我看第一页以前，那男子已经替我看好了衣服。"], "answer": [0], "explain": "A 正确。请求发生时，第一页尚未读完。B 把尚未完成的动作写成已经完成，C 和 D 都颠倒了请求者和帮忙者。", "difficulty": 1},
+      {"stem": "男子买完牛奶回来后，he offered to do the same for me 指什么？", "options": ["他主动提出也给我买点牛奶。", "他请我再照看一次他的衣服。", "他主动提出替我把衣服洗完。", "他主动提出也替我看着衣服。"], "answer": [3], "explain": "D 正确。前文“我”提供的帮助是看衣服。for me 表明现在受益者变成了“我”，买牛奶只是男子离开的缘由。", "difficulty": 1},
+      {"stem": "I had nowhere to go, but I stepped outside for a few minutes anyway. 句末 anyway 最适合怎样处理？", "options": ["无论去哪儿，我都只待几分钟。", "我没什么地方要去，可还是出去待了几分钟。", "反正我无家可归，只好出去待几分钟。", "我没有地方可去，所以在里面待了几分钟。"], "answer": [1], "explain": "B 正确。anyway 表示尽管没地方要去，仍然走了出去。C 擅自添加无家可归的背景，D 改变了转折关系和地点。", "difficulty": 2},
+      {"stem": "在 the first favor anyone in the neighborhood had offered me 中，谁主动提出帮忙，谁接受好意？", "options": ["附近有人主动提出帮“我”的忙，“我”接受好意。", "“我”主动提出帮附近居民的忙，对方接受好意。", "洗衣店老板请全街居民帮忙，居民答应了。", "“我”请一位邻居帮忙，他拒绝了。"], "answer": [0], "explain": "A 正确。favor 后省略了关系词，anyone in the neighborhood 是 had offered 的主语，me 是接受好意的人。不要把男子第一次求助与随后回礼混在一起。", "difficulty": 2},
+      {"stem": "怎样理解 What struck me was how little the clothes needed watching. 中的 how little？", "options": ["衣物的数量少得出奇。", "看衣服的人很少。", "那些衣服几乎用不着人看管。", "衣服的主人几乎没有时间看衣服。"], "answer": [2], "explain": "C 正确。how little 说明需要看管的程度很低，the clothes 是 needed 的主语。下句解释了原因，衣服的主人通常就在几步开外。", "difficulty": 2},
+      {"stem": "Most of the time the owner was only a few steps away, chatting at the door. 哪项译文最符合上句谈论衣物的语境？", "options": ["大多数时候，店主都在几步外跟衣服的主人聊天。", "大多数时候，衣服的主人就在几步开外的门口跟人聊天。", "大多数时候，房东走了几步，来到门口聊天。", "大多数时候，顾客只要聊几句便会离开。"], "answer": [1], "explain": "B 正确。owner 承接衣物，a few steps away 交代距离，chatting 补充同时正在做的事情。A 增添了没有出现的店主。", "difficulty": 2},
+      {"stem": "怎样处理末句中的 I began to suspect 和 one way，才符合作者的语气？", "options": ["我终于证实，人们唯一的办法就是……", "我一直怀疑，这种做法根本无法……", "我早就知道，所有人都必须这样才能……", "我渐渐觉得，这或许也是一种……的办法。"], "answer": [3], "explain": "D 正确。began 表示想法逐渐出现，suspect 表示推测，one way 允许还有其他办法。A 和 C 把推断写成定论，B 无端加入否定。", "difficulty": 2},
+      {"stem": "有人把下句译为“我终于明白，陌生人帮你忙只是为了让你下次主动找他说话”。请改译，并说明两处主要问题。\n\nI began to suspect that asking a stranger for a small favor was one way of giving that stranger a reason to speak to you the next time you met.", "solution": "我渐渐觉得，请陌生人帮个小忙，或许也能给对方一个由头，下次见面时就可以跟你搭句话了。\n\n原译把猜想写成了定论，又把“你请对方帮忙，对方下次可以跟你说话”倒成了“对方帮忙，你下次主动说话”。“只是为了”还把一种可能写成了唯一目的。", "explain": "自评共 5 分。保留逐渐产生猜想的语气得 1 分，译清谁请求谁帮忙得 1 分，译清下次相遇时谁向谁开口得 1 分，指出原译中任意两处具体问题各得 1 分。", "difficulty": 3},
+      {"stem": "将所附洗衣店见闻全文译成一段通顺的汉语。译完检查双方互相照看衣物的顺序，以及末句的推测语气。", "solution": "头一回拿着衣服去我们这条街上新开的自助洗衣店时，我带了本书。我以为不会有人打扰我。第一页还没看完，就有个男子说他要去买点牛奶，请我帮他看着衣服。他回来后，主动提出也帮我看着衣服。我没什么地方要去，可还是出去待了几分钟。这是附近头一回有人主动提出帮我的忙，回绝这番好意，未免有点可惜。接下来的几周里，我注意到人们常常提出这样的请求。让我意外的是，那些衣服几乎用不着人看管。大多数时候，衣服的主人就在几步开外的门口跟人聊天。我渐渐觉得，请陌生人帮个小忙，或许也能给对方一个由头，下次见面时就可以跟你搭句话了。", "explain": "自评共 10 分。带书和独处的预期占 1 分，男子去买牛奶并请人看衣服占 1 分，男子回礼和“我”出门占 2 分，接受好意的缘由占 1 分，随后几周请求频繁却几乎无需看管及其原因占 2 分，末句的请求者、下次搭话的人和推测语气占 2 分，全文指代清楚、衔接自然占 1 分。", "difficulty": 3}
+    ]
+  }
+]

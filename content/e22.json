@@ -1,0 +1,536 @@
+[
+  {
+    "id": "e22a",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "公共图书馆里的空座",
+    "intro": "从一把空椅子追踪图书馆改造中的利益取舍，练习区分观察、假设与作者认可的结论。",
+    "tags": [
+      "主旨归纳",
+      "隐含假设",
+      "让步转折",
+      "指代判断",
+      "公共空间"
+    ],
+    "minutes": 25,
+    "passage": "A vacant chair, to a library manager with a waiting list for meeting rooms, looks rather like an invitation. Put six such chairs together, add a door, and another reading area can be offered to groups. The arithmetic is attractive. Its weakness lies in the assumption that a chair which is empty at the moment of inspection has served no purpose.\n\nConsider a branch where a long table by the windows is seldom more than half full. Regulars leave a chair between themselves and the next reader. Asked why, one says she is working through a letter from the tax office. Another is composing a job application. Neither would object to sharing the table. What they are reluctant to share is the page.\n\nThere is an obvious remedy. Give anyone handling personal matters the use of a small room. Yet to book one at this branch you must supply a name and choose a time, often several days ahead. For a visitor who has just opened an alarming envelope on the bus, the chief attraction of the table may be that it asks no questions and keeps no calendar. A room can offer greater privacy once you are inside it and less freedom to decide when to go in.\n\nBefore approving the conversion, the manager tries a modest experiment. On alternate afternoons she places low screens between adjacent seats. More people then sit side by side, but several move away from the windows, complaining that the screens cut off the view. A count confined to the table would register the newcomers while telling the manager little about the readers who had moved or what they had lost.\n\nA group turned away for lack of a room has a claim on the library too. The point of attending to the spaces between readers is to make both claims visible. Only then can the manager ask a useful question. Which of the things people now do here would become difficult to do elsewhere in the building?",
+    "glossary": [
+      {
+        "word": "vacant",
+        "meaning": "adj. 空着的，未被占用的"
+      },
+      {
+        "word": "inspection",
+        "meaning": "n. 检查，巡视"
+      },
+      {
+        "word": "branch",
+        "meaning": "n. 分馆，分支机构"
+      },
+      {
+        "word": "regulars",
+        "meaning": "n. 常客，常来的读者"
+      },
+      {
+        "word": "work through",
+        "meaning": "phr. v. 仔细读懂，逐步处理"
+      },
+      {
+        "word": "be reluctant to",
+        "meaning": "不情愿做某事"
+      },
+      {
+        "word": "remedy",
+        "meaning": "n. 解决办法，补救措施"
+      },
+      {
+        "word": "conversion",
+        "meaning": "n. 改造，改变用途"
+      },
+      {
+        "word": "on alternate afternoons",
+        "meaning": "每隔一天下午"
+      },
+      {
+        "word": "adjacent",
+        "meaning": "adj. 相邻的，紧挨着的"
+      },
+      {
+        "word": "be confined to",
+        "meaning": "限于，局限于"
+      },
+      {
+        "word": "register",
+        "meaning": "v. 记录，显示"
+      },
+      {
+        "word": "turn away",
+        "meaning": "phr. v. 拒绝接待，使不得其门而入"
+      },
+      {
+        "word": "have a claim on",
+        "meaning": "对……有正当要求，有理由获得……的照顾"
+      }
+    ],
+    "sections": [
+      {
+        "title": "先看谁想改造，谁还在犹豫",
+        "body": "首段先借管理者的眼睛看阅览区。会议室有人排队，阅览区却有空座，把座椅围起来再加一道门，似乎就多了一间可供团体使用的房间。读到 The arithmetic is attractive，先把它记作“这笔账看起来很划算”。紧接着的 Its weakness 才引出作者要检查的前提。\n\n末段的 too 很关键。作者承认团体也有正当需要。全文在追问改造会牺牲哪些难以替代的用途，读成作者要保住每一把空椅子，就替他做了尚未做出的决定。"
+      },
+      {
+        "title": "例题 · 怎样还原隐含假设",
+        "body": "假设题目问“管理者为什么觉得可以直接拿走空椅子”，先摘出可观察的事实，即巡视时没人坐。再写出计划要成立所需的判断，即挪走椅子不会影响原来的使用者。把两句连起来，缺的一步是“无人落座就没有发挥作用”。\n\n用第二段做反向检验。两位读者愿意共用长桌，却不想让邻座看到税务信件或求职材料。空椅子隔出距离，即使无人落座也在发挥作用。由此可排除“读者反感与陌生人同桌”，原文明确说两人都不介意。"
+      },
+      {
+        "title": "长句精读 · 隐私和自由分别指什么",
+        "body": "第三段末句用一个 offer 同时带出 greater privacy 和 less freedom。前者受 once you are inside it 限定，后者由 to decide when to go in 说明。可以译成“进了独立房间，隐私保护会更好，但什么时候能进去，自己反倒不大能做主。”\n\n上文写公交车上刚拆开信封的人，正好解释第二项代价。此人临时需要一个座位，预约却往往要提前几天。桌子“不问问题，也不看日程”是拟人，分别对应登记姓名和选定时段。"
+      },
+      {
+        "title": "易错点 · 坐得更近就算成功吗",
+        "body": "第四段把视线从桌边移到窗边。加隔板后，更多人愿意挨着坐，同时有几位读者因视野受阻而换了位置。观察范围只到这张桌子，便很难知道离开的人去了哪里，又失去了什么。原文只说他们离开窗边，不能推成他们离开图书馆。\n\n做评价题时，把结论中的范围圈出来。“有人愿意坐得更近”有直接依据。“全馆能容纳更多人”还需要全馆数据。“读者普遍更满意”还要了解换座者和其他人的体验。三句话需要的证据逐级增加。"
+      },
+      {
+        "title": "回读结尾 · 把问题变成调查",
+        "body": "末句的 elsewhere in the building 把比较限定在馆内。试着替馆长列两项调查。临时办事的人在哪里还能随到随坐，且不用担心旁人看到材料？等候会议室的团体在馆内是否还有合适场地？两边都问，才落实了 both claims。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "首段 The arithmetic is attractive 在语境中如何理解？",
+        "back": "把闲置座位改作团体用房，这笔账看上去划算。下一句转而质疑这种计算的前提。"
+      },
+      {
+        "front": "第二段 Neither would object to sharing the table 是什么态度？",
+        "back": "两个人都不介意共用长桌。neither 否定的是 object to，后面的 sharing 是动名词。"
+      },
+      {
+        "front": "What they are reluctant to share is the page. 如何划分主干？",
+        "back": "What 引导的整个从句作主语，is 是系动词，the page 作表语，指纸上的私人内容。"
+      },
+      {
+        "front": "on alternate afternoons 与 every afternoon 有何区别？",
+        "back": "前者指隔一天下午做一次，后者指每天下午都做。"
+      },
+      {
+        "front": "a group turned away for lack of a room 中 turned away 修饰谁？",
+        "back": "修饰 a group，相当于 that has been turned away，指因无房可用而未获接待的团体。"
+      },
+      {
+        "front": "Only then can the manager ask ... 为什么 can 提前？",
+        "back": "Only 修饰时间状语 then 并置于句首，主句部分倒装。语义是满足前面的条件后，管理者才有条件发问。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What assumption makes the proposed conversion seem attractive in the opening paragraph?",
+        "options": [
+          "Most groups need no more than six seats.",
+          "A seat without an occupant contributes nothing to readers.",
+          "More readers visit the branch than the manager realizes.",
+          "Readers who need privacy usually reserve rooms."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第1段最后一句把假设直接写成 empty at the moment of inspection 与 has served no purpose 的联系。A 把随手举出的六把椅子当成团体人数调查结果。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The tax letter and the job application are mentioned to illustrate why some readers",
+        "options": [
+          "prefer written advice to talking to a librarian.",
+          "need to spread several documents across a table.",
+          "find it difficult to work in natural light.",
+          "value a little distance from the next person."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第2段先说常客会隔开一个座位，再写两份私人材料，最后以 the page 点明读者不愿旁人看到内容。B 看似符合使用桌子的情境，却没有材料需要摊开的依据。",
+        "difficulty": 1
+      },
+      {
+        "stem": "In paragraph 3, the table “keeps no calendar” in the sense that it",
+        "options": [
+          "can be used without arranging a visit in advance.",
+          "is available even when the branch is closed.",
+          "allows a reader to remain for as many hours as desired.",
+          "is reserved for people with urgent paperwork."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第3段前文说预约要 choose a time，通常得提前几天，拟人句与之对应。C 把是否预约换成每次能用多久，文中没有讨论时长限制。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why does the author describe a visitor opening an envelope on a bus?",
+        "options": [
+          "To show how easily documents can be read in public.",
+          "To explain why the branch should extend its opening hours.",
+          "To show how a need for privacy can arise at short notice.",
+          "To suggest that anxious visitors prefer company."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第3段 just opened 与 several days ahead 构成时间反差。一个人刚收到令人不安的消息，可能当下就想找地方处理。A 的公共场所来自故事场景，偏离了预约限制这一论点。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What did the manager learn from trying low screens?",
+        "options": [
+          "Groups were willing to use the long table as a meeting room.",
+          "Seats away from the windows attracted more readers on ordinary days.",
+          "The readers who moved had finished their work earlier than usual.",
+          "Some readers accepted closer seating while others missed the view."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第4段 but 前后分别是 more people then sit side by side 和有读者抱怨隔板挡住视野。B 将试验时的换座现象推广到了平日。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Which additional evidence would most directly address the weakness of a count confined to the table?",
+        "options": [
+          "How much it would cost to turn the reading area into a meeting room.",
+          "Where readers who moved ended up and how well those places suited them.",
+          "How often readers at the table look up from their work.",
+          "How many people pass the branch on each trial afternoon."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第4段末句点出遗漏的是 the readers who had moved 和 what they had lost，分别追踪去向和新座位是否合用才补得上。C 仍然只看留在桌边的人。",
+        "difficulty": 3
+      },
+      {
+        "stem": "What does “both claims” in the last paragraph refer to?",
+        "options": [
+          "The wishes of readers handling tax letters and those applying for jobs.",
+          "The needs of readers who rely on spacing and groups seeking a room.",
+          "The advantages of admitting visitors by name and by appointment.",
+          "The manager’s reasons for installing screens and for removing them."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第5段先写因缺房被拒的团体，再回到座位间距，把两类需求放到一起。A 中的两个人同属希望保护纸面隐私的一方，不能解释末段的 too。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which finding would provide the strongest support for converting the window area under the author’s proposed test?",
+        "options": [
+          "The waiting list is longest during the branch’s busiest hours.",
+          "New partitions would cost less than the manager had expected.",
+          "Another equally suitable walk-in reading area has spare seats, while groups have no alternative room.",
+          "Most readers interviewed at the window table have never booked a room."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第5段问馆内其他地方能否替代现有用途。C 同时给出随到随用的等效替代区和团体无其他房间两项信息。A 只表明需求出现的时段，无法估计改造对散客的影响。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which title best captures the author’s main concern?",
+        "options": [
+          "What an Empty Library Chair May Be Doing",
+          "How to Shorten the Wait for Library Rooms",
+          "Why a Window Seat Improves Concentration",
+          "A Case for Booking Every Library Seat"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第1段提出空座是否无用，第2至4段用隐私、预约和隔板试验回答，第5段提出比较替代场所的办法。B 只涉及引子，C 增添了注意力改善这一未经论证的效果。",
+        "difficulty": 2
+      },
+      {
+        "stem": "将第4段末句译成中文，译出计数范围和两类被遗漏的信息。A count confined to the table would register the newcomers while telling the manager little about the readers who had moved or what they had lost.",
+        "solution": "如果只统计这张桌子的使用人数，管理员能看到有新读者来坐，却很难从数字中了解那些换了座位的读者的情况，也难以知道他们因此失去了什么。",
+        "explain": "共4分。confined to the table 限定统计范围，1分。register the newcomers 译出能记录新来者，1分。while 译出对照，且 telling ... little 体现信息不足，1分。并列译出换座的人及其损失，1分。不能把 moved 译为搬家。",
+        "difficulty": 3
+      },
+      {
+        "stem": "用中文概括第3段中独立房间的一个好处和两项使用条件，再说明这些条件为何可能使窗边长桌仍有价值。",
+        "solution": "独立房间能让使用者获得更好的隐私保护。但预约者须提供姓名，还要选定使用时间，常常得提前几天。一个临时需要处理私人材料的人可以直接使用有空位的长桌，既无须为此登记姓名，也无须预先约好时间。",
+        "explain": "共4分。由 greater privacy 找到好处，1分。由 supply a name 和 choose a time 各得1分。联系 just opened 或 keeps no calendar 解释临时需求与预约之间的冲突，1分。",
+        "difficulty": 2
+      }
+    ]
+  },
+  {
+    "id": "e22b",
+    "subject": "en",
+    "track": [
+      "1"
+    ],
+    "group": "阅读理解",
+    "title": "街道噪声该如何评估",
+    "intro": "跟着一场货运时间调整引发的争论，辨认类比的作用，分析统计指标遗漏的信息和作者建议的边界。",
+    "tags": [
+      "类比论证",
+      "观点推断",
+      "虚拟语气",
+      "词义猜测",
+      "噪声评估"
+    ],
+    "minutes": 26,
+    "passage": "Imagine that a town persuades a freight depot to replace a series of late deliveries with a single convoy. A month later, the council's noise map shows much the same shade of orange along the approach road. At a public meeting, however, a resident announces that she can at last watch a film from beginning to end. Has the map failed?\n\nThe council assigns each street to one of six colour bands on the basis of its average recorded sound level over the evening. The map was designed to help officials decide which streets merited closer attention. Expecting it to settle a dispute about the timing of interruptions is a little like consulting a monthly rainfall total to find out whether a picnic was spoilt.\n\nThe resident works early shifts. Under the new arrangement the lorries pass her house in a bunch before she settles down to watch television. Across the street a music teacher gives his last lesson just as the convoy arrives. He used to pause occasionally to let a lorry go by. Now he has begun to turn pupils away from that particular slot. Each neighbour has a perfectly good reason for thinking the council has made a considerable difference.\n\nSuppose officials try to resolve the matter by counting complaints. The teacher has sent several detailed letters. His former pupils, who now take lessons elsewhere, have sent none. Were he to give up the evening class altogether, the council might eventually receive fewer letters still. On paper, the problem would appear to be solving itself.\n\nFor the next trial, officials could ask a sample of households to keep a record of activities planned, interrupted and abandoned, alongside a log of vehicle movements. They should include households that have never written to the council. Such records would scarcely tell a town how to weigh a music lesson against a quiet evening in. They would, however, oblige it to acknowledge the choice it was making, even if the street never changed colour.",
+    "glossary": [
+      {
+        "word": "freight depot",
+        "meaning": "n. 货运站，货物集散处"
+      },
+      {
+        "word": "convoy",
+        "meaning": "n. 结队行驶的车队"
+      },
+      {
+        "word": "approach road",
+        "meaning": "n. 通往某处的道路"
+      },
+      {
+        "word": "band",
+        "meaning": "n. 数值区间，等级"
+      },
+      {
+        "word": "merit",
+        "meaning": "v. 值得，应当得到"
+      },
+      {
+        "word": "settle a dispute",
+        "meaning": "解决争议"
+      },
+      {
+        "word": "shift",
+        "meaning": "n. 轮班，班次"
+      },
+      {
+        "word": "lorry",
+        "meaning": "n. 卡车，货车"
+      },
+      {
+        "word": "in a bunch",
+        "meaning": "成群地，集中在一起"
+      },
+      {
+        "word": "slot",
+        "meaning": "n. 排定的时段"
+      },
+      {
+        "word": "give up",
+        "meaning": "phr. v. 放弃，停止"
+      },
+      {
+        "word": "log",
+        "meaning": "n. 按时间记载的记录，日志"
+      },
+      {
+        "word": "scarcely",
+        "meaning": "adv. 几乎不，很难"
+      },
+      {
+        "word": "weigh A against B",
+        "meaning": "权衡甲与乙，比较两者的重要性"
+      },
+      {
+        "word": "a quiet evening in",
+        "meaning": "在家安静度过的夜晚"
+      }
+    ],
+    "sections": [
+      {
+        "title": "首段的疑问要由哪一段回答",
+        "body": "货车集中通行后，地图上的街道仍是差不多的橙色，居民却说终于能一口气看完电影。作者顺势问地图失灵了吗？先别急着选边。第二段解释，颜色取决于整个晚间的平均声级，而且数值还要归入六个档次。颜色相近，不能推出读数完全相等，更无法据此还原每辆车经过的时间。\n\n地图原本用来帮助官员判断哪些街道值得细查。居民关心的是哪段活动会被打断。这两个问题可以同时得到真实的回答。"
+      },
+      {
+        "title": "例题 · 用对应关系解类比题",
+        "body": "第二段为什么突然提到野餐？先从熟悉的一边下手。月降雨总量告诉你当月一共下了多少雨，野餐会不会泡汤，却要看野餐时有没有下雨。即便两个月总雨量相同，一个月的雨落在出门那天，另一个月的雨都下在别的日子，结果就可能不同。\n\n回到文章，月降雨总量对应晚间平均声级，野餐对应一项有具体时段的活动。共同点是汇总信息缺少活动发生时的细节。若选项声称平均值和总量的计算方法相同，便把功能上的相似误读成了数学上的等同。"
+      },
+      {
+        "title": "两户人家 · 把时间放回句子里",
+        "body": "第三段的 before 和 just as 决定了谁受益。车队在女居民坐下看电视前驶过，她免去了中途暂停的麻烦。音乐老师上最后一节课时车队恰好经过，他过去偶尔停一下就好，如今已开始拒绝在这个时段接收学生。\n\n末句 a considerable difference 只说影响很大，没有说影响一定好。两个人可以对变化的分量看法一致，对变化的好坏评价相反。"
+      },
+      {
+        "title": "易错点 · 没写信的人去了哪里",
+        "body": "第四段把观察对象从信件移到已经换地方上课的学生。他们没投诉，活动安排却已改变。Were he to give up ... 可以还原为 If he were to give up ...，表示假设。老师已经开始拒收这个时段的学生，彻底停掉晚课则仍是设想。\n\n假如课程从此消失，相关投诉也许随之减少。损失发生在放弃课程的那一刻，之后的信件统计却很难再反映这项损失。读到 On paper，要留意账面改善与实际处境的差距。"
+      },
+      {
+        "title": "末段的建议能解决多少问题",
+        "body": "把住户日记与车辆通行记录按时间对照，可以检查原定活动是否被打断，甚至被取消。样本还须包括从未写过投诉信的家庭。末两句先用 scarcely 限定日记的能力，再用 however 指出它的用处。日记能让决策者看清谁得谁失，至于一堂音乐课和一个清静的夜晚孰轻孰重，仍需人来判断。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "文中 assigns each street to one of six colour bands 表示什么？",
+        "back": "按平均声级把每条街归入六个颜色档次中的一个。地图颜色只表示所属档次，看不出档内的细微变化。"
+      },
+      {
+        "front": "which streets merited closer attention 中 merit 是什么词性和含义？",
+        "back": "动词，意为“值得”。整个从句是“哪些街道值得进一步关注”。"
+      },
+      {
+        "front": "如何理解 the lorries pass her house in a bunch？",
+        "back": "货车集中成队从她家门前经过。in a bunch 描述车辆集中出现，与过去分散通行相对。"
+      },
+      {
+        "front": "Were he to give up the evening class ... 怎样恢复正常语序？",
+        "back": "If he were to give up the evening class ...，意为“假如他停掉晚课”。这是将来可能出现的情形。"
+      },
+      {
+        "front": "On paper 在投诉统计的例子中暗示什么？",
+        "back": "单看记录似乎有所改善。原有活动如果已经被迫停止，投诉也可能减少，实际损失却不会因此消失。"
+      },
+      {
+        "front": "weigh a music lesson against a quiet evening in 怎样断句？",
+        "back": "weigh A against B 意为权衡两者。B 是 a quiet evening in，其中 in 表示待在家里。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "What prompts the question “Has the map failed?” in paragraph 1?",
+        "options": [
+          "A road is missing from a recently published map.",
+          "Officials and the depot disagree about the number of deliveries.",
+          "A resident reports a clear improvement that the map barely reflects.",
+          "A council meeting is interrupted by a convoy outside."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第1段 much the same shade of orange 与 at last watch a film from beginning to end 形成反差，提出了地图能否体现生活变化的问题。B 所说的送货数量争议并未出现。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What was the noise map originally intended to do?",
+        "options": [
+          "Identify streets that might warrant further investigation.",
+          "Set a limit on the number of vehicles in each convoy.",
+          "Determine which household had the strongest complaint.",
+          "Locate the quietest time of the evening on each street."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第2段 which streets merited closer attention 对应 warrant further investigation，都是筛选值得细查的街道。D 需要分时段资料，恰是单一晚间平均值缺少的内容。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The comparison with a picnic is used to show that",
+        "options": [
+          "rainfall records tend to be more accurate than traffic records.",
+          "a summary for a long period can miss what happened at a particular time.",
+          "local knowledge makes measurements of weather unnecessary.",
+          "unusual events are best excluded from official averages."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第2段 monthly rainfall total 缺少野餐时段的降雨细节，正如晚间均值无法确定某项活动受干扰的时间。A 比较测量准确度，原文比较的是汇总数据能回答哪类问题。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The word “slot” in paragraph 3 is closest in meaning to",
+        "options": [
+          "a place for a vehicle to stop.",
+          "a period set aside for a lesson.",
+          "an opening for a new teacher.",
+          "a route assigned to the depot."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。第3段 that particular slot 的 that 回指 his last lesson 与车队到达重合的时段。C 中 opening 也是 slot 的可能含义，但句中拒收的是学生，语境没有教师职位空缺。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What do the resident and the music teacher have in common?",
+        "options": [
+          "They both find that the new timetable has substantially affected their routines.",
+          "They have both adjusted their work schedules to avoid the convoy.",
+          "They have both asked the depot to move deliveries to a later hour.",
+          "They both regard occasional interruptions as preferable to one long interruption."
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。第3段末句 Each neighbour 和 a considerable difference 点明共同点。女居民能看完电影，老师却难以上课。D 或许符合老师的经历，却与女居民因车辆集中经过而获益的情节不符。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why does the author draw attention to the teacher’s former pupils?",
+        "options": [
+          "Their departure explains why the council first changed delivery times.",
+          "Their letters contain more precise information than the teacher’s letters.",
+          "Their new lessons offer a way to measure noise on another street.",
+          "Their silence in the complaint records conceals a change they have made."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第4段 who now take lessons elsewhere 表明学生换了地点，have sent none 表明他们没有写信。把两处合读才能看出只统计投诉会漏掉受影响的人。B 与 none 直接冲突。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which development would best illustrate the author’s concern about a problem appearing to solve itself “on paper”?",
+        "options": [
+          "Officials receive two reports of the same passing lorry.",
+          "Residents stop writing after a quieter route is introduced.",
+          "Complaints fall because the activity disrupted by the trucks has ceased.",
+          "A teacher submits a new letter with a detailed timetable."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第4段假设老师彻底停掉晚课，之后投诉可能更少。表面好转来自受干扰活动消失。B 中路线真正变得安静，缺少这种账面改善掩盖损失的反差。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which design most closely follows the proposal for the next trial?",
+        "options": [
+          "Ask previous complainants to rate each evening and average their scores.",
+          "Add more colour bands to the map while retaining a single average for each evening.",
+          "Ask the music teacher to count passing vehicles during the lessons he still gives.",
+          "Match vehicle logs with planned and actual activities in households with and without a complaint history."
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。第5段同时要求活动记录、车辆通行日志，以及纳入从未投诉过的家庭。A 仍只调查投诉者，C 只看仍在进行的课程，B 提高了分档精度却没有补上时段和活动信息。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What is the author’s view of the proposed household records?",
+        "options": [
+          "They can decide which evening activity deserves priority.",
+          "They are useful only when the map changes colour as well.",
+          "They can reveal trade-offs that officials must still judge for themselves.",
+          "They are likely to be less informative than a count of letters."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。第5段 scarcely tell a town how to weigh 限定了资料的作用，however 后的 acknowledge the choice 肯定其价值。A 把揭示取舍夸大为替人决定孰轻孰重，B 则与 even if 相反。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将第4段中的两句话译成中文，注意假设语气和作者的保留态度。Were he to give up the evening class altogether, the council might eventually receive fewer letters still. On paper, the problem would appear to be solving itself.",
+        "solution": "假如他彻底停掉晚课，市政委员会日后收到的信件可能还会更少。单从记录上看，这个问题似乎正在自行消失。",
+        "explain": "共4分。Were he to 译出假设，1分。altogether 译出彻底停课，1分。might 和 fewer ... still 译出可能进一步减少，1分。On paper 和 appear 译出表面现象，1分。不能把停课写成既成事实。",
+        "difficulty": 3
+      },
+      {
+        "stem": "设一户家庭原计划晚上七点让孩子在家练琴，因预计车队会在此时经过而取消。家长没有投诉。依据末段建议，用中文写出调查时应补记的两类信息，并说明只记“练琴被打断的次数”会漏掉什么。",
+        "solution": "第一类是家庭活动记录，应写明原计划晚上七点练琴、实际已取消以及取消的原因。第二类是车辆通行记录，应核对车队实际经过的时刻。练琴没有开始，被打断的次数就是零，但家庭已经放弃了一次练琴机会。",
+        "explain": "共4分。写出计划活动及时间，1分。写出放弃活动的事实，1分。提出核对车辆实际通行时间，1分。说明零次中断也可能伴随活动损失，1分。题中只说预计车队经过，不能直接认定车队确实在七点到达。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

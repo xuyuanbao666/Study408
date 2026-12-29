@@ -1,0 +1,104 @@
+[
+  {
+    "id":"e24a",
+    "subject":"en",
+    "track":["2"],
+    "group":"阅读理解",
+    "title":"通勤路上的休息时间",
+    "intro":"跟随两位同事的下班经历，练习用对照找出原因，区分作者认可的做法与作者反对的推论。",
+    "tags":["人物对照","指代题","推理判断","作者态度","长句精读"],
+    "minutes":28,
+    "passage":"When the magazine moved its offices closer to her home, Nina expected to enjoy the extra half hour each evening. She had spent years complaining about the crowded train. Yet a month after the move, she found herself sitting on the steps outside her apartment, sometimes for ten minutes, before going in. What had she lost along with the journey?\n\nOn the train, Nina used to put her phone in her bag as soon as the doors closed. She would watch the backs of houses go by and occasionally wonder what the owners grew in their narrow gardens. By the time she reached her stop, a sentence she had been trying to improve all afternoon could usually wait until morning. Now she was still turning it over in her mind as she opened her front door.\n\nHer colleague Leo had taken the same train. For him the shorter journey was a relief. He used to spend the ride checking for messages from the nursery and working out who could collect his son if the train was late. A walk of ten minutes now got him there well before closing time. For the first time in years, he could afford to stop and look in a shop window.\n\nNina tried walking home by way of the park. At first she filled the walk with recorded talks on editing. She arrived home with fresh ideas for the magazine and very little interest in hearing about her partner's day. Only when she left her earphones in her pocket did the longer route begin to serve its purpose. Some evenings she simply sat by the pond for five minutes.\n\nIt would be odd to conclude that employers should put more miles between people and their homes. What Nina missed was an interval in which nobody, including Nina herself, expected her to get anything done. For Leo, cutting the journey short made just such an interval possible. Before we suggest ways to put every spare minute to work, we might ask what that minute is already doing for us.",
+    "glossary":[
+      {"word":"along with","meaning":"prep. 和……一起，随同"},
+      {"word":"occasionally","meaning":"adv. 偶尔"},
+      {"word":"turn sth. over in one's mind","meaning":"反复琢磨某事"},
+      {"word":"relief","meaning":"n. 宽慰，负担的减轻"},
+      {"word":"nursery","meaning":"n. 托儿所"},
+      {"word":"work out","meaning":"phr. v. 想出，安排好"},
+      {"word":"afford to do sth.","meaning":"有条件做某事，文中指有时间做某事"},
+      {"word":"by way of","meaning":"prep. 途经，取道"},
+      {"word":"serve its purpose","meaning":"达到预期目的"},
+      {"word":"interval","meaning":"n. 间歇，一段间隔时间"},
+      {"word":"cut sth. short","meaning":"缩短某事的持续时间"},
+      {"word":"put sth. to work","meaning":"让某物发挥作用，利用某物"}
+    ],
+    "sections":[
+      {"title":"先抓住台阶上的十分钟","body":"第1段把预期和结果放在一起。妮娜多年来一直抱怨车厢拥挤，杂志社搬近后，每晚能省出半小时。按常理，她该高高兴兴进门，实际却在门外台阶上坐了很久。Yet 标出转折，末句追问她随车程一起失去了什么。先把这个问题留着，回读时找能解释她为何迟迟不进门的句子。\n\n留意数字的对象。半小时是省下的时间，十分钟是有时在门外坐的时间。原文没说旧车程总共只有半小时。"},
+      {"title":"把两个人的新旧行程排在一起","body":"第2段先写妮娜过去收起手机，看窗外的房屋和花园。到站时，她已经愿意把改句子的事放到明早。搬迁后，她进门时还在斟酌那句话。第3段的利奥以前得盯着托儿所的消息，担心火车晚点，盘算谁能接孩子。现在他提前到达，沿途还有闲心看橱窗。\n\n同一班车给两人带来的体验不同。比较时可以在每人的名字下各写两个词，分别记录过去和现在要操心的事。这样就能看出，时间变短对两人的影响恰好相反。"},
+      {"title":"例题 · 只把回家的路走长就够了吗","body":"试判断这句话能否从第4段推出。A longer walk alone helped Nina switch off. 先在原句中圈出 alone，它把路程变长当成充分条件。再对照两次走公园的结果。起初，妮娜边走边听编辑讲座，回家还满脑子都是杂志的事。后来她把耳机留在口袋里，绕路才起作用。因此该判断不成立。\n\nOnly when 引导的时间状语放在句首，主句用 did 提前的部分倒装。还原语序后读作 The longer route began to serve its purpose only when she left her earphones in her pocket. 翻译时用“直到……才……”保留限制。"},
+      {"title":"利用上下文判断熟词","body":"第3段的 afford 常表示经济上负担得起。这里上文交代利奥能在关门前很早就到，后面只说他可以停下来看橱窗，找不到收入或价格的变化。译成“抽得出时间”更贴切。第2段把句子写成可以等到明早，实际上是说妮娜愿意暂时搁置修改工作。"},
+      {"title":"易错辨析 · 别把反问读成建议","body":"第5段开头用 odd 评价让员工住得更远这一结论，说明作者认为它不合理。末句两次写 minute，前半句指给空闲时间安排任务，后半句提醒读者，空着的时间可能已经在帮人休息。作答时保留 might 的商量语气。把作者的态度概括成禁止在路上学习，范围就太大了。"}
+    ],
+    "cards":[
+      {"front":"首段预期与结果矛盾时，怎样带着问题往下读？","back":"分别圈出预期和实际结果，再寻找能解释两者落差的经历或条件。本文的线索是搬近后仍在门外停留。"},
+      {"front":"turn a sentence over in one's mind 怎么理解？","back":"在心里反复琢磨一句话。此处表示妮娜到家后仍惦记着工作。"},
+      {"front":"如何判断 afford to stop 的语境义？","back":"由 well before closing time 可知时间充裕，译作“有时间停一停”。"},
+      {"front":"Only when 引导的状语置于句首，哪部分需要倒装？","back":"主句部分倒装，助动词、情态动词或 be 动词移到主语前。when 从句保持陈述语序。"},
+      {"front":"文中两人都受益于怎样的间歇？","back":"一段暂时不必完成任务的时间。妮娜曾在火车上拥有它，利奥在缩短行程后才得到它。"}
+    ],
+    "questions":[
+      {"stem":"Why does the author mention Nina sitting on the steps in Paragraph 1?","options":["To explain why she had wanted a new apartment.","To introduce a puzzle about the time she had gained.","To show how she had planned to use her free time.","To suggest that the new office was difficult to reach."],"answer":[1],"explain":"B 正确。第1段先说她期待多出半小时，Yet 后却写她坐在门外，末句接着提出疑问。C 把意外出现的行为说成事先计划好的安排。","difficulty":1},
+      {"stem":"What does “it” in the last sentence of Paragraph 2 refer to?","options":["The phone in Nina's bag.","The garden outside a house.","The stop near Nina's home.","The sentence Nina was revising."],"answer":[3],"explain":"D 正确。第2段前一句的主语是 a sentence，后面说她进门时仍在心里琢磨它。将四个名词代入 turning it over in her mind，只有待改的句子符合工作语境。","difficulty":1},
+      {"stem":"What can be inferred about Nina's old train ride from Paragraph 2?","options":["It helped her leave an unfinished task for the next day.","It provided her with material for a gardening column.","It gave her a quiet place to make important calls.","It allowed her to finish most of her editing on board."],"answer":[0],"explain":"A 正确。第2段的 could usually wait until morning 表明她能暂时放下未完成的修改。D 把决定明天再做误读成在车上完成。看花园也推不出她在写园艺专栏。","difficulty":2},
+      {"stem":"What worried Leo on his former journey home?","options":["Whether he could find a seat on the train.","Whether he would have time to shop for his son.","Whether someone could pick up his son in case of delay.","Whether the magazine would move to a different area."],"answer":[2],"explain":"C 正确。第3段的 who could collect his son if the train was late 与 pick up his son in case of delay 同义。看橱窗发生在搬迁后，不能倒推成先前的烦恼。","difficulty":1},
+      {"stem":"In Paragraph 3, “could afford to stop” most nearly means that Leo _____.","options":["had earned enough to buy something","had enough time to pause on the way","had permission to leave work early","had saved enough to change his route"],"answer":[1],"explain":"B 正确。第3段说步行十分钟就能提前赶到托儿所，因而有空停步。A 利用了 afford 常见的金钱含义，但文中没说收入发生变化。","difficulty":1},
+      {"stem":"Why did the recorded talks initially work against Nina's purpose?","options":["They kept her attention on her job during the walk.","They gave her partner little chance to speak in the park.","They made the walk longer than she had intended.","They offered advice she could not use at the magazine."],"answer":[0],"explain":"A 正确。第4段说她带着杂志的新点子回家，却提不起兴趣听伴侣讲一天的经历。讲座延续了她的工作状态。D 与 fresh ideas for the magazine 提供的线索相反。","difficulty":2},
+      {"stem":"What is the main function of Leo's experience in the passage?","options":["To explain why parents prefer offices near shops.","To show how colleagues can share childcare duties.","To argue that trains should run more frequently.","To show that a shorter trip can also create room for rest."],"answer":[3],"explain":"D 正确。第3段交代缩短路程让利奥有了余暇，第5段用 just such an interval 把两人的故事联系起来。C 把人物担心误点扩展成作者对铁路班次的主张。","difficulty":2},
+      {"stem":"Which suggestion would the author most likely support?","options":["Choose the longest available route after a demanding day.","Use the journey to finish tasks left over from work.","Consider the value of a free moment before filling it.","Set aside the same amount of travel time for every worker."],"answer":[2],"explain":"C 正确。末句的 before 和 already 提醒读者，空闲的一分钟本身可能已有价值。A 和 D 都把选择固定为某种时长，忽略了两位同事的不同处境。","difficulty":3},
+      {"stem":"Which title best captures the point of the passage?","options":["What Makes a Journey a Break?","How to Edit on a Crowded Train","Why Moving an Office Saves Money","A Parent's Guide to Shorter Walks"],"answer":[0],"explain":"A 正确。第1段提出失去了什么，第2至4段比较何时能休息，第5段给出共同条件。B 和 D 只取单人的局部经历，C 所说的成本并未讨论。","difficulty":2},
+      {"stem":"将第5段的两个句子译成中文，并说明 such an interval 具体指什么。\n\nWhat Nina missed was an interval in which nobody, including Nina herself, expected her to get anything done. For Leo, cutting the journey short made just such an interval possible.","solution":"参考译文为“妮娜怀念的是这样一段空当，在这段时间里，谁也不指望她做成什么事，连她自己也不例外。对利奥来说，缩短路程恰好让他有了这样一段空当。”\n\nsuch an interval 指暂时没有人要求自己完成任何任务的一段时间。利奥能从容地停下看橱窗，就是这种空当的表现。","explain":"共5分。译出 What Nina missed 作主语得1分，译出 in which 所限定的时间内容得1分，保留 including Nina herself 得1分，准确表达缩短车程带来的结果得1分，讲清 such 的回指得1分。不要将 missed 译成“错过班车”。","difficulty":3}
+    ]
+  },
+  {
+    "id":"e24b",
+    "subject":"en",
+    "track":["2"],
+    "group":"阅读理解",
+    "title":"家庭节能与电费账单",
+    "intro":"从三户家庭的节能记录读出费用与用电量的差别，学会检查比较条件，判断证据能支持多强的结论。",
+    "tags":["数据比较","段落作用","因果推断","词义猜测","观点归纳"],
+    "minutes":30,
+    "passage":"The first entry in our street's energy diary was a photograph of a smaller electricity bill. Underneath it, a neighbour had written, “The new washing routine works!” Within a day, three families had asked for details. I was about to add my name to the list when I noticed that the photograph showed the amount due but left out the number of units used.\n\nOur neighbour had started doing the washing after nine in the evening, when her supplier charged less per unit. She ran the same number of loads on the same setting as before. Her meter showed that she had used almost exactly as much electricity over the month as she had the month before. The saving was real enough to pay for a family lunch. It just wasn't the kind our diary was set up to record.\n\nA second entry seemed more promising. One couple had replaced an old fridge and reported a fall in the number of units on their bill. This time the photograph showed both figures. What it failed to show was that the couple had spent ten days of the second month away from home. The fridge had stayed on, but the cooker, the television and most of the lights had not. How much credit should go to the new fridge?\n\nWe changed the diary. Each entry now has separate spaces for money paid and units used. Next to them is a small box headed “Anything unusual?” It was in this box that one family mentioned a visit from their grandchildren. Their electricity use had risen slightly despite a switch to more efficient lights. Without the note, I might have taken the rise as evidence against the lights.\n\nThere is a limit to what a street diary can tell us. Even two ordinary weeks in the same house are unlikely to be identical. But the notes have changed the questions we ask. Instead of asking which neighbour has the best tip, we are beginning to ask which of our own habits a tip would change and how we would know if it had worked.",
+    "glossary":[
+      {"word":"entry","meaning":"n. 一则记录，条目"},
+      {"word":"amount due","meaning":"应付金额"},
+      {"word":"leave out","meaning":"phr. v. 遗漏，省去"},
+      {"word":"supplier","meaning":"n. 供应商，文中指供电商"},
+      {"word":"load","meaning":"n. 一次洗涤的衣物量，一机衣物"},
+      {"word":"setting","meaning":"n. 机器的设置，档位"},
+      {"word":"meter","meaning":"n. 计量表，文中指电表"},
+      {"word":"promising","meaning":"adj. 有希望的，看来有成效的"},
+      {"word":"give credit to","meaning":"把功劳归于"},
+      {"word":"head","meaning":"v. 给……加标题"},
+      {"word":"take A as evidence against B","meaning":"把甲视作不利于乙的证据"},
+      {"word":"identical","meaning":"adj. 完全相同的"}
+    ],
+    "sections":[
+      {"title":"从照片上缺掉的一项读起","body":"第1段的邻居说新洗衣习惯有效，作者也差点跟着请教。先给 works 补上一个问题，究竟在哪方面有效？照片只拍到了应付金额，没拍用电度数。第2段再揭晓，晚九点后每度电的价格较低，洗衣次数和档位照旧，全月用电量也几乎没变。读到 saving 时，先在旁边标“钱”，就能读懂作者为何肯定这次节省，却说它与日记的记录目标不同。"},
+      {"title":"例题 · 用一笔小账核对推论","body":"假设某户两次各用电30度，第一次每度0.8元，第二次每度0.5元，忽略其他收费。第一次共付24元，第二次共付15元。少花9元，用电量却相差0度。通过这组假设数字，可以排除“账单金额下降就一定少用了电”。\n\n回到第2段，原文用 almost exactly as much，译为“几乎一样多”。文中没有提供这户人家的实际单价和度数，不能把演算里的数字当成原文事实。"},
+      {"title":"第二张照片还缺什么","body":"第3段中，夫妇换了冰箱，账单上的用电度数也降了。读到这里先写下两种可能，冰箱耗电减少，或者其他设备用得少了。随后作者补充，夫妇第二个月有十天不在家，冰箱照开，灶具、电视和大部分灯却没开。账单统计的是整户用电，单凭总量无法分出冰箱的贡献。\n\n段末的 credit 可用“功劳”替换。问多少功劳能归给冰箱，表达的是对贡献大小的疑问。把这句话理解成冰箱毫无效果，同样超出了证据。"},
+      {"title":"精读假设句中的态度","body":"第4段在日记里加了记录异常情况的方框。一家人换上更节能的灯，赶上孙辈来访，总用电量略有上升。Without the note 相当于“要是没有这条备注”。后面的 might have taken 描写过去本可能发生的误判。译成“要是没有备注，我或许就把这次上升当成这些灯不管用的证据了”。\n\n来访提供了一个值得考虑的解释。段落没有证明这次增量全由来访造成，也没有测出新灯实际省了几度电。"},
+      {"title":"易错辨析 · 看清最后一段的转折","body":"第5段先承认日记有局限，即使同一户的两个普通星期也难完全相同。But 后面给出作者仍然看重的收获，居民会先问一条建议能改变自家哪种习惯，再想好用什么判断它是否有效。主旨题要能覆盖这两个问题。选“找出最省电的邻居”正好停留在居民逐渐放弃的提问方式上。"}
+    ],
+    "cards":[
+      {"front":"账单中的 amount due 与 units used 各指什么？","back":"前者是应付金额，后者是用电度数。单价变化时，两者可能朝不同方向变化。"},
+      {"front":"be about to do sth. when ... 表示什么？","back":"正要做某事，这时……。第1段里作者正打算跟着请教，就注意到照片缺了信息。"},
+      {"front":"How much credit should go to the new fridge? 该怎么译？","back":"其中有多少功劳应归给新冰箱？这里的 credit 指功劳或贡献。"},
+      {"front":"Without the note, I might have taken ... 表达什么含义？","back":"要是没有这条备注，我当时或许就会把……看作……。说的是本可能发生的判断。"},
+      {"front":"判断一项家庭节能措施是否有效，比较时要看什么？","back":"先明确关注费用还是用电度数，再核对比较时段、家庭活动和其他电器的使用是否发生变化。"}
+    ],
+    "questions":[
+      {"stem":"What made the writer hesitate to ask about the washing routine?","options":["The neighbour had given two different prices.","Several families had already tried the routine.","The picture left out how much electricity was used.","The bill covered a shorter period than usual."],"answer":[2],"explain":"C 正确。第1段说作者正准备加入询问者行列，却发现照片缺少用电度数。B 偷换了行为，三户人家只是 asked for details，文中没说他们已经尝试。","difficulty":1},
+      {"stem":"How did the first neighbour manage to spend less on washing?","options":["She moved the washing to a cheaper time of day.","She reduced the number of loads each month.","She chose a different setting on her machine.","She switched to a supplier with a lower monthly fee."],"answer":[0],"explain":"A 正确。第2段交代晚上九点以后这家供电商的每度电价格更低。B 和 C 与两处 same 矛盾，D 混淆了改变洗衣时段和更换供电商。","difficulty":1},
+      {"stem":"What was the diary originally intended to record, according to Paragraph 2?","options":["The cost of running different household appliances.","The times when local electricity prices changed.","The ways families spent money saved on their bills.","Reductions in the amount of electricity households used."],"answer":[3],"explain":"D 正确。第2段先肯定省下的钱够全家吃顿午饭，再说这不属于日记原来要记录的节省。结合全月用电量几乎不变，可知日记关注用电量的减少。","difficulty":2},
+      {"stem":"Why did the writer hesitate to attribute the drop in electricity use to the new fridge alone?","options":["The new fridge was turned off during their trip.","Several other appliances were used less that month.","The photograph failed to include the units used.","Their supplier had recently raised the price per unit."],"answer":[1],"explain":"B 正确。第3段说两人离家十天，做饭、看电视、照明等用电随之减少。A 与 The fridge had stayed on 冲突。C 将第一张照片的问题移到了第二张。","difficulty":2},
+      {"stem":"The word “credit” in Paragraph 3 is closest in meaning to _____.","options":["praise for reporting a result","money lent for a purchase","recognition for causing a change","confidence in a written account"],"answer":[2],"explain":"C 正确。第3段的变化是全家用电度数下降，作者询问其中多少能归因于冰箱。A 说的是表扬记录者，B 指贷款，D 涉及记录可信度，都没有对应到冰箱的贡献。","difficulty":2},
+      {"stem":"What does the example of the grandchildren illustrate?","options":["How a note can prevent a hasty judgment about a device.","How visitors can help identify an inefficient light.","Why families should record only weeks without visitors.","Why lighting costs should be listed apart from other bills."],"answer":[0],"explain":"A 正确。第4段末句指出，没有备注就可能误把用电上升当作新灯无效的证据。C 把记录特殊情况误解成直接丢弃这段记录。","difficulty":2},
+      {"stem":"Which comparison would best address the writer's concern about the fridge in Paragraph 3?","options":["The purchase prices of the old and new fridges.","The couple's bills in months with different rates.","The household bills of two neighbours with new fridges.","The two fridges' own electricity use under similar conditions."],"answer":[3],"explain":"D 正确。第3段的疑点是全户用电里混入其他电器的变化。在相近条件下分别测两台冰箱本身的用电量，最能回答冰箱贡献了多少。C 仍会混入不同家庭习惯带来的差异。","difficulty":3},
+      {"stem":"How does the writer view the revised diary in the last paragraph?","options":["It can identify the most efficient home on the street.","It helps residents ask better questions despite its limits.","It is useful mainly for choosing an electricity supplier.","It has made ordinary weeks in different homes comparable."],"answer":[1],"explain":"B 正确。末段先说日记能说明的事情有限，接着用 But 肯定提问方式的改善。D 夸大了修改的作用，作者甚至说同一户的两个普通星期也难完全相同。","difficulty":2},
+      {"stem":"Which title best sums up the passage?","options":["The Best Time to Run a Washing Machine","Why New Fridges Deserve More Credit","What an Electricity Bill Leaves Out","A Competition for the Lowest Monthly Bill"],"answer":[2],"explain":"C 正确。第一户说明只看金额会遗漏用电量，后两户说明看了度数仍可能遗漏家庭活动变化。C 能统摄三则记录以及日记的修改。A 和 B 各覆盖一个事例，D 将共同记录误写成竞赛。","difficulty":2},
+      {"stem":"用中文回答。第一户和第二户各有哪项结果可以确认？若要据此断定洗衣习惯或新冰箱减少了用电量，两户的证据分别有什么问题？结合原文为第二户提出一种更有说服力的比较办法。","solution":"第一户可以确认电费下降。晚九点后单价降低，全月用电度数几乎没变，因此省钱不足以证明省电。第二户可以确认全家用电度数下降。夫妇有十天外出，其他电器也用得少了，无法从总量中分出换冰箱的效果。可以在相近的室温、使用习惯和相同时长下，分别计量新旧冰箱自身的用电度数，再比较结果。","explain":"共5分。写清第一户的可确认结果得1分，说明单价和度数的关系得1分。写清第二户的可确认结果得1分，指出离家使其他电器少用得1分。提出能减少其他因素干扰的比较办法得1分。第2、3段均没有给出节电比例，不宜自行估计。","difficulty":3}
+    ]
+  }
+]

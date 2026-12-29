@@ -1,0 +1,259 @@
+.focus-trigger {
+  white-space: nowrap;
+  color: var(--brand);
+}
+.focus-trigger.timing {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  background: var(--soft);
+  border-radius: 8px;
+  font-weight: 650;
+  font-size: 14px;
+  padding: 7px 10px;
+}
+.focus-trigger.timing svg {
+  width: 17px;
+  height: 17px;
+}
+.focus-wrap {
+  max-width: 1040px;
+  margin-inline: auto;
+}
+.focus-layout {
+  display: grid;
+  grid-template-columns: 1.45fr 1fr;
+  align-items: start;
+  gap: 22px;
+}
+.dial-panel.panel {
+  padding: 32px 25px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 21px;
+}
+.dial-panel .seg button {
+  padding: 7px 18px;
+  font-weight: 600;
+}
+.clockface {
+  width: min(98%, 332px);
+  aspect-ratio: 1;
+  position: relative;
+  display: grid;
+  place-items: center;
+  color: var(--brand);
+}
+.resting .clockface {
+  color: var(--accent);
+}
+.clockface > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  transform: rotate(0);
+  overflow: visible;
+}
+.clockface > div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.clockface small {
+  color: var(--muted);
+  font-size: 16px;
+  letter-spacing: 0.1em;
+}
+.clock-time {
+  font:
+    550 60px/1.19 system-ui,
+    sans-serif;
+  letter-spacing: -0.035em;
+  font-variant-numeric: tabular-nums;
+}
+.clockface.running .clock-ring {
+  transition: stroke-dashoffset 0.6s linear;
+}
+.clock-dots,
+.clock-controls {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+.clock-dots span {
+  height: 9px;
+  width: 9px;
+  border-radius: 50%;
+  border: 1px solid currentColor;
+}
+.clock-dots .finished {
+  background: currentColor;
+}
+.clock-dots .pulse {
+  animation: soft-dot 2.8s ease-in-out infinite;
+  background: currentColor;
+}
+@keyframes soft-dot {
+  0%,
+  100% {
+    opacity: 0.24;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+.clock-controls {
+  gap: 24px;
+}
+.clock-controls .btn {
+  font-size: 16px;
+  padding: 13px 29px;
+  min-width: 148px;
+}
+.clock-controls .icon-btn {
+  width: 43px;
+  height: 43px;
+  border-radius: 50%;
+  background: var(--bg);
+  border: 1px solid var(--line);
+}
+.focus-title {
+  display: flex;
+  align-items: center;
+  gap: 17px;
+  white-space: nowrap;
+  color: var(--muted);
+  font-size: 14px;
+  width: min(100%, 400px);
+  margin-top: 10px;
+}
+.focus-title input {
+  width: 100%;
+  color: var(--ink);
+}
+.dial-panel > .muted {
+  font-size: 13px;
+  max-width: 90%;
+}
+.focus-values {
+  margin-top: 14px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.focus-values b {
+  font: 600 28px system-ui;
+  color: var(--brand);
+  margin-right: 4px;
+}
+.focus-values i {
+  display: inline-block;
+  border-right: 1px solid var(--line);
+  height: 20px;
+  vertical-align: baseline;
+  margin: 0 16px;
+}
+.focus-today .chart {
+  margin: 17px 0 0;
+  height: 126px;
+}
+.focus-today .chart button div {
+  height: 98px;
+}
+.focus-tasks .section-title,
+.sessions .section-title {
+  margin-bottom: 18px;
+}
+.focus-task {
+  width: 100%;
+  padding: 14px 0;
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  text-align: left;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.focus-task span:nth-child(2) {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+.focus-task svg {
+  color: var(--muted);
+  width: 17px;
+}
+button.focus-task:hover,
+button.focus-task:hover svg {
+  color: var(--brand);
+}
+.focus-task:last-child {
+  padding-bottom: 0;
+}
+.sessions.panel {
+  margin-top: 22px;
+}
+@media (max-width: 900px) {
+  .focus-layout {
+    gap: 15px;
+    grid-template-columns: 1.15fr 1fr;
+  }
+  .clock-time {
+    font-size: 48px;
+  }
+  .dial-panel.panel {
+    padding: 24px 15px;
+  }
+  .clock-controls .btn {
+    padding: 12px 21px;
+  }
+  .dial-panel .seg button {
+    padding-inline: 12px;
+  }
+}
+@media (max-width: 780px) {
+  .focus-layout {
+    grid-template-columns: 1fr;
+  }
+  .clockface {
+    width: min(84%, 290px);
+  }
+  .focus-wrap .page-head {
+    flex-wrap: nowrap;
+    gap: 4px;
+  }
+  .focus-wrap .page-head .desc {
+    display: none;
+  }
+  .focus-wrap .page-head .tools {
+    gap: 4px;
+  }
+  .clock-controls {
+    gap: 18px;
+  }
+  .clock-time {
+    font-size: clamp(34px, 12vw, 53px);
+  }
+  .clock-controls .btn {
+    font-size: 15px;
+    min-width: 125px;
+  }
+  .focus-task .muted {
+    font-size: 12px;
+  }
+  .focus-task b {
+    font-size: 12px;
+  }
+  .focus-trigger.timing {
+    padding: 5px;
+    font-size: 13px;
+    gap: 4px;
+  }
+  .focus-trigger.timing svg {
+    width: 15px;
+    height: 15px;
+  }
+}

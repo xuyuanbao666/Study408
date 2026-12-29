@@ -194,12 +194,15 @@ export async function initStore() {
     window.addEventListener(evt, activity, { passive: true, capture: true })
   const updateTime = (force = false) => {
     const now = Date.now()
+    const player = document.querySelector<HTMLVideoElement>('video[data-study="true"]')
+    const watching = !!player && !player.paused && !player.ended
     if (
       !locked &&
-      (force || !document.hidden) &&
-      now - touched < 150000 &&
-      /^#\/(lesson|solve|lab|words|deck|reference|read|flash|practice|test|papers)\b/.test(activeRoute) &&
-      !(activeRoute === '#/solve' && state.session?.done)
+      (force || !document.hidden || !!document.pictureInPictureElement) &&
+      (watching ||
+        (now - touched < 150000 &&
+          /^#\/(lesson|solve|lab|words|deck|reference|read|flash|practice|test|papers)\b/.test(activeRoute) &&
+          !(activeRoute === '#/solve' && state.session?.done)))
     )
       carry += Math.max(0, Math.min(10000, now - last))
     last = now

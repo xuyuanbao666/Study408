@@ -1,0 +1,226 @@
+[
+  {
+    "id": "e21a",
+    "subject": "en",
+    "track": ["1"],
+    "group": "阅读理解",
+    "title": "档案数字化与检索盲点",
+    "intro": "从一条消失的洗衣房投诉入手，区分原始记录、扫描图像和可检索文本，掌握例证题与推断题的证据边界。",
+    "tags": ["档案数字化", "例证作用", "语境猜词", "限定条件", "主旨归纳"],
+    "minutes": 27,
+    "passage": "Imagine a town archive that puts a century of council minutes online. A historian types “laundry” into the search box and finds that complaints about noise from laundries virtually disappeared in the 1930s. She is about to credit a new zoning rule when a librarian opens a volume from 1934. On page seven, there is the laundry, keeping an entire street awake.\n\nNothing went wrong with the camera. Every page of the volume was photographed, and the images are perfectly legible. But for a few years the council employed a clerk who preferred a pen to a typewriter. The software that turned the photographs into searchable text could make little of his elegant hand. What looked like a lull in public discontent owed something, at least, to a change in office routine.\n\nA second difficulty would survive even a faultless transcription. In a neighbouring district, clerks entered complaints of this kind under “nuisance” and identified each business solely by its street number. No improvement in the reading of letters will supply a word the clerk had no occasion to use.\n\nWhat might an archive do about such omissions? For each decade it could indicate how many volumes survive, how many have been photographed and how many can be searched as text. Alongside the list of matches it might offer a sample of pages on which the software found none. Readers could then do something surprisingly difficult in a digital library: inspect a small portion of what their search has left out.\n\nTo a librarian with a queue of boxes still to scan, preparing such a guide may look like an indulgence. Yet a guide prepared once could spare hundreds of readers the labour of discovering the same gap independently. An empty list can tell us something about the past, but only if we have some idea of the chance that a relevant entry would have made it onto the list.",
+    "glossary": [
+      {"word": "council minutes", "meaning": "n. 议会会议记录，minutes 此处指会议纪要"},
+      {"word": "virtually", "meaning": "adv. 几乎，差不多"},
+      {"word": "credit", "meaning": "v. 把功劳归于，认为某事促成了某结果"},
+      {"word": "zoning rule", "meaning": "n. 土地用途分区规定"},
+      {"word": "legible", "meaning": "adj. 字迹清楚可辨的"},
+      {"word": "make little of", "meaning": "在本文中指几乎辨认不出，难以读懂"},
+      {"word": "hand", "meaning": "n. 笔迹，书法"},
+      {"word": "lull", "meaning": "n. 暂时的平静，短暂的停歇"},
+      {"word": "transcription", "meaning": "n. 将原始字迹转写成文字的过程或结果"},
+      {"word": "nuisance", "meaning": "n. 滋扰，妨碍他人生活的事物"},
+      {"word": "omission", "meaning": "n. 遗漏，漏掉的内容"},
+      {"word": "indulgence", "meaning": "n. 奢侈之举，本文指看似不值得花时间做的事"},
+      {"word": "spare somebody the labour of", "meaning": "使某人省去做某事的辛劳"},
+      {"word": "make it onto the list", "meaning": "成功进入名单，此处指被检索出来"}
+    ],
+    "sections": [
+      {"title": "先读开头的意外", "body": "第一段可以拆成观察、解释和意外发现三步。历史学家用一个词搜索，结果显示相关投诉在三十年代几乎消失。她正要把功劳归给新的分区规定，馆员却翻出一条当年的记录。be about to do ... when ... 表示“正要做某事，这时……”。这个结构提醒我们，前面的解释尚未得到证实。\n\n再看 virtually。原文说几乎消失，找到一条反例并不能推翻整个下降趋势。这个细节的作用是让读者追问检索会漏掉什么。"},
+      {"title": "把遗漏定位到具体环节", "body": "第二段先确认图像清晰，再交代记录员偏好手写。人看得清，软件却难以辨认。原始页上有目标词，转写出来的文本里可能没有。第三段用 even a faultless transcription 再推进一步。邻区记录员只写门牌号，原稿里就缺了行业名称。\n\n两种遗漏要求不同的补救方法。前者可以试着人工核对转写，后者要换用当年的分类词，或者借助地址另查商户身份。只要选项把一种方法推广到两种情况，就要重新核对。"},
+      {"title": "例题 · 为什么展示未命中的页", "body": "设问为 Why offer pages with no matches? 第一步，圈出第四段的 none，回指 matches，明确页面由软件判为未命中。第二步，顺读 Readers could then ...，找到动作 inspect，宾语是检索遗漏的部分。第三步，回扣第一段的例子，手写投诉就可能躲在这些页里。\n\n因此可以概括为让读者抽查检索遗漏。答成“证明软件一定出错”则超过证据范围，抽到的页面也可能确实无关。"},
+      {"title": "拆读结尾的必要条件", "body": "先抓主句 An empty list can tell us something about the past，再接 but only if 引出的限制。have some idea of 后面是“对某种可能性有所了解”。that 从句说明这种可能性的具体内容，即一条相关记录有多大机会进入结果列表。\n\n整句可译为“空白的结果列表也能让我们了解一些过去的情况，但前提是我们大致知道，相关记录原本有多大可能被检索出来。”"},
+      {"title": "易错点 · 分清谁在评价", "body": "末段开头的 To a librarian 限定了评价者，may look like 又保留了余地。待扫描的箱子排着队，馆员觉得编指南有些奢侈，这种顾虑有现实依据。Yet 之后才落到作者的权衡。一次编写能省去许多人反复查找同一处缺口的劳动。态度题要把两句放在一起读。"}
+    ],
+    "cards": [
+      {"front": "在会议档案中，minutes 和 hand 分别可能指什么？", "back": "minutes 指会议记录，hand 可指个人笔迹。"},
+      {"front": "be about to credit a rule when ... 如何理解？", "back": "正要把功劳归于一项规定，这时……。前面的归因仍待验证。"},
+      {"front": "扫描清楚为何仍可能搜不到某个词？", "back": "软件可能没认出原稿上的字，原稿也可能用别的说法记录同一件事。"},
+      {"front": "第四段 the software found none 中的 none 代替什么？", "back": "no matches，即软件没有找到与检索词匹配的内容。"},
+      {"front": "A only if B 中哪一项是必要条件？", "back": "B 是 A 的必要条件。由 B 成立不能单独推出 A 成立。"},
+      {"front": "To a librarian ... Yet ... 提示怎样的观点结构？", "back": "先呈现馆员可能有的顾虑，再用 Yet 引出作者对编制指南价值的判断。"}
+    ],
+    "questions": [
+      {
+        "stem": "What was the historian initially inclined to believe about the zoning rule?",
+        "options": ["It had changed how the council recorded complaints.", "It had helped reduce complaints about laundry noise.", "It had driven laundries into a neighbouring district.", "It had led the council to employ another clerk."],
+        "answer": [1],
+        "explain": "B 正确。第一段的 credit 接在投诉似乎减少之后，说明历史学家正打算把这一现象归功于分区规定。C 把下文的邻区拼成商户迁移的目的地，文中没有交代搬迁。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The reference to the clerk’s “elegant hand” in paragraph 2 draws attention to a difference between",
+        "options": ["the price of typing and that of photography.", "the accuracy of two clerks’ accounts of the same meeting.", "the duties of the clerk and those of the librarian.", "what a person could read and what software could recognise."],
+        "answer": [3],
+        "explain": "D 正确。第二段先用 perfectly legible 说明人能读清图像，再用 could make little of 交代软件难以辨识笔迹。B 暗示有两位记录员分别记录同一场会议，文中讲的是同一份记录在不同读取方式下的表现。",
+        "difficulty": 2
+      },
+      {
+        "stem": "In paragraph 2, “a lull in public discontent” most nearly means",
+        "options": ["a temporary easing of public dissatisfaction.", "a shift in the subject of public complaints.", "a delay in the publication of council records.", "a loss of confidence in the local government."],
+        "answer": [0],
+        "explain": "A 正确。第一段的投诉几乎消失与第二段的 What looked like 相呼应，lull 表示一段相对平静的时期。D 虽也带有负面情绪，却表示不满加重，与上下文的表面趋势相反。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why does the author introduce the neighbouring district in paragraph 3?",
+        "options": ["To show that the zoning rule was enforced unevenly.", "To explain why a different camera might be necessary.", "To identify a source of missed results that accurate transcription cannot remove.", "To establish that residents there made fewer complaints about businesses."],
+        "answer": [2],
+        "explain": "C 正确。第三段开头点明另一种困难在转写完全准确时仍存在，后面用分类词和门牌号说明原稿压根没写商户类别。A 和 D 都把记录方式的差异误当成地区间的实际差异。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which strategy best addresses the specific problem described in paragraph 3?",
+        "options": ["Searching for “laundry” in the clearest photographs first.", "Having two readers transcribe the pages independently.", "Giving priority to volumes written by the same clerk.", "Checking entries under “nuisance” against a directory of business addresses."],
+        "answer": [3],
+        "explain": "D 正确。第三段留下两条可用线索，即分类词 nuisance 和门牌号。先查该类别，再对照商户地址，才有机会把未写行业名的记录识别出来。B 可以排查抄录差错，却无法补出原文没有的词。",
+        "difficulty": 3
+      },
+      {
+        "stem": "In paragraph 4, the pages proposed for sampling are those that",
+        "options": ["were awaiting photography at the archive.", "yielded no matches according to the software.", "came from decades with very few surviving volumes.", "had been classified as irrelevant by historians."],
+        "answer": [1],
+        "explain": "B 正确。第四段中的 none 回指句首介词短语中的 matches，作出未命中判断的是软件。D 偷换成了历史学家已经读过并排除了这些页面，恰好抹掉了抽查的意义。",
+        "difficulty": 1
+      },
+      {
+        "stem": "How does the author respond to the librarian’s possible objection to preparing a guide?",
+        "options": ["By pointing to the repeated work it could save readers.", "By predicting that it would speed up photography.", "By suggesting that readers should prepare it themselves.", "By arguing that most boxes contain duplicate records."],
+        "answer": [0],
+        "explain": "A 正确。末段用 once 与 hundreds of readers 对照，说明一次投入能减少许多读者的重复劳动。B 混淆了读者后续查找和馆员前期扫描这两种工作。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which title best captures the central argument of the passage?",
+        "options": ["Restoring the Lost Handwriting of Town Clerks", "What Local Complaints Reveal about Zoning", "Before Drawing Conclusions from an Empty Search", "Choosing Which Council Records Deserve to Survive"],
+        "answer": [2],
+        "explain": "C 正确。开篇提出误判，第二、三段解释遗漏，第四、五段给出评估遗漏的办法及使用空结果的前提。A 仅涵盖一种技术障碍，B 把引子当成研究主题，D 把说明保存情况改成了决定档案去留。",
+        "difficulty": 2
+      },
+      {
+        "stem": "将第三段末句 No improvement in the reading of letters will supply a word the clerk had no occasion to use. 译成中文，并说明 letters 在这里的含义。",
+        "solution": "无论对字母的识别能力提高多少，也补不出记录员当时根本用不着写的那个词。letters 指构成单词的字母。the clerk had no occasion to use 是修饰 a word 的定语从句，关系代词作 use 的宾语，已省略。",
+        "explain": "共 4 分。译出 No improvement ... will 的否定范围得 1 分，按上下文把 letters 译为字母或书写字符得 1 分，译出“补出一个词”得 1 分，把 had no occasion to use 处理成“当时无须使用”并修饰“词”得 1 分。译成“信件”与会议记录的语境不符。",
+        "difficulty": 2
+      },
+      {
+        "stem": "某研究者发现某十年的全部现存卷册都已拍照，便断定这个十年搜不到 laundry 就表示当时没人投诉洗衣房。请用中文指出两个尚未排除的原因，并分别提出一个核查办法。",
+        "solution": "第一，扫描图像中的手写词可能没有被软件识别。可从未命中的页中抽样，把原图和转写文本逐行对照。第二，原始记录可能仅写滋扰类别和商户门牌号。可改查 nuisance，再用同期商户地址簿核对门牌号是否对应洗衣房。",
+        "explain": "共 4 分。两种原因各 1 分，与各原因对应的可行核查办法各 1 分。依据为第二段的笔迹识别、第三段的记录习惯和第四段的抽查建议。若两点都围绕识别软件，只算一种原因。核查的作用在于评估漏检，不能保证还原所有投诉。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e21b",
+    "subject": "en",
+    "track": ["1"],
+    "group": "阅读理解",
+    "title": "极地旅游与环保承诺",
+    "intro": "跟读一场关于极地旅行的论证，识别问卷中的自我选择，判断抽签比较能回答什么，以及结论能推广多远。",
+    "tags": ["极地旅游", "因果推断", "作者态度", "指代判断", "让步转折"],
+    "minutes": 28,
+    "passage": "A passenger returns from a voyage to Antarctica with a photograph of a penguin and a standing order to make monthly donations to a conservation charity. For the company selling the voyage, the second souvenir is the more valuable. It lends colour to a claim that might otherwise sound ambitious: taking tourists to the ends of the earth helps protect the places they visit.\n\nImagine that the company writes to its former passengers and finds that most of those who reply now support a conservation organisation. The temptation is to ask how many more supporters a second ship might produce. Two rather less inviting questions come first. What sort of person buys a ticket to Antarctica? And which of those people bothers to answer a letter about conservation? Enthusiasm for the cause might account for both decisions.\n\nConsider instead a voyage for which there are twice as many qualified applicants as berths. All agree in advance to travel either this season or next, with a draw deciding who goes first. With their permission, researchers compare the two groups’ actual donations over the year following the first sailing, before the second group leaves. Nobody has to recall how generous they felt on the day they saw their first iceberg.\n\nThere is a catch. Those left on shore have a ticket in a drawer. Looking forward to the journey might itself encourage them to give. A small difference between the groups could therefore conceal a substantial effect of buying a ticket. The draw lets us compare going now with waiting to go, and on the evidence of these applicants alone we cannot say how a less committed public would respond.\n\nSuppose, though, that the early travellers gave considerably more. Even that welcome finding would leave the company some way short of its claim. What did the extra money enable the charity to accomplish in Antarctica? How would those gains compare with the disturbance and emissions involved in running another ship? A voyage may well be an education. Whether the Antarctic would be better off for the sale of another ticket is a question the passenger’s bank statement cannot settle.",
+    "glossary": [
+      {"word": "standing order", "meaning": "n. 银行定期自动转账指令"},
+      {"word": "souvenir", "meaning": "n. 纪念品，本文也用来比喻旅后留下的捐款安排"},
+      {"word": "lend colour to", "meaning": "使某种说法显得可信"},
+      {"word": "account for", "meaning": "解释，说明……的原因"},
+      {"word": "berth", "meaning": "n. 船上的铺位，此处指可供旅客预订的名额"},
+      {"word": "draw", "meaning": "n. 抽签"},
+      {"word": "sailing", "meaning": "n. 开航，航次"},
+      {"word": "catch", "meaning": "n. 隐藏的麻烦，容易忽略的限制"},
+      {"word": "conceal", "meaning": "v. 掩盖，使不易察觉"},
+      {"word": "committed", "meaning": "adj. 对某项事业投入的，坚定支持的"},
+      {"word": "some way short of", "meaning": "离……还有一段距离，远未达到"},
+      {"word": "disturbance", "meaning": "n. 干扰，扰动"},
+      {"word": "be better off", "meaning": "处境有所改善，受益"},
+      {"word": "settle", "meaning": "v. 对问题作出定论"}
+    ],
+    "sections": [
+      {"title": "先写出公司承诺的结果", "body": "第一段把企鹅照片和定期捐款安排并列，都当作旅客带回来的纪念品。the second souvenir 回指后者。它使公司的说法更有吸引力，但公司承诺的结果是到访地点得到保护。阅读时把“旅客捐款”和“当地受益”分两行记下，中间留出空白，读到末段再补。\n\n原文使用 Imagine、Consider 和 Suppose，依次邀请读者设想问卷、抽签和一种可能的结果。答题时保留假设语气，别写成某家公司已经完成的调查。"},
+      {"title": "问卷里有两次选择", "body": "第二段的 most of those who reply 只涉及回信者。先问谁愿意买票，再问购票者中谁愿意回复环保问卷。一个原本就关心环保的人，两件事都可能更愿意做。这就是 both decisions 的具体所指。\n\n可用反推法检验因果说法。假定旅行对人毫无影响，只要热心环保者更愿意购票、回信，回信者中仍可能有很多环保支持者。既然同一现象容许另一种解释，问卷就不足以证明旅行改变了人。"},
+      {"title": "例题 · 两组捐款接近说明什么", "body": "先画时间线。所有申请者同意接受两个出发季中的任意一个，抽签后第一组先走，第二组仍在等待。研究者在第二组出发前比较真实捐款。抽签减少了个人偏好对出发先后的影响，实际记录还减少了回忆误差。\n\n假设两组原先平均各捐十元，先出发者后来捐三十元，等候者因期待旅程也捐了二十八元。两组只差两元，等候者却比原先多捐十八元。这组演算只说明差距小与双方都增加可以并存。实际增长来自什么，还需另外的比较。"},
+      {"title": "让步之后再看标准", "body": "末段的 Suppose, though, that ... 暂时接受最有利于公司的情况，Even that 紧接着指出它的证明力仍有限。把开头留下的空白补齐，需要查明新增捐款让慈善机构在南极实现了什么，再把这些收益与增开航次带来的干扰和排放相比较。"},
+      {"title": "易错点 · 两处范围变化", "body": "第四段从申请者转向普通公众。抽签决定谁先走，愿意申请极地旅行的人仍是特定群体。末段从捐款记录转向南极整体得失。银行流水能回答付出了多少钱，无法独自说明当地环境是否改善。遇到概括题，逐项核对选项里的人群和结果指标。"}
+    ],
+    "cards": [
+      {"front": "lend colour to a claim 在议论文中如何翻译？", "back": "使一种主张显得可信。这里强调说服力，仍需证据检验主张。"},
+      {"front": "第二段的 both decisions 指哪两个决定？", "back": "是否购买南极船票，以及是否回复有关环保的来信。"},
+      {"front": "为什么比较实际捐款比询问当时的感受更贴近行为变化？", "back": "实际记录直接反映付款行为，减少了回忆当时情绪造成的误差。"},
+      {"front": "There is a catch. 在论证中常有什么作用？", "back": "提示上一段看似可行的安排仍有容易忽视的限制。"},
+      {"front": "抽签实验实际比较哪两种状态？", "back": "同意参加极地旅行的人中，已经出行与持票等待出行两种状态。"},
+      {"front": "南极之旅的环保收益为什么不能由捐款额直接推出？", "back": "要查捐款产生了哪些实际保护成果，还要把成果与新增航次的环境代价比较。"}
+    ],
+    "questions": [
+      {
+        "stem": "The company values the “second souvenir” mainly because it",
+        "options": ["can be displayed in advertisements for future voyages.", "helps cover the cost of running the expedition.", "makes a selling point of the voyage appear credible.", "serves as a record of the places the passenger visited."],
+        "answer": [2],
+        "explain": "C 正确。第一段的第二件纪念品是定期捐款安排。下句 It lends colour to a claim 说明公司可以借它增强环保卖点的可信度。B 把慈善机构收到的钱误作公司的运营收入。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is the author’s main reservation about the imagined survey in paragraph 2?",
+        "options": ["An existing interest in conservation may influence both booking and replying.", "The letter may remind passengers of donations they have forgotten.", "The company may receive replies from people who have yet to travel.", "Passengers may confuse one conservation organisation with another."],
+        "answer": [0],
+        "explain": "A 正确。第二段末句用 Enthusiasm for the cause 同时解释前文的购票和回信。若这种热情在旅行前已经存在，调查结果便可能来自参与者原有的偏好。B 虽涉及记忆，却没有对应本段连问的两个决定。",
+        "difficulty": 2
+      },
+      {
+        "stem": "What is determined by the draw in paragraph 3?",
+        "options": ["Which applicants qualify for the voyage.", "Which passengers allow access to their donation records.", "How many berths are reserved for researchers.", "In which season each applicant will travel."],
+        "answer": [3],
+        "explain": "D 正确。第三段先限定申请者已经符合资格并接受两个出发季，再写 a draw deciding who goes first。因此抽签决定出发先后。A 所说的资格在抽签前已经确定。",
+        "difficulty": 1
+      },
+      {
+        "stem": "What is the point of mentioning the passengers’ first sight of an iceberg?",
+        "options": ["To identify the experience most likely to encourage a donation.", "To highlight the advantage of using records over recollections.", "To suggest when the company should send its survey.", "To explain why passengers prefer an earlier sailing."],
+        "answer": [1],
+        "explain": "B 正确。第三段将 actual donations 与 Nobody has to recall 放在一起，说明直接比较捐款能减少对追忆当时感受的依赖。A 把用来说明回忆问题的场景当成已确定的捐款诱因。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Why might a small difference in donations between the two groups be misleading?",
+        "options": ["The later group may have had time to complete a second voyage.", "The early travellers may have been chosen for their past generosity.", "The comparison may exclude gifts made by those still on shore.", "Anticipation may already have prompted the later group to give more."],
+        "answer": [3],
+        "explain": "D 正确。第四段的 Looking forward to the journey 说明持票者即使还没出发，也可能因期待这次旅行而增加捐款。C 与第三段比较两组捐款的安排冲突。B 忽略了出发先后由抽签决定。",
+        "difficulty": 3
+      },
+      {
+        "stem": "Which question is the proposed comparison best equipped to answer?",
+        "options": ["Among the applicants, does travelling now lead to more giving than waiting to travel?", "Would members of the general public donate more if offered cheaper tickets?", "Do tourists give more to Antarctic projects than to local charities?", "Does buying a ticket increase giving compared with having no travel plans?"],
+        "answer": [0],
+        "explain": "A 正确。第四段直接限定比较对象是 these applicants，比较状态是 going now 与 waiting to go。D 很接近研究主题，但两组均有旅行计划，缺少完全没有出行安排的对照组。B 又把人群扩大到了普通公众。",
+        "difficulty": 3
+      },
+      {
+        "stem": "In the last paragraph, the author asks what the charity accomplished in order to",
+        "options": ["recommend that passengers donate to a different organisation.", "question whether the bank reported the payments accurately.", "distinguish financial contributions from conservation outcomes.", "explain why charities depend on regular monthly payments."],
+        "answer": [2],
+        "explain": "C 正确。末段先假定先行组多捐了钱，再问新增款项在南极实现了什么，说明从捐款到保护成果还缺一环。B 质疑付款记录的准确性，原文质疑的是单靠这类记录能否评价环境得失。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Which statement best represents the author’s view of the company’s claim?",
+        "options": ["It is justified once an educational benefit to travellers is established.", "It requires evidence that conservation gains outweigh the costs of additional voyages.", "It is undermined chiefly by the difficulty of measuring passengers’ emotions.", "It can be settled by repeating the donation study with a larger group."],
+        "answer": [1],
+        "explain": "B 正确。末段明确要求比较保护成果和新增航次带来的干扰、排放。A 用旅行的教育意义取代环境改善，D 即使扩大样本仍只测捐款，无法回答净环境收益问题。",
+        "difficulty": 3
+      },
+      {
+        "stem": "将末段句子 Whether the Antarctic would be better off for the sale of another ticket is a question the passenger’s bank statement cannot settle. 译成中文，并指出整句主语。",
+        "solution": "再卖出一张船票是否会让南极的环境有所改善，这个问题单凭旅客的银行对账单无法回答。整句主语是 Whether the Antarctic would be better off for the sale of another ticket，谓语动词是 is。the passenger’s bank statement cannot settle 是修饰 a question 的定语从句。",
+        "explain": "共 4 分。标出完整的 Whether 主语从句得 1 分，保留“是否”得 1 分，将 be better off for 译成“因……而受益或改善”得 1 分，将后半句译出“对账单无法就此下结论”得 1 分。这里的 settle 与 question 搭配，不能译成结清账款。",
+        "difficulty": 2
+      },
+      {
+        "stem": "假设抽签后先出发者确实捐得更多。公司据此宣称，向普通公众增售极地船票一定有利于南极环境。请结合第四、五段，用中文指出三处仍需补充的证据。",
+        "solution": "第一，研究对象是主动申请且接受两种出发安排的人，需要查明普通公众购票后是否也有相似反应。第二，需要追踪新增捐款在南极具体促成了哪些保护成果。第三，要评估增开航次带来的干扰和排放，再判断新增保护收益能否超过这些代价。",
+        "explain": "共 6 分。人群能否推广、钱能否产生当地保护成果、环境收益能否抵消新增成本各 2 分。每点指出缺口得 1 分，说明需要补充的证据再得 1 分。第四段末句限定研究人群，第五段连续两问给出其余两项标准。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

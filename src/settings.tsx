@@ -22,6 +22,8 @@ import {
   go,
   includes,
   collection,
+  labInfo,
+  mmss,
 } from './data'
 import { useStudy, change, replaceData, current } from './store'
 import { blank, type Prefs, stateSchema } from './schema'
@@ -41,6 +43,17 @@ export async function exportNotes() {
     ([id, t]) =>
       '## ' + meta[unitId(id)]?.title + (id.includes('.') ? ' · ' + question(id)?.stem : '') + '\n\n' + t,
   )
+  const labNotes = labInfo
+    .filter((l) => s.labs[l.id]?.notes)
+    .map((l) => '### ' + l.title + '\n\n' + s.labs[l.id].notes)
+  const videoNotes = s.videos
+    .filter((v) => v.marks.length)
+    .map((v) =>
+      [
+        '### ' + v.name,
+        ...[...v.marks].sort((a, b) => a.pos - b.pos).map((m) => mmss(Math.floor(m.pos)) + '　' + m.body),
+      ].join('\n\n'),
+    )
   const ids = Array.from(new Set(s.attempts.filter((a) => a.grade !== 'correct').map((a) => a.id)))
   const questions = ids.map((k) => {
     const q = question(k)
@@ -54,7 +67,14 @@ export async function exportNotes() {
     ].join('\n\n')
   })
   download(
-    ['# 研途 408 · 学习笔记', ...titles, '## 错题与待巩固题目', ...questions].join('\n\n'),
+    [
+      '# 研途 408 · 学习笔记',
+      ...titles,
+      ...(labNotes.length ? ['## 实验记录', ...labNotes] : []),
+      ...(videoNotes.length ? ['## 视频时间点笔记', ...videoNotes] : []),
+      '## 错题与待巩固题目',
+      ...questions,
+    ].join('\n\n'),
     '研途408-笔记与错题-' + dayKey() + '.md',
   )
 }
@@ -221,7 +241,7 @@ export function Settings() {
       <div className="form-block">
         <h3>本机学习数据</h3>
         <p className="muted">
-          学习记录只保存在当前浏览器。更换设备、清理缓存或使用无痕窗口前请备份。导出的文件含个人笔记，请妥善保存。
+          学习记录只保存在当前浏览器。更换设备、清理缓存或使用无痕窗口前请备份。备份含个人笔记、视频名称和进度，不含视频、字幕原文件。请妥善保管。
         </p>
         <div className="tools">
           <button className="btn small" onClick={backup}>
@@ -296,7 +316,7 @@ export function Settings() {
             </a>
           )}
           　免费学习项目 ·
-          V1.0。本站提供原创讲解和模拟练习，内容经工具辅助编写与复核，仍可能存在疏漏。卷种分类仅供安排学习，请以报考年度正式大纲为准。
+          V1.1。本站提供原创讲解和模拟练习，内容经工具辅助编写与复核，仍可能存在疏漏。卷种分类仅供安排学习，请以报考年度正式大纲为准。
         </p>
         <div className="tools">
           <a

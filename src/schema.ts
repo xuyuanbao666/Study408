@@ -102,11 +102,78 @@ const paper = z.object({
   closed: int.optional(),
 })
 export type Paper = z.infer<typeof paper>
+const labRecord = z.object({
+  seen: int,
+  star: bool,
+  steps: z.array(int.max(64)),
+  answers: z.array(int.max(4)).length(3),
+  completed: int,
+  notes: str.max(12000),
+})
+export type LabRecord = z.infer<typeof labRecord>
+const timerMode = z.enum(['focus', 'short', 'long'])
+const clock = z.object({
+  focus: int.min(1).max(120),
+  short: int.min(1).max(30),
+  long: int.min(1).max(60),
+  interval: int.min(2).max(8),
+  mode: timerMode,
+  status: z.enum(['idle', 'running', 'paused', 'ended']),
+  remaining: int,
+  deadline: int,
+  round: int,
+  title: str.max(90),
+  tone: bool,
+  autoRest: bool,
+  autoFocus: bool,
+  origin: int,
+  history: z.array(z.object({ time: int, minutes: int, title: str.max(90) })),
+})
+export type ClockState = z.infer<typeof clock>
+export function newClock(): ClockState {
+  return {
+    focus: 25,
+    short: 5,
+    long: 15,
+    interval: 4,
+    mode: 'focus',
+    status: 'idle',
+    remaining: 1500,
+    deadline: 0,
+    round: 0,
+    title: '',
+    tone: true,
+    autoRest: false,
+    autoFocus: false,
+    origin: 0,
+    history: [],
+  }
+}
+const video = z.object({
+  id: str.max(1024),
+  name: str.max(670),
+  size: int,
+  modified: int,
+  position: z.number().min(0),
+  duration: z.number().min(0),
+  seen: int,
+  sub: z.union([subject, z.literal('')]),
+  lesson: z.union([unit, z.literal('')]),
+  marks: z.array(z.object({ id: str.max(80), pos: z.number().min(0), body: str.max(5000) })),
+  starred: bool,
+})
+export type VideoRecord = z.infer<typeof video>
 export const stateSchema = z
   .object({
     version: z.literal(1),
     prefs: settings,
     papers: z.array(paper).default([]),
+    labs: dict(labRecord).default({}),
+    clock: clock.default(newClock),
+    videos: z.array(video).default([]),
+    playback: z
+      .object({ speed: z.number().min(0.25).max(4), volume: z.number().min(0).max(1), advance: bool })
+      .default({ speed: 1, volume: 0.8, advance: true }),
     tasks: dict(z.array(task)),
     days: dict(summary),
     attempts: z.array(attempt),
@@ -149,6 +216,10 @@ export function blank(): Store {
   return {
     version: 1,
     papers: [],
+    labs: {},
+    clock: newClock(),
+    videos: [],
+    playback: { speed: 1, volume: 0.8, advance: true },
     prefs: {
       nickname: '',
       math: '0',

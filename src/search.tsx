@@ -26,6 +26,8 @@ export default function Finder() {
   const match = (v: string) => v.toLowerCase().includes(q)
   const configs = [
     ['课程目录', 'courses'],
+    ['番茄钟与专注记录', 'focus'],
+    ['视频自习室与导入课程视频', 'videos'],
     ['学习计划与倒计时', 'plan'],
     ['错题本', 'review/wrong'],
     ['英语单词', 'words'],

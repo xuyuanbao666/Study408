@@ -100,6 +100,8 @@ async function sweep() {
       ['reference/pol', '.timeline-date'],
       ['labs', '.lab-cards'],
       ['papers', '.check-line'],
+      ['focus', '.clock-time'],
+      ['videos', '.video-drop'],
     ]) {
       await visit(hash, selector)
       await layout(w + ' ' + hash)
@@ -107,7 +109,7 @@ async function sweep() {
         await snap((hash || 'home') + w)
     }
     if (process.env.QUICK && w === 1360) continue
-    for (let i = 1; i <= 20; i++) {
+    for (let i = 1; i <= 60; i++) {
       const id = 'l' + String(i).padStart(2, '0')
       await visit('lab/' + id, '.lab-shell button')
       await layout(w + ' ' + id)

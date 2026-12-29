@@ -18,6 +18,7 @@ import {
   Library,
   NotebookTabs,
   FlaskConical,
+  MonitorPlay,
   PenLine,
   ChartNoAxesColumn,
   Settings,
@@ -29,7 +30,10 @@ import { Home } from './home'
 import { Plan, PlanDialog } from './planner'
 import { Settings as Preferences } from './settings'
 import './style.css'
-import { Courses, Labs, Lab } from './courses'
+import { FocusButton, Focus } from './focus'
+import { Courses } from './courses'
+const Labs = lazy(() => import('./laboratory').then((m) => ({ default: m.Labs })))
+const Lab = lazy(() => import('./laboratory').then((m) => ({ default: m.Lab })))
 const Lesson = lazy(() => import('./lesson').then((m) => ({ default: m.LessonPage })))
 const Quiz = lazy(() => import('./quiz').then((m) => ({ default: m.Quiz })))
 const Solve = lazy(() => import('./quiz').then((m) => ({ default: m.Solve })))
@@ -41,6 +45,7 @@ const Flash = lazy(() => import('./review').then((m) => ({ default: m.Flash })))
 const Papers = lazy(() => import('./papers'))
 const Report = lazy(() => import('./report'))
 const Reference = lazy(() => import('./reference'))
+const VideoRoom = lazy(() => import('./video'))
 const Finder = lazy(() => import('./search'))
 const nav = [
   ['', '自习室', House],
@@ -48,6 +53,7 @@ const nav = [
   ['quiz', '刷题', PenLine],
   ['review', '复习本', NotebookTabs],
   ['labs', '实验室', FlaskConical],
+  ['videos', '视频', MonitorPlay],
   ['report', '学习报告', ChartNoAxesColumn],
 ] as const
 const route = () => location.hash.replace(/^#\/?/, '').split('/')
@@ -96,6 +102,7 @@ function Header({ part, open, dark }: { part: string; open: (item: Overlay) => v
             <span>搜索知识点</span>
             <kbd>/</kbd>
           </button>
+          <FocusButton />
           <IconButton
             name={dark ? '切换浅色' : '切换深色'}
             onClick={() =>
@@ -117,6 +124,7 @@ function Header({ part, open, dark }: { part: string; open: (item: Overlay) => v
 function View({ path }: { path: string[] }) {
   const [p, id = '', extra = ''] = path
   if (!p) return <Home />
+  if (p === 'focus') return <Focus />
   if (p === 'plan') return <Plan />
   if (p === 'courses') return <Courses id={id} />
   if (p === 'lesson' && Object.hasOwn(meta, id))
@@ -205,6 +213,10 @@ function App() {
   const [path, setPath] = useState(route),
     [layer, open] = useState<Overlay | null>(null),
     [message, setMessage] = useState('')
+  const [usedMedia, setUsedMedia] = useState(path[0] === 'videos')
+  useEffect(() => {
+    if (path[0] === 'videos') setUsedMedia(true)
+  }, [path[0]])
   const [update, setUpdate] = useState<ServiceWorker | null>(null),
     [offline, setOffline] = useState(!navigator.onLine)
   const [system, sys] = useState(matchMedia('(prefers-color-scheme:dark)').matches)
@@ -301,7 +313,10 @@ function App() {
   }, [dark, s.prefs.font])
   useEffect(() => {
     document.title =
-      (meta[path[1]]?.title || nav.find(([v]) => v === path[0])?.[1] || '考研自习室') + ' · 研途408'
+      (meta[path[1]]?.title ||
+        (path[0] === 'focus' ? '番茄钟' : '') ||
+        nav.find(([v]) => v === path[0])?.[1] ||
+        '考研自习室') + ' · 研途408'
   }, [path])
   const close = () => open(null)
   return (
@@ -340,12 +355,21 @@ function App() {
           <button onClick={() => setUpdate(null)}>稍后</button>
         </div>
       )}
-      <main className="wrap" key={path.join('/')} tabIndex={-1}>
-        <Boundary>
-          <Suspense fallback={<Loading />}>
-            <View path={path} />
-          </Suspense>
-        </Boundary>
+      <main className="wrap" tabIndex={-1}>
+        {path[0] !== 'videos' && (
+          <Boundary key={path.join('/')}>
+            <Suspense fallback={<Loading />}>
+              <View path={path} />
+            </Suspense>
+          </Boundary>
+        )}
+        {(usedMedia || path[0] === 'videos') && (
+          <Boundary key="room">
+            <Suspense fallback={<Loading />}>
+              <VideoRoom active={path[0] === 'videos'} linked={path[1] || ''} />
+            </Suspense>
+          </Boundary>
+        )}
       </main>
       <footer className="wrap footer">
         <span>研途 408　·　{portable ? '单文件离线版' : '考研自习室'}</span>

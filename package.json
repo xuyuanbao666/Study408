@@ -1,6 +1,6 @@
 {
   "name": "study408",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "type": "module",
   "scripts": {
@@ -11,6 +11,7 @@
     "predev": "npm run check",
     "test": "node tests/browser.mjs",
     "test:portable": "node tests/portable.mjs",
+    "test:features": "node tests/features.mjs",
     "format": "prettier --write src/**/*.tsx src/*.ts src/*.tsx src/*.css tests/*.mjs scripts/*.mjs"
   },
   "dependencies": {

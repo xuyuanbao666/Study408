@@ -1,0 +1,44 @@
+{
+  "id": "l58",
+  "goal": "读出图表的起止值和变化量，用英文准确描述趋势。",
+  "steps": [
+    "选择“电子阅读”，切换折线和柱状图，观察橙色端点。拖动“起年”和“止年”，比较占比之差和相对增幅。",
+    "选择“起止值”，在已有主语后点选词块或直接续写英文，点“核对句子”，根据反馈修改动词、介词和年份。",
+    "保持年份不变，依次切换“净变化”和“名词句”，分别用动词和名词表达同一变化。点“查看范句”并展开“放进作文首段”。",
+    "选择“社团参与”，对比 2021 至 2022 年与 2020 至 2024 年。两段净变化都为零，判断哪一段能说占比始终不变。"
+  ],
+  "theory": [
+    {
+      "title": "用起止值交代趋势",
+      "body": "写过去一段时间的图表时，先确定指标和时间，再按起止值选过去式动词。占比由 20% 升至 55%，可写 rose from 20% to 55%。如果中途出现回落，只能概括总体上升，不能说每年都上升。"
+    },
+    {
+      "title": "用变化量改写同一句话",
+      "body": "描述幅度时，动词后接 by，变化名词后接 of。例如占比由 65% 降到 30%，可写 fell by 35 percentage points。改用名词句时，先写 There was a fall of，再写幅度，最后用 in 引出指标。"
+    },
+    {
+      "title": "易错辨析",
+      "body": "占比从 40% 升至 60%，两数相减得 20 个百分点，再用 20 除以起点 40，得到相对增幅 50%。若写 rose by 20%，按相对增幅反推终点只有 48%。写图表作文要分清水平、百分点差和相对变化率。"
+    }
+  ],
+  "checks": [
+    {
+      "stem": "某校骑车上学的学生占比由 25% 升至 40%。若要用百分点表示增量，应如何补全 The share of students who cycled to school rose ___？",
+      "options": ["to 15%", "by 15%", "by 15 percentage points", "by 60 percentage points"],
+      "answer": 2,
+      "explain": "先算 40 − 25 = 15，得到 15 个百分点，变化动词后用 by。相对增幅为 15 ÷ 25 = 60%，终点是 40%，两者都不等于百分点增量。"
+    },
+    {
+      "stem": "图书借阅率在 2021 至 2024 年依次为 50%、65%、42%、50%。哪一句准确概括全期净变化，并且不暗示中途一直不变？",
+      "options": ["The rate showed no net change.", "The rate remained at 50% throughout.", "The rate rose steadily.", "The rate fell by 8 percentage points."],
+      "answer": 0,
+      "explain": "末年与首年相减为 50 − 50 = 0，所以可说 no net change。中途先升至 65%，再降至 42%，不能说全程保持 50% 或持续上升。8 个百分点只是首年到第三年的降幅。"
+    },
+    {
+      "stem": "某市纸质报刊订阅率从 70% 降至 49%。用名词结构和百分点补全 There was ___ in the subscription rate。",
+      "options": ["a fall by 21%", "a rise of 21 percentage points", "a fall of 30 percentage points", "a fall of 21 percentage points"],
+      "answer": 3,
+      "explain": "从 70% 降至 49%，方向为下降，差值为 70 − 49 = 21 个百分点。名词 fall 后用 of 引出幅度。21 ÷ 70 = 30% 表示相对降幅，不能改写为 30 个百分点。"
+    }
+  ]
+}

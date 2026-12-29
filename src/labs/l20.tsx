@@ -1,4 +1,5 @@
-import { useRef, useState, useLayoutEffect } from 'react'
+import { useRef, useState, useLayoutEffect, useEffect, useMemo } from 'react'
+import { Pause, Play, Shuffle } from 'lucide-react'
 
 type Model = 'normal' | 'binomial' | 'poisson'
 type Bounds = [number, number]
@@ -34,6 +35,81 @@ function masses(kind: Model, n: number, p: number, lambda: number) {
     if (k) choose = (choose * (n - k + 1)) / k
     return choose * p ** k * (1 - p) ** (n - k)
   })
+}
+
+const maxDraws = 10000
+const preview = 100
+
+// Each group reuses its uniform sequence when the sample size or parameters change.
+function stream(group: number) {
+  let state = Math.imul(group, 0x9e3779b1) >>> 0
+  function uniform() {
+    state = (Math.imul(state, 1664525) + 1013904223) >>> 0
+    return (state + 0.5) / 4294967296
+  }
+  const u = new Float64Array(maxDraws)
+  const z = new Float64Array(maxDraws)
+  for (let i = 0; i < maxDraws; i++) {
+    u[i] = uniform()
+    z[i] = Math.sqrt(-2 * Math.log(u[i])) * Math.cos(2 * Math.PI * uniform())
+  }
+  return { u, z }
+}
+
+function observations(random: ReturnType<typeof stream>, mass: number[], mu: number, sigma: number) {
+  if (!mass.length) return random.z.map((z) => mu + sigma * z)
+  let sum = 0
+  const cdf = mass.map((value) => (sum += value))
+  return random.u.map((u) => {
+    let lo = 0
+    let hi = cdf.length - 1
+    while (lo < hi) {
+      const mid = (lo + hi) >>> 1
+      if (u < cdf[mid]) hi = mid
+      else lo = mid + 1
+    }
+    return lo
+  })
+}
+
+function measure(
+  data: Float64Array,
+  count: number,
+  a: number,
+  b: number,
+  min: number,
+  max: number,
+  binWidth: number,
+) {
+  const discrete = min === 0
+  const bins = new Array<number>(discrete ? max + 1 : (max - min) / binWidth).fill(0)
+  const indexOf = (v: number) =>
+    v < min || v > max ? -1 : Math.min(bins.length - 1, Math.floor((v - min) / binWidth))
+  let hits = 0
+  let outside = 0
+  let average = 0
+  let m2 = 0
+  for (let i = 0; i < count; i++) {
+    const value = data[i]
+    if (a <= value && value <= b) hits++
+    const k = indexOf(value)
+    if (k < 0) outside++
+    else bins[k]++
+    const delta = value - average
+    average += delta / (i + 1)
+    m2 += delta * (value - average)
+  }
+  const heights = bins.map((n) => (count ? n / (count * binWidth) : 0))
+  return {
+    hits,
+    outside,
+    average,
+    variance: count > 1 ? m2 / (count - 1) : 0,
+    frequency: count ? hits / count : 0,
+    bins,
+    heights,
+    indexOf,
+  }
 }
 
 type SliderProps = {
@@ -77,6 +153,14 @@ export default function L20() {
   const [lambda, setLambda] = useState(3)
   const [[a, b], setBounds] = useState<Bounds>(initial.normal)
   const [step, setStep] = useState(0)
+  const [explaining, setExplaining] = useState(false)
+  const [pace, setPace] = useState(1)
+  const [count, setCount] = useState(preview)
+  const [group, setGroup] = useState(1)
+  const [running, setRunning] = useState(false)
+  const [batch, setBatch] = useState(10)
+  const [intervalWidth, setIntervalWidth] = useState(0.5)
+  const [drops, setDrops] = useState(0)
   const plot = useRef<HTMLDivElement>(null)
   const [width, setWidth] = useState(560)
   useLayoutEffect(() => {
@@ -92,7 +176,9 @@ export default function L20() {
   const variance = normal ? sigma ** 2 : bin ? n * p * (1 - p) : lambda
   const min = normal ? -8 : 0
   const max = normal ? 8 : bin ? n : 30
-  const mass = masses(kind, n, p, lambda)
+  const mass = useMemo(() => masses(kind, n, p, lambda), [kind, n, p, lambda])
+  const random = useMemo(() => stream(group), [group])
+  const data = useMemo(() => observations(random, mass, mu, sigma), [random, mass, mu, sigma])
   const za = (a - mu) / sigma
   const zb = (b - mu) / sigma
   const sum = (start: number, end: number) => mass.slice(start, end).reduce((total, v) => total + v, 0)
@@ -122,27 +208,81 @@ export default function L20() {
     setP(0.5)
     setLambda(3)
     setStep(0)
+    setExplaining(false)
+    setPace(1)
+    setCount(preview)
+    setGroup(1)
+    setRunning(false)
+    setBatch(10)
+    setIntervalWidth(0.5)
+    setDrops(0)
   }
 
+  function seek(next: number, animate = false) {
+    const target = clamp(Math.round(next), 0, maxDraws)
+    setRunning(false)
+    setDrops(animate ? Math.min(7, Math.max(0, target - count)) : 0)
+    setCount(target)
+  }
+
+  useEffect(() => {
+    if (!running) return
+    const handle = window.setTimeout(() => {
+      const next = Math.min(count + batch, maxDraws)
+      setDrops(Math.min(7, next - count))
+      setCount(next)
+      if (next === maxDraws) setRunning(false)
+    }, 420)
+    return () => window.clearTimeout(handle)
+  }, [batch, count, running])
+
+  useEffect(() => {
+    if (!explaining) return
+    const handle = window.setTimeout(() => {
+      setStep(step + 1)
+      if (step === 1) setExplaining(false)
+    }, 4000 / pace)
+    return () => window.clearTimeout(handle)
+  }, [explaining, pace, step])
+
   const plotMax = kind === 'poisson' ? Math.max(8, b, Math.ceil(lambda + 4 * Math.sqrt(lambda))) : max
-  const left = 38
+  const binWidth = normal ? intervalWidth : 1
+  const stats = useMemo(
+    () => measure(data, count, a, b, min, plotMax, binWidth),
+    [data, count, a, b, min, plotMax, binWidth],
+  )
+  const observed = count ? show(100 * stats.frequency, 2) + '%' : '—'
+  const difference = (stats.frequency - probability) * 100
+  const left = 36
   const right = width - 12
-  const top = 14
-  const bottom = width < 380 ? 166 : 200
+  const top = 20
+  const bottom = width < 380 ? 174 : 210
   const unit = (right - left) / (plotMax - min + (normal ? 0 : 1))
   const x = (t: number) => left + unit * (t - min + (normal ? 0 : 0.5))
   // Keep peak heights monotone as the scale adapts to the changing distribution.
-  const ceiling = normal ? 0.24 + 0.28 / sigma : 0.1 + 0.9 * Math.max(...mass)
-  const tickStep = ceiling >= 0.6 ? 0.2 : ceiling >= 0.3 ? 0.1 : 0.05
+  const baseTop = normal ? 0.24 + 0.28 / sigma : 0.1 + 0.9 * Math.max(...mass)
+  const ceiling = Math.max(baseTop, 1.08 * Math.max(...stats.heights))
+  const tickStep =
+    ceiling >= 3 ? 1 : ceiling >= 1.2 ? 0.5 : ceiling >= 0.6 ? 0.2 : ceiling >= 0.3 ? 0.1 : 0.05
   const levels = Array.from({ length: 1 + Math.floor(ceiling / tickStep + 1e-9) }, (_, i) => i * tickStep)
   const y = (v: number) => bottom - (v / ceiling) * (bottom - top)
   const f = (v: number) => density((v - mu) / sigma) / sigma
-  function curve(start: number, end: number) {
-    return Array.from({ length: 321 }, (_, i) => {
-      const t = start + (i / 320) * (end - start)
-      return round(x(t)) + ',' + round(y(f(t)))
-    }).join(' ')
-  }
+  const contours = useMemo(() => {
+    function curve(start: number, end: number) {
+      return Array.from({ length: 321 }, (_, i) => {
+        const t = start + (i / 320) * (end - start)
+        return round(x(t)) + ',' + round(y(f(t)))
+      }).join(' L')
+    }
+    return normal
+      ? {
+          line: 'M' + curve(min, max),
+          fill: 'M' + x(a) + ',' + bottom + ' L' + curve(a, b) + ' L' + x(b) + ',' + bottom + ' Z',
+        }
+      : null
+  }, [normal, a, b, min, max, mu, sigma, bottom, unit, ceiling])
+  const shift = (x: number, y: number) => 'translate(' + x + 'px,' + y + 'px)'
+  const column = (center: number, value: number) => shift(center, bottom) + ' scaleY(' + value / ceiling + ')'
   const divisions = Math.max(2, Math.floor((right - left) / 36))
   const stride = normal
     ? divisions >= 8
@@ -179,14 +319,41 @@ export default function L20() {
       .l20 .l20-slider span { display:flex; justify-content:space-between; align-items:baseline; gap:6px; }
       .l20 .l20-slider strong { color:var(--brand); font-size:16px; }
       .l20 .l20-slider input[type=range] { width:100%; height:24px; padding:0; margin:0; border:0; cursor:pointer; accent-color:var(--brand); background:transparent; }
-      .l20 .l20-summary { display:flex; gap:6px 18px; align-items:center; flex-wrap:wrap; margin-bottom:7px; }
+      .l20 .l20-summary { display:flex; gap:6px 18px; align-items:center; flex-wrap:wrap; justify-content:space-between; }
       .l20 .l20-summary strong { font-size:21px; color:var(--brand); line-height:1.3; }
       .l20 .l20-summary span { display:inline-flex; flex-wrap:wrap; align-items:center; gap:3px 8px; }
       .l20 .l20-plot svg { display:block; width:100%; color:var(--muted); cursor:crosshair; }
       .l20 .l20-legend { display:flex; flex-wrap:wrap; gap:3px 14px; align-items:center; }
       .l20 .l20-legend span { display:inline-flex; align-items:center; gap:5px; }
       .l20 .l20-legend i { display:inline-block; background:var(--brand); width:11px; height:11px; border-radius:2px; }
-      .l20 .l20-legend b { display:inline-block; width:15px; border-top:2px dashed var(--accent); }
+      .l20 .l20-legend b { display:inline-block; width:15px; border-top:2px dashed var(--ink); }
+      .l20 .l20-legend .l20-emp { background:var(--accent); }
+      .l20 .l20-summary .l20-emp { color:var(--accent); }
+      .l20 .l20-stage { display:grid; gap:9px; grid-template-columns:minmax(0,1fr); }
+      .l20 .l20-comparison { display:grid; gap:3px; }
+      .l20 .l20-measure { display:grid; gap:8px 12px; grid-template-columns:repeat(auto-fit,minmax(min(100%,117px),1fr)); align-items:center; padding-block:8px; border-block:1px solid var(--line); }
+      .l20 .l20-stat { display:flex; flex-direction:column; gap:2px; }
+      .l20 .l20-stat strong { font-size:15px; }
+      .l20 .l20-track { height:4px; border-radius:3px; background:var(--line); overflow:hidden; }
+      .l20 .l20-track i { height:100%; display:block; transform-origin:left; transition:transform 260ms ease-out; }
+      .l20 .l20-controls button { display:inline-flex; gap:5px; align-items:center; justify-content:center; }
+      .l20 .l20-controls select { padding:6px; font-size:14px; }
+      .l20 .l20-controls label { display:inline-flex; align-items:center; gap:5px; }
+      .l20 .l20-live { display:flex; align-items:center; gap:7px; flex-wrap:wrap; }
+      .l20 .l20-live .l20-slider { flex:1 1 180px; }
+      .l20 .l20-move { transition:transform 240ms ease-out,opacity 180ms ease-out; }
+      .l20 .l20-trace { transition:d 200ms ease-out; }
+      .l20 .l20-drop { opacity:0; animation:l20-fall 300ms cubic-bezier(.38,.04,.57,.99) both; }
+      @keyframes l20-fall {
+        0% { transform:translateY(0px); opacity:0; }
+        12% { opacity:1; }
+        84% { opacity:1; transform:translateY(var(--l20-to)); }
+        100% { opacity:0; transform:translateY(var(--l20-to)); }
+      }
+      @media (prefers-reduced-motion:reduce){
+        .l20 .l20-drop { animation:none; }
+        .l20 .l20-trace,.l20 .l20-move,.l20 .l20-track i { transition:none; }
+      }
       .l20 .lab-note { overflow-wrap:anywhere; }
       .l20 .l20-steps { display:flex; gap:6px 12px; flex-wrap:wrap; align-items:center; justify-content:space-between; margin-bottom:6px; }
       .l20 .l20-steps button { background:var(--paper); }
@@ -235,32 +402,54 @@ export default function L20() {
           <Slider label="平均次数 λ" value={lambda} min={0.1} max={12} step={0.1} update={setLambda} />
         )}
       </div>
-      <div className="lab-stage">
+      <div className="lab-stage l20-stage">
         <div className="l20-summary">
           <span aria-live="polite">
             {event}
             <strong>≈ {percent}</strong>
           </span>
           <span>
-            E(X) = {round(mean, 4)}　D(X) = {round(variance, 4)}
+            抽样频率<strong className="l20-emp">{observed}</strong>
           </span>
         </div>
+        <div className="l20-comparison" aria-hidden>
+          <div className="l20-track" aria-hidden>
+            <i style={{ background: 'var(--brand)', transform: 'scaleX(' + probability + ')' }} />
+          </div>
+          <div className="l20-track" aria-hidden>
+            <i style={{ background: 'var(--accent)', transform: 'scaleX(' + stats.frequency + ')' }} />
+          </div>
+        </div>
         <div className="l20-legend l20-muted">
-          <span>{normal ? '概率密度 f(x)' : '概率 P(X = k)'}</span>
           <span>
             <i />
-            所选{normal ? '面积' : '柱子'}
+            {normal ? '理论密度 · 选区面积' : '理论概率 · 选中深色柱'}
+          </span>
+          <span>
+            <i className="l20-emp" />
+            {normal ? '样本密度' : '样本频率'}
           </span>
           <span>
             <b />
-            均值
+            理论均值
           </span>
         </div>
         <div ref={plot} className="l20-plot">
           <svg
             viewBox={'0 0 ' + width + ' ' + (bottom + 28)}
             role="img"
-            aria-label={names[kind] + '，' + event + ' 约为 ' + percent}
+            aria-label={
+              names[kind] +
+              '，' +
+              event +
+              ' 约为 ' +
+              percent +
+              '，抽样 ' +
+              count +
+              ' 次，命中 ' +
+              stats.hits +
+              ' 次'
+            }
             onClick={(e) => {
               const rect = e.currentTarget.getBoundingClientRect()
               if (!rect.width) return
@@ -282,39 +471,21 @@ export default function L20() {
                 {t}
               </text>
             ))}
-            {normal ? (
-              <>
-                <polygon
-                  points={x(a) + ',' + bottom + ' ' + curve(a, b) + ' ' + x(b) + ',' + bottom}
-                  fill="var(--brand)"
-                  opacity={0.32}
-                />
-                <polyline fill="none" stroke="var(--brand)" strokeWidth={2.4} points={curve(min, max)} />
-                {[a, b].map((v, i) => (
-                  <g key={i}>
-                    <line
-                      x1={x(v)}
-                      y1={bottom}
-                      x2={x(v)}
-                      y2={y(f(v))}
-                      stroke="var(--brand)"
-                      strokeWidth={1.5}
-                    />
-                    <circle cx={x(v)} cy={y(f(v))} r={3.5} fill="var(--brand)" />
-                  </g>
-                ))}
-              </>
+            {contours ? (
+              <path d={contours.fill} className="l20-trace" fill="var(--brand)" opacity={0.2} />
             ) : (
               mass.slice(0, plotMax + 1).map((v, k) => (
                 <rect
                   key={k}
-                  x={x(k) - unit * 0.39}
-                  width={unit * 0.78}
-                  y={y(v)}
-                  height={bottom - y(v)}
+                  className="l20-move"
+                  x={-unit * 0.4}
+                  width={unit * 0.8}
+                  y={top - bottom}
+                  height={bottom - top}
+                  style={{ transform: column(x(k), v) }}
                   rx={Math.min(2, unit / 6)}
                   fill="var(--brand)"
-                  opacity={k >= a && k <= b ? 1 : 0.23}
+                  opacity={k >= a && k <= b ? 1 : 0.26}
                 >
                   <title>
                     P(X = {k}) ≈ {show(v)}
@@ -322,20 +493,206 @@ export default function L20() {
                 </rect>
               ))
             )}
+            {stats.heights.map((h, k) => {
+              const start = min + k * binWidth
+              const center = normal ? start + binWidth / 2 : k
+              const barWidth = unit * binWidth * (normal ? 0.96 : 0.4)
+              const label = normal
+                ? '[' + start + ', ' + (start + binWidth) + (k === stats.heights.length - 1 ? ']' : ')')
+                : 'X = ' + k
+              return (
+                <rect
+                  key={k}
+                  className="l20-move"
+                  x={-barWidth / 2}
+                  width={barWidth}
+                  y={top - bottom}
+                  height={bottom - top}
+                  style={{ transform: column(x(center), h) }}
+                  fill="var(--accent)"
+                  opacity={normal ? 0.64 : 0.93}
+                >
+                  <title>
+                    {label}，{stats.bins[k]} 次，{normal ? '样本密度' : '样本频率'} {show(h, 4)}
+                    {normal ? '' : '，理论概率 ' + show(mass[k], 4)}
+                  </title>
+                </rect>
+              )
+            })}
+            {contours && (
+              <>
+                <path
+                  className="l20-trace"
+                  d={contours.line}
+                  fill="none"
+                  stroke="var(--brand)"
+                  strokeWidth={2.4}
+                />
+                {[a, b].map((v, i) => (
+                  <g key={i}>
+                    <line
+                      className="l20-move"
+                      y1={0}
+                      y2={top - bottom}
+                      style={{ transform: column(x(v), f(v)) }}
+                      stroke="var(--brand)"
+                      strokeWidth={1.5}
+                    />
+                    <circle
+                      className="l20-move"
+                      style={{ transform: shift(x(v), y(f(v))) }}
+                      r={3.5}
+                      fill="var(--brand)"
+                      stroke="var(--paper)"
+                    />
+                  </g>
+                ))}
+              </>
+            )}
             <line
-              x1={x(mean)}
-              x2={x(mean)}
-              y1={top}
+              className="l20-move"
+              style={{ transform: shift(x(mean), 0) }}
+              y1={top - 7}
               y2={bottom}
-              stroke="var(--accent)"
+              stroke="var(--ink)"
               strokeDasharray="5 4"
-              strokeWidth={2}
+              strokeWidth={1.5}
+              pointerEvents="none"
             />
+            <g key={group + '-' + count} aria-hidden="true" pointerEvents="none">
+              {Array.from({ length: drops }, (_, i) => {
+                const value = data[count - drops + i]
+                const k = stats.indexOf(value)
+                if (k < 0) return null
+                return (
+                  <circle
+                    key={i}
+                    className="l20-drop"
+                    cx={x(value)}
+                    cy={6}
+                    r={3.5}
+                    fill="var(--accent)"
+                    stroke="var(--paper)"
+                    style={
+                      {
+                        '--l20-to': y(stats.heights[k]) - 6 + 'px',
+                        animationDelay: i * 16 + 'ms',
+                      } as React.CSSProperties
+                    }
+                  />
+                )
+              })}
+            </g>
           </svg>
         </div>
         <div className="l20-muted">
-          点击图中横坐标可移动最近的区间端点。
+          点击横坐标移动最近的区间端点。
           {kind === 'poisson' && '图只画到 ' + plotMax + ' 次，更大的次数仍有概率。'}
+          {stats.outside > 0 && '图外的 ' + stats.outside + ' 个样本也计入统计。'}
+        </div>
+        <div className="lab-bar l20-controls">
+          <button
+            type="button"
+            className="primary"
+            disabled={count === maxDraws}
+            onClick={() => setRunning(!running)}
+          >
+            {running ? <Pause aria-hidden /> : <Play aria-hidden />}
+            {running ? '暂停抽样' : '连续抽样'}
+          </button>
+          <label>
+            每批
+            <select
+              aria-label="每批抽样次数"
+              value={batch}
+              onChange={(e) => setBatch(Number(e.currentTarget.value))}
+            >
+              {[1, 10, 100].map((v) => (
+                <option key={v} value={v}>
+                  {v} 次
+                </option>
+              ))}
+            </select>
+          </label>
+          <button type="button" disabled={count === maxDraws} onClick={() => seek(count + 1, true)}>
+            抽 1 次
+          </button>
+          <button type="button" disabled={count >= maxDraws - 1} onClick={() => seek(count + 100, true)}>
+            抽 {count >= maxDraws - 1 ? 100 : Math.min(100, maxDraws - count)} 次
+          </button>
+          <button
+            type="button"
+            onClick={() => {
+              setRunning(false)
+              setGroup(group + 1)
+              setCount(count || preview)
+              setDrops(0)
+            }}
+          >
+            <Shuffle aria-hidden />
+            换一组
+          </button>
+          <button type="button" disabled={!count && !running} onClick={() => seek(0)}>
+            清空
+          </button>
+        </div>
+        <div className="l20-measure">
+          <div className="l20-stat">
+            <span className="l20-muted">区间命中 / 总次数</span>
+            <strong>
+              {stats.hits} / {count}
+            </strong>
+          </div>
+          <div className="l20-stat">
+            <span className="l20-muted">频率 − 理论概率</span>
+            <strong>
+              {count ? (round(difference, 2) > 0 ? '+' : '') + round(difference, 2) + ' 个百分点' : '—'}
+            </strong>
+          </div>
+          <div className="l20-stat">
+            <span className="l20-muted">E(X) = {round(mean, 4)}</span>
+            <strong>样本均值 {count ? round(stats.average, 4) : '—'}</strong>
+          </div>
+          <div className="l20-stat">
+            <span className="l20-muted">D(X) = {round(variance, 4)}</span>
+            <strong>样本方差 {count > 1 ? round(stats.variance, 4) : '—'}</strong>
+          </div>
+        </div>
+        <div className="l20-live l20-controls">
+          <Slider
+            label={'第 ' + group + ' 组 · 样本量'}
+            min={0}
+            max={maxDraws}
+            step={1}
+            value={count}
+            update={seek}
+          />
+          {normal && (
+            <label>
+              组距
+              <select
+                value={intervalWidth}
+                aria-label="直方图组距"
+                onChange={(e) => setIntervalWidth(Number(e.currentTarget.value))}
+              >
+                {[0.25, 0.5, 1].map((v) => (
+                  <option key={v} value={v}>
+                    {v}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+        </div>
+        <div className="l20-muted">
+          {count === maxDraws && '已达 10000 次。'}
+          {count > 0 &&
+            '最近一次 X ' +
+              (normal ? '≈ ' : '= ') +
+              round(data[count - 1], 4) +
+              (a <= data[count - 1] && data[count - 1] <= b ? '，命中。' : '，未命中。')}
+          拖动样本量可回放本组，改变选区保留样本。
+          {normal ? '柱高为频率除以组距，命中按原始值统计。' : '橙色窄柱表示该取值的频率。'}
         </div>
       </div>
       <div className="l20-pair">
@@ -373,13 +730,47 @@ export default function L20() {
           <strong>
             {step + 1} / 3　{['确定分布', '求区间概率', '用补集核对'][step]}
           </strong>
-          <div className="lab-bar">
-            <button type="button" disabled={step === 0} onClick={() => setStep(step - 1)}>
+          <div className="lab-bar l20-controls">
+            <button
+              type="button"
+              disabled={step === 0}
+              onClick={() => {
+                setExplaining(false)
+                setStep(step - 1)
+              }}
+            >
               上一步
             </button>
-            <button type="button" disabled={step === 2} onClick={() => setStep(step + 1)}>
+            <button
+              type="button"
+              disabled={step === 2}
+              onClick={() => {
+                setExplaining(false)
+                setStep(step + 1)
+              }}
+            >
               下一步
             </button>
+            <button
+              type="button"
+              onClick={() => {
+                if (step === 2) setStep(0)
+                setExplaining(!explaining)
+              }}
+            >
+              {explaining ? '暂停推导' : step === 2 ? '重播推导' : '播放推导'}
+            </button>
+            <select
+              aria-label="推导播放速度"
+              value={pace}
+              onChange={(e) => setPace(Number(e.currentTarget.value))}
+            >
+              {[0.5, 1, 2].map((v) => (
+                <option key={v} value={v}>
+                  {v}×
+                </option>
+              ))}
+            </select>
           </div>
         </div>
         {step === 0 ? (

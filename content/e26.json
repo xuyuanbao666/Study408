@@ -1,0 +1,416 @@
+[
+  {
+    "id": "e26a",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "被动语态与信息重组",
+    "intro": "从动作、参与者和时间入手，判断哪些被动句适合改成主动句，哪些更适合保留原来的话题。",
+    "tags": [
+      "被动语态",
+      "施事与受事",
+      "时态与情态",
+      "转述结构",
+      "英译汉"
+    ],
+    "minutes": 24,
+    "sections": [
+      {
+        "title": "先还原动作，再确定谁做了什么",
+        "body": "读到 The samples were tested by two labs.，先抓住 tested 的动作义“检测”，再问检测什么、谁来检测。句首的样本接受检测，两个实验室负责检测。还原成 Two labs tested the samples.，两方的角色就清楚了。\n\n注意动词搭配。有些动作要带上介词才完整。The complaint was never dealt with. 的核心是 deal with，整句可译为“这起投诉一直无人处理”。改写成主动句时也要保留 with。\n\n长句先找主句谓语。The letters sent yesterday were returned. 中，sent yesterday 说明是哪些信，were returned 才是整句要交代的动作。可译为“昨天寄出的那些信退回来了”。若把“昨天”放在“退回”前，就弄错了时间。"
+      },
+      {
+        "title": "把时间、进度和语气一起带过去",
+        "body": "比较三种说法。The bridge is being repaired. 表示正在修桥。The bridge has been repaired. 表示修桥工作已经完成。The bridge may be repaired. 在这里表示可能进行维修。读到过去分词时，回看前面的助动词，决定该用“正在”“已经”还是“可能”。\n\n否定词也要跟着它所限制的意思走。Visitors are not required to register. 表示访客无须登记。至于能否自愿登记，原句没有明确说明。换成 are not allowed to register，才表示不准登记。"
+      },
+      {
+        "title": "按上下文选择汉语主语",
+        "body": "上文若在介绍两家实验室的分工，可以接“两家实验室检测了样本”。上文若一直在追踪样本的去向，接“这些样本由两家实验室检测”更连贯。两种译法都保留了动作双方，只是句首话题不同。\n\n原文没说谁做的，就别补出具体机构。The deadline was extended. 可译为“截止日期延后了”。若句中有明确的受损意味，如店铺被洪水淹没，保留“被”也很自然。最后连读前后两句，看看读者能否顺着同一个话题追踪事件。"
+      },
+      {
+        "title": "例题 · 区分预测和已经发生的事",
+        "body": "The new route is expected to cut travel time by ten minutes. 先看 is expected，知道这是对效果的预期。再看 to cut，真正让行程缩短的是新线路。最后看 by ten minutes，它说明缩短的幅度。\n\n合起来可译为“预计新线路能把行程时间缩短十分钟”。若译成“新线路已将行程时间缩短到十分钟”，既把预期写成了事实，又把减少量误作剩余量。表达“缩短到十分钟”要用 to ten minutes。"
+      },
+      {
+        "title": "易错辨析 · 两个 by 各管什么",
+        "body": "By noon, all the maps had been checked by volunteers. 第一个 by 后面的正午给出最晚时间，第二个 by 后面的人执行核对动作。可译为“到中午时，志愿者已经核对完了所有地图”。\n\n检验译文时，先把中文里的动作双方换回英文，再问“事情到哪一步了”“信息是谁说的”“数字表示什么”。遇到 is said to have done，要保留“据说”，还要译出动作在转述之前已经发生。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "看到 be＋过去分词表示动作时，怎样快速还原参与者？",
+        "back": "先问谁或什么接受动作，再找执行者。执行者缺席时，译文也可省略。"
+      },
+      {
+        "front": "is being checked 与 has been checked 分别突出什么？",
+        "back": "前者突出正在检查，后者突出检查已完成。"
+      },
+      {
+        "front": "如何区分 be not required to do 和 be not allowed to do？",
+        "back": "前者是无须做，后者是不准做。"
+      },
+      {
+        "front": "The delay was accounted for. 中的 for 能否丢掉？",
+        "back": "不能。account for 在此表示解释，整句意为“延误的原因得到了解释”。"
+      },
+      {
+        "front": "如何译出 The firm is said to have moved. 的两层信息？",
+        "back": "据说这家公司已经搬迁。is said 标注消息性质，to have moved 表示搬迁先于转述。"
+      },
+      {
+        "front": "cut the wait by five minutes 与 cut the wait to five minutes 有何区别？",
+        "back": "by 引出减少的时长，等待时间缩短了五分钟。to 引出最后的时长，等待时间缩短到五分钟。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The accounts were examined by an outside auditor. 哪一项准确还原了动作关系？",
+        "options": [
+          "The accounts examined an outside auditor.",
+          "An outside auditor prepared the accounts.",
+          "An outside auditor examined the accounts.",
+          "The accounts were sent to an outside auditor."
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。账目是审查对象，外部审计员执行审查。B 把审查换成了编制，D 只说送交，无法体现已经审查。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The final chapter is being revised. 根据这句话，末章目前处于什么状态？",
+        "options": [
+          "正在修订",
+          "已经定稿",
+          "等待首次撰写",
+          "修订计划已取消"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。is being revised 是现在进行时的被动形式。revised 虽为过去分词，这里仍表示修订正在进行。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Staff members are not required to attend the evening session. 哪项最符合原意？",
+        "options": [
+          "员工必须缺席晚间活动。",
+          "员工无权参加晚间活动。",
+          "员工都决定不参加晚间活动。",
+          "员工没有参加晚间活动的义务。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。not required 取消的是义务。A、B 都加入禁止意味，C 把出席要求误当成了员工的实际决定。",
+        "difficulty": 1
+      },
+      {
+        "stem": "A second request was turned down by the panel. 选出保留原意的主动句。",
+        "options": [
+          "The panel delayed a second request.",
+          "The panel turned down a second request.",
+          "The panel turned to a second request.",
+          "The panel put forward a second request."
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。turn down 在这里表示拒绝，改为主动句时要保留 down。turn to 表示转向，put forward 表示提出，delay 仅表示推迟。",
+        "difficulty": 1
+      },
+      {
+        "stem": "The entries were sorted by two assistants. They were sorted by date. 两句中的 by 短语依次说明什么？",
+        "options": [
+          "排序依据、完成时间",
+          "排序依据、执行者",
+          "执行者、排序依据",
+          "截止时间、执行者"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。two assistants 是能执行排序动作的人，sort entries by date 则是按日期给条目排序。date 在这里没有指明任何截止日期。",
+        "difficulty": 2
+      },
+      {
+        "stem": "上文一直在追踪一批手稿的去向。下句为 The manuscripts were later acquired by a university library. 若要继续以手稿为话题，并保留全部明示信息，哪项最合适？",
+        "options": [
+          "一家大学图书馆后来收藏了这批手稿。",
+          "这批手稿后来由一家大学图书馆收藏。",
+          "这批手稿后来由一家大学图书馆捐出。",
+          "这批手稿后来有人收藏了。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。B 延续“这批手稿”这个话题，又交代了收藏方。A 事实关系正确，但按题目要求，句首应继续谈手稿。C 颠倒了移交方向，D 漏掉收藏方。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The missing pages are believed to have been removed before the sale. 哪项最准确？",
+        "options": [
+          "人们认为，缺失的那几页在出售前就已被取走。",
+          "据证实，缺失的那几页在出售前已被取走。",
+          "人们认为，缺失的那几页将在出售时被取走。",
+          "人们在出售前就相信，那几页日后会被取走。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。are believed 只呈现一种看法，不能升级为证实。to have been removed 表示已经发生的被动动作，before the sale 指明取走书页的时间。",
+        "difficulty": 3
+      },
+      {
+        "stem": "The revised timetable is expected to reduce the average wait by six minutes. 哪一项同时保留了原句的确定程度和数字含义？",
+        "options": [
+          "调整时刻表已经把平均等候时间缩短到六分钟。",
+          "调整时刻表已经让平均等候时间减少了六分钟。",
+          "预计调整时刻表后，平均等候时间将缩短到六分钟。",
+          "预计调整时刻表后，平均等候时间将减少六分钟。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。is expected 表示预期，排除 A、B。by six minutes 指减少的量，C 把六分钟误当作调整后的等候时间。",
+        "difficulty": 2
+      },
+      {
+        "stem": "The signs may have been moved during the renovation. 从句中能得出什么？",
+        "options": [
+          "装修人员承认挪过标牌。",
+          "装修期间必须挪动标牌。",
+          "标牌可能在装修期间被挪动过。",
+          "装修结束后才获准挪动标牌。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。may have been moved 是对过去情况的推测。during 限定了动作发生的时段，句子没有说明谁挪过标牌，也没有表达义务或许可。",
+        "difficulty": 3
+      },
+      {
+        "stem": "把这句话改成以 The researchers 开头的主动句，再译成中文。Three possible causes have already been ruled out by the researchers.",
+        "solution": "The researchers have already ruled out three possible causes. 研究人员已经排除了三种可能的原因。\n\n共 5 分。执行者作主语 1 分，保留现在完成时 1 分，保留 already 和完整搭配 rule out 1 分，译出数量及“可能的原因”1 分，中文动作关系准确 1 分。",
+        "explain": "改写时把 by 后面的执行者移到句首，再把原主语放回动词后。完成时的助动词要和新主语搭配，out 仍属于动词短语。",
+        "difficulty": 2
+      },
+      {
+        "stem": "翻译并解释两个时间状语各自修饰什么。By the time the exhibition opened, all the labels had been checked, but two names were corrected only after a visitor complained.",
+        "solution": "参考译文为“展览开幕时，所有展签都已核对过，但其中有两个名字直到一位观众提出异议后才得到更正”。\n\n共 6 分。交代开幕这一时间参照点 1 分，译出所有展签此前均已核对 2 分，保留转折和两个名字 1 分，译出观众提出异议在先、改正在后 1 分，译出 only 的“才”1 分。",
+        "explain": "By the time 从句配合 had been checked，给核对工作设定了最晚完成时间。only after 从句修饰 were corrected。核对过展签并不能推出所有文字当时都已正确。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e26b",
+    "subject": "en",
+    "track": [
+      "1",
+      "2"
+    ],
+    "group": "词汇与句法",
+    "title": "让步句与否定转移",
+    "intro": "辨明作者承认了什么、坚持了什么，再结合语境判断否定落在哪里，避免把委婉意见译成绝对结论。",
+    "tags": [
+      "让步状语从句",
+      "介词短语",
+      "让步倒装",
+      "否定转移",
+      "否定范围"
+    ],
+    "minutes": 26,
+    "sections": [
+      {
+        "title": "从预期落差读出让步关系",
+        "body": "Although the hall was full, few people asked questions. 礼堂坐满了人，照理说提问者可能不少，实际却很少。这种预期与结果之间的落差就是理解让步的线索。把“礼堂坐满了人”标作作者承认的情况，把“提问者很少”标作主句的判断。\n\n让步部分也能后置。把 although 从句放到句尾，作者强调的判断仍在主句。判断重点要看连接词管到哪里，不能只看哪句话排在最后。"
+      },
+      {
+        "title": "看连接词后面接什么",
+        "body": "although、though 和 even though 可以引出带主语和谓语的从句。despite 和 in spite of 是介词或介词短语，后面可接名词或动名词。把 although the fee rose 改为 despite the rise in the fee，就保留了“尽管费用上涨”的意思。\n\neven though 通常把从句内容作为已知情况，even if 则说即使条件成立，结论也不变。读到 Even if the fee rises, I will stay.，可以确定说话人的打算，单凭这句话无法确定费用会涨。\n\n汉语常把“虽然”和“但是”配成一对。写英语时，若已经用 although 引出让步从句，主句通常直接写主语和谓语，无须再加 but。也可以去掉 although，把两部分写成由 but 连接的并列分句。"
+      },
+      {
+        "title": "识别前置成分和程度让步",
+        "body": "Small as the room was, it had two windows. 把 small 暂时放回 was 后面，得到 the room was small，再补上“虽然”就读通了。这里的表语移到了 as 前面，整句意为“房间虽小，却有两扇窗”。\n\nHowever carefully we plan, delays can occur. 中 however 紧接副词 carefully，合起来表示“无论计划得多周密”。若写成 However, delays can occur.，它单独作连接副词，表示“然而”。"
+      },
+      {
+        "title": "例题 · 主句上的否定怎么译",
+        "body": "Although the trial went well, I don’t think we should expand it yet. 第一步，圈出让步内容“试点很顺利”。第二步，读出说话人的意见。日常表达中，I don’t think 后接一个判断，常把否定意思落到后面的判断上，这种现象称为否定转移。\n\n第三步，保留 should 和 yet 的分量。可译为“尽管试点很顺利，我觉得目前还不宜扩大试点范围”。“永远不能扩大”抹掉了时间限制，“我没考虑过扩大”则把意见误解成了思考经历。"
+      },
+      {
+        "title": "易错辨析 · 先确认说话人是否表态",
+        "body": "单看 I don’t believe the claim.，可能理解成“我觉得这种说法不对”。可要是对方紧接着补充“证据不足，我对正反两种说法都存疑”，就宜译为“我还不接受这种说法”。不能把所有“不相信”都加强成“确信相反”。\n\n尤其要分清报告行为和报告内容。I didn’t say the plan would fail. 只否认自己说过“计划会失败”。译成“我说计划不会失败”，就凭空增加了一次明确表态。"
+      }
+    ],
+    "cards": [
+      {
+        "front": "Although A, B 和 B although A 中，哪部分是让步，哪部分是主句判断？",
+        "back": "两句都是 A 表示让步，B 是主句判断。位置改变不影响从属关系。"
+      },
+      {
+        "front": "如何把 although it rained 改成以 despite 开头的短语？",
+        "back": "despite the rain。despite 直接接名词，无须加 of。"
+      },
+      {
+        "front": "even though 和 even if 通常怎样区分？",
+        "back": "even though 常承认已有情况，even if 表示即使某条件成立，结论仍成立。"
+      },
+      {
+        "front": "Tired as she was, she stayed. 如何还原？",
+        "back": "Although she was tired, she stayed. 她虽然很累，还是留了下来。"
+      },
+      {
+        "front": "I don’t think it will work. 在通常的意见表达中怎样译？",
+        "back": "我看这办法行不通。否定形式出现在 think 前，汉语常把否定放到后面的判断上。"
+      },
+      {
+        "front": "I didn’t say he was wrong. 能推出说话人认为他正确吗？",
+        "back": "不能。说话人只否认自己说过“他错了”，没有交代本人赞成哪种观点。"
+      }
+    ],
+    "questions": [
+      {
+        "stem": "The new library attracts few visitors, although it stays open until midnight. 作者在主句中直接指出了什么？",
+        "options": [
+          "图书馆准备取消夜间开放。",
+          "新图书馆来访者很少。",
+          "图书馆只在午夜开放。",
+          "夜间开放导致来访者减少。"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。although 后的开放时间是让步背景，主句直接陈述访客少。D 把预期落差写成了因果关系。",
+        "difficulty": 1
+      },
+      {
+        "stem": "选择能使句子合乎语法且表达让步的词语。___ a shortage of seats, the organizers admitted everyone who had registered.",
+        "options": [
+          "Even though",
+          "Although",
+          "Because of",
+          "Despite"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。a shortage of seats 是名词短语，despite 可直接引出它。A、B 在此缺少从句谓语，C 能接名词短语却表示原因。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Even if the grant is renewed, we will keep the team small. 哪项是这句话明确表达的意思？",
+        "options": [
+          "即便资助续期，团队也会维持较小规模。",
+          "资助已经续期，团队因此保持小规模。",
+          "只有资助续期，团队才能维持小规模。",
+          "资助一旦续期，团队就会扩招。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。even if 提出一个即使成立也不改变结论的条件。B 把续期当成既定事实，C 把它改成必要条件，D 改变了主句结论。",
+        "difficulty": 1
+      },
+      {
+        "stem": "Useful as the guide is, it leaves out several local routes. 哪个从句能替换逗号前的内容并保持原意？",
+        "options": [
+          "Because the guide is useful",
+          "As soon as the guide becomes useful",
+          "Although the guide is useful",
+          "Unless the guide is useful"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。把前置的 useful 放回 is 后，得到 the guide is useful。全句在承认指南有用的同时指出遗漏，因而是让步关系。",
+        "difficulty": 2
+      },
+      {
+        "stem": "However hard the volunteers tried, they could not find the missing box. 逗号前的部分应如何理解？",
+        "options": [
+          "然而，志愿者工作艰苦",
+          "无论志愿者多么努力",
+          "由于志愿者极为努力",
+          "志愿者一努力就"
+        ],
+        "answer": [
+          1
+        ],
+        "explain": "B 正确。however 修饰副词 hard，表示无论努力到什么程度，结果都没有改变。把 however 单独译为“然而”会漏掉程度让步。",
+        "difficulty": 2
+      },
+      {
+        "stem": "一名编辑刚读完初稿，被问到是否适合立即出版。她答道 I don’t think it is ready yet. 在这个语境中，哪种译法最自然？",
+        "options": [
+          "我看这份稿子还没达到出版要求。",
+          "我还没想过这份稿子能否出版。",
+          "我确信这份稿子永远不能出版。",
+          "我看这份稿子已经可以出版了。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。编辑在回答对初稿的判断，否定意思通常落在 ready 上。yet 限定当前阶段，B 写成未思考，C 过度加强，D 反转了意思。",
+        "difficulty": 2
+      },
+      {
+        "stem": "有人问讲者是否断言新规则会降低成本。讲者回答 I didn’t say the new rule would cut costs. 仅据此可知什么？",
+        "options": [
+          "讲者说新规则不会降低成本。",
+          "讲者相信新规则会增加成本。",
+          "讲者确认新规则已经降低了成本。",
+          "讲者否认自己说过新规则会降低成本。"
+        ],
+        "answer": [
+          3
+        ],
+        "explain": "D 正确。didn’t 直接否定 say 这个言语行为。讲者可能没有谈过成本，也可能只谈了其他效果，因此无法推出讲者支持相反结论。",
+        "difficulty": 2
+      },
+      {
+        "stem": "Even though the ticket was free, I don’t think the trip was worth the time. 哪项最准确地保留了让步关系和说话人的评价？",
+        "options": [
+          "如果车票免费，我就觉得这趟行程值得花时间。",
+          "车票虽免费，我却还没考虑过这趟行程是否值得。",
+          "车票虽然免费，我觉得这趟行程还是不值得花这么多时间。",
+          "因为这趟行程浪费时间，所以我认为车票应该免费。"
+        ],
+        "answer": [
+          2
+        ],
+        "explain": "C 正确。even though 承认车票免费，评价的对象是这趟行程是否值得花时间。B 把否定评价改成了尚未思考，A 和 D 都改动了句间关系。",
+        "difficulty": 3
+      },
+      {
+        "stem": "I don’t believe the figures are accurate, but I don’t believe they are inaccurate either. I’m waiting for the original records. 结合全文，如何理解说话人的立场？",
+        "options": [
+          "说话人暂不判断数据是否准确。",
+          "说话人已经确信数据有误。",
+          "说话人已确认全部数据准确。",
+          "说话人断定原始记录已经丢失。"
+        ],
+        "answer": [
+          0
+        ],
+        "explain": "A 正确。后半句同样不认定数据有误，末句又交代正在等原始记录。若见到第一处 don’t believe 就译成“我认定数据不准”，会和后文冲突。",
+        "difficulty": 3
+      },
+      {
+        "stem": "保持原意，将 Although the test was brief, it revealed a serious flaw. 分别改写为以 Despite 和 Brief as 开头的句子，并译出原句。",
+        "solution": "Despite its brevity, the test revealed a serious flaw. 也可写作 Despite being brief, the test revealed a serious flaw.\n\nBrief as the test was, it revealed a serious flaw. 参考译文为“这次测试虽然时间很短，却暴露了一个严重缺陷”。\n\n共 5 分。despite 后接合适的名词或动名词结构 1 分，主句指代清楚 1 分，brief 前置 1 分，as 后主谓顺序正确 1 分，译出让步及主句事实 1 分。",
+        "explain": "despite 后可用名词 brevity，也可用 being brief，后者的逻辑主语要与主句主语一致。用 as 表让步时前置的是表语 brief，仍保留 the test was 的顺序。",
+        "difficulty": 3
+      },
+      {
+        "stem": "分别翻译两句，并说明第二句能否推出“我认为他不该辞职”。① Though the job is demanding, I don’t think he should resign. ② Though the job is demanding, I didn’t say he should resign.",
+        "solution": "① 工作虽然辛苦，我觉得他也不该辞职。② 工作虽然辛苦，我可没说过他应该辞职。\n\n第二句不能推出这一判断。说话人否认的是说过某句话，可能对辞职一事尚未表态。\n\n共 6 分。两句让步背景各 1 分，第一句译出不赞成辞职的意见 1 分，第二句译出对过去发言的否认 1 分，正确判断不能推出 1 分，说明未表态也是可能情况 1 分。",
+        "explain": "两句的从句内容相同，主句谓语却承担不同功能。think 引出当前看法，通常可以把否定移入后面的判断。didn’t say 回应别人对既往发言的转述，不能据此补出相反主张。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

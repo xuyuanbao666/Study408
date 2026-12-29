@@ -54,6 +54,7 @@ export default function Report() {
   }
   const active = new Set([
     ...Object.keys(grouped),
+    ...s.clock.history.map((x) => dayKey(new Date(x.time))),
     ...Object.keys(s.days).filter((k) =>
       Object.values(s.days[k]).some((x) => (Array.isArray(x) ? x.length > 0 : x > 0)),
     ),
@@ -98,6 +99,23 @@ export default function Report() {
           <span>累计作答</span>
           <b>{s.attempts.length} 题</b>
         </div>
+      </div>
+      <div className="panel report-tools">
+        <a href="#/focus">
+          <small>专注时间</small>
+          <b>{s.clock.history.reduce((n, c) => n + c.minutes, 0)} 分钟</b>
+          <span>累计 {s.clock.history.length} 轮</span>
+        </a>
+        <a href="#/labs">
+          <small>实验自测</small>
+          <b>{Object.values(s.labs).filter((v) => v.completed).length} 个已通过</b>
+          <span>已探索 {Object.values(s.labs).filter((v) => v.seen).length} 个实验</span>
+        </a>
+        <a href="#/videos">
+          <small>视频学习</small>
+          <b>{s.videos.length} 个视频</b>
+          <span>{s.videos.reduce((n, v) => n + v.marks.length, 0)} 条时间点笔记</span>
+        </a>
       </div>
       <div className="report-main">
         <div className="panel trend">
@@ -260,7 +278,7 @@ export default function Report() {
       </div>
       <Tip>
         页面停留时长按学习、答题与实验页面的活跃时间估算。超过 150
-        秒无操作时暂停。课程和回顾建议按卷种筛选，累计数据保留所有卷种历史。样本较少时，正确率只代表已做过的题目。
+        秒无操作且视频未播放时暂停。专注时长单独记录。课程和回顾建议按卷种筛选，累计数据保留所有卷种历史。样本较少时，正确率只代表已做过的题目。
       </Tip>
     </>
   )

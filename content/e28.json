@@ -1,0 +1,221 @@
+[
+  {
+    "id": "e28a",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "写作",
+    "title": "推荐信的选材与说理",
+    "intro": "读懂对方挑选人选或资源的条件，用一段可核实的经历说明推荐理由，再给出可行的下一步。",
+    "tags": ["推荐信", "应用文审题", "事例论证", "同伴互评"],
+    "minutes": 24,
+    "sections": [
+      {
+        "title": "审题时先找谁在做决定",
+        "body": "比较两个指令。Recommend a student to lead a tour. 需要你选出一名带队的学生。Recommend a tour to a student. 则要为学生选一条参观路线。写前先圈出 recommend 后面紧跟的名词，再看 to 或 for 后面的成分，确定推荐对象和用途。\n\n在草稿上写清收信人、要推荐的对象、对方的要求、题目另交代的动作。例如对方还想知道怎样试用资源，末段就要留位置写操作方法。只写一句欢迎来信，读者依旧不知道从哪里开始。"
+      },
+      {
+        "title": "把形容词改成能看见的动作",
+        "body": "假设读者想找能照顾初学者的摄影课助教。She is patient. 可以用来概括品质，但换成任意人名也说得通。回想初学者遇到了什么麻烦，她做了什么，后来发生了什么。\n\n例如，学生分不清两个按键，她给相机贴上颜色标签。课末学生能独自拍照。这样，读者能从动作和结果判断她能否胜任。若篇幅有限，优先保留贴标签和独立完成任务这两个细节，删去与岗位无关的获奖经历。"
+      },
+      {
+        "title": "例题 · 为修理课推荐一位助教",
+        "body": "原创练习。社区中心的 Bell 女士需要一位能把步骤讲清楚、又能让新手亲自动手的自行车修理课助教。写约 100 词，说明你与人选的关系，举例说明他如何符合两项要求，并提出一次试讲安排。署名 Li Ming。\n\nDear Ms. Bell,\n\nI recommend Chen Yu as an assistant for your bicycle repair class. We have worked together at the campus bike shop for a year.\n\nLast Saturday, a visitor wanted to fix a flat tire but had never used a tire lever. Chen drew three simple pictures on a piece of cardboard to show where the lever should go. He then stepped back and watched as the visitor removed the tire and put it back on without help.\n\nCould Chen give a short demonstration at the center next Friday? I would be happy to bring a spare wheel.\n\nYours sincerely,\nLi Ming\n\n拆解时用两种标记。给 three simple pictures 画线，对应把步骤讲清楚。圈出 the visitor removed the tire，核对动手的人是学员。最后一段用问句商量时间，保留了收信人决定是否试讲的余地。"
+      },
+      {
+        "title": "易错点 · 推荐谁和建议谁去做",
+        "body": "推荐人选可写 I recommend Mei for the role. 把资源介绍给某人可写 I recommend this guide to new students. 若建议对方先试读一章，可写 I recommend reading the first chapter. 或 I recommend that you read the first chapter.\n\n注意 I recommend you to read 这类直译，表达行动建议时改用上面的动名词或 that 从句更稳妥。推荐一项资源时也要分清可观察的特点和夸大的保证。书中每章附有练习，能支持读者逐章自测，不能据此保证读者一定通过考试。"
+      },
+      {
+        "title": "互评时让同伴复述推荐理由",
+        "body": "请同伴先遮住题干，读完后说出推荐给谁、推荐什么、为什么合适。若同伴只记得优秀、实用等形容词，请他指出最需要补事例的一句。\n\n再对照题干，把每项要求连到原文中的句子。检查指代是否清楚，称呼和落款是否符合题意。最后用一句具体反馈代替笼统评价，例如“读者知道这份地图有语音，但还不知道如何下载，请把结尾改成下载步骤”。"
+      }
+    ],
+    "cards": [
+      {"front": "Recommend a guide to our guests. 中被推荐的对象是什么？", "back": "a guide 是推荐对象，our guests 是接受推荐的人。guide 指向导还是指南要结合上下文。"},
+      {"front": "如何用一句话交代自己了解候选人的依据？", "back": "I have worked with Lin at the campus radio station for two years. 交代共事场所和时长。"},
+      {"front": "如何把“很会教人”写成一个有结果的细节？", "back": "She marked the two buttons in red, and I took my first photo on my own. 给出具体帮助和学习结果。"},
+      {"front": "建议对方先看样章，recommend 后可接哪两种结构？", "back": "I recommend reading the sample chapter. 或 I recommend that you read the sample chapter."},
+      {"front": "推荐资源时，怎样判断某个特点值得保留？", "back": "试着补出“这个特点能让这位读者做什么”。例如附录按地名排序，方便临时查路线。"}
+    ],
+    "questions": [
+      {
+        "stem": "指令为 Recommend a speaker for our careers evening and explain how we can contact the speaker. 哪份提纲覆盖全部要求？",
+        "options": ["介绍求职晚会的目的，说明自己会出席", "推荐一位校友，介绍她的工作和获奖情况", "推荐一位校友，说明她能分享的经验，并给出联系她的公开工作邮箱", "请主办方推荐讲者，再附上自己的联系方式"],
+        "answer": [2],
+        "explain": "C 同时回答人选和联系途径。B 虽给出了推荐理由，却漏掉 how we can contact the speaker。D 把推荐人和收信人的任务调换了。",
+        "difficulty": 1
+      },
+      {
+        "stem": "图书馆要找一位能让害羞的新生参与讨论的主持人。哪句最能说明任同学合适？",
+        "options": ["Ren let students discuss a question in pairs first, and three quiet newcomers then spoke to the group.", "Ren won a prize for a speech on the history of the library.", "Ren has read every book on this year's list.", "Ren regularly arrives ten minutes before the meeting starts."],
+        "answer": [0],
+        "explain": "A 给出先两人讨论的做法和新生开口的结果，直接对应岗位要求。B 支持个人演讲能力，无法单独说明他会鼓励他人发言。",
+        "difficulty": 2
+      },
+      {
+        "stem": "想用 recommend 表达“我建议你在上课前听第一集”，哪一句符合常用书面表达？",
+        "options": ["I recommend to listen to the first episode before class.", "I recommend you listening the first episode before class.", "I recommend that you listens to the first episode before class.", "I recommend that you listen to the first episode before class."],
+        "answer": [3],
+        "explain": "D 用 recommend that you listen，listen 后接 to 引出收听内容。A 应把 to listen 改成 listening，B 缺少 listen 后的 to，C 的 listens 形式错误。",
+        "difficulty": 1
+      },
+      {
+        "stem": "交换生希望在没有网络的地铁里练习听力。推荐某款应用时，哪句把功能和使用场景联系得最紧密？",
+        "options": ["Its lively logo makes the app easy to find on your phone.", "You can download each lesson at home and play it on the train without a signal.", "The app has just added interviews with three well-known singers.", "Its live classes let you ask the teacher questions at any time."],
+        "answer": [1],
+        "explain": "B 说明提前下载及离线播放两步，正好满足通勤时没有网络的限制。D 的实时互动通常依赖网络，无法解决题设困难。",
+        "difficulty": 1
+      },
+      {
+        "stem": "已知你和候选人两个月前开始共同编辑校报，至今仍在合作。哪句最准确地交代你了解他的依据？",
+        "options": ["We edited the school paper together for two months last year.", "We began editing the school paper together in two months.", "We have edited the school paper together since two months.", "We have been editing the school paper together for two months."],
+        "answer": [3],
+        "explain": "D 用现在完成进行时和 for 加时间段，强调合作持续至今。A 把时间改成去年，B 的 in two months 无法表示两个月前，C 的 since 后应接起点，如 two months ago。",
+        "difficulty": 2
+      },
+      {
+        "stem": "原句为 When Lan showed Jia the recorder, she explained how to adjust the volume. 若讲解者是 Lan，哪种改写既清楚又保留事实？",
+        "options": ["Jia showed Lan the recorder and explained how to adjust the volume.", "Lan showed Jia the recorder and explained how to adjust the volume.", "Lan showed Jia the recorder and asked Jia to explain the volume controls.", "After seeing the recorder, Jia explained the volume controls to Lan."],
+        "answer": [1],
+        "explain": "B 让 showed 和 explained 共用同一主语 Lan，消除了 she 的歧义。C 保留展示者，却把讲解任务交给了 Jia。",
+        "difficulty": 2
+      },
+      {
+        "stem": "社团希望你推荐一位周日导游。你知道 Han 熟悉路线，但还没问过他周日是否有空。哪个结尾最合适？",
+        "options": ["If the route suits your group, I can ask Han whether he is free on Sunday.", "Han has confirmed that he will meet you on Sunday.", "You can count on Han to be there this Sunday as usual.", "I have booked Han for your group this Sunday."],
+        "answer": [0],
+        "explain": "A 说清下一步由谁询问时间，符合已知信息。B、C、D 都让读者以为出席已有保证，会造成安排上的误解。",
+        "difficulty": 2
+      },
+      {
+        "stem": "同伴写道 The dictionary gives two audio examples for each word. It will make you speak perfect English in a week. 哪条互评最能修正论证问题？",
+        "options": ["把 two 改为 more than ten，让例句显得充足", "删去第一句，保留第二句作为强有力的结论", "保留音频例句这一事实，把结果改为 You can listen twice and compare your pronunciation with the recording.", "把 will 改成 definitely will，突出信心"],
+        "answer": [2],
+        "explain": "C 把音频功能转化为可执行的跟读对比方法。例句数量能说明练习条件，推不出一周内口语完美。A 还擅自更改了事实。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写练习。校报要找能按时交稿的摄影师。现有草稿为 I recommend Wu. He is talented and very good. 已知你上学期与他共事，五次比赛的照片他都在当晚交齐。用 2 至 3 句英文改写，写明推荐岗位、观察依据和表现。",
+        "solution": "I recommend Wu for the position of photographer at the school newspaper. We worked together last term, and he sent me the full set of photos on the evening of each of the five matches.",
+        "explain": "练习互评共 6 分。明确 Wu 和摄影岗位得 2 分，交代上学期共事得 1 分，写出五次比赛、当晚、交齐各得 1 分。可用 all five matches 和 that same evening 等同义表达。只写 punctual 会丢掉能证明守时的细节。",
+        "difficulty": 2
+      },
+      {
+        "stem": "原创写作。交换生 Alex 想周末独自了解老城区，预算有限，也看不懂中文路牌。给他写约 100 词的英文信，推荐免费的英文语音导览 Old Town Voices，结合两项困难说明理由，并告诉他怎样在游客中心领取路线图。可自行设定领取细节，署名 Li Ming。",
+        "solution": "Dear Alex,\n\nFor your walk this weekend, I recommend Old Town Voices, a free audio tour in English. You can save the recordings on your phone before leaving home, so the tour costs you nothing.\n\nEach recording begins with a landmark you can see from the street. At the first stop, for example, the speaker tells you to look for a blue clock above a bakery. You can follow the route without reading the Chinese signs.\n\nStop at the visitor center by the south gate and ask the staff at the front desk for the free map that goes with the tour.\n\nBest wishes,\nLi Ming",
+        "explain": "自评共 10 分。写明资源名称和类型得 2 分，解释免费如何满足预算、英文地标提示如何替代读中文路牌各得 2 分，写清在游客中心找谁领取什么得 2 分，称呼落款完整和表达连贯各得 1 分。互评时让同伴复述第一步该去哪里、开口要什么，检验结尾是否可执行。",
+        "difficulty": 3
+      }
+    ]
+  },
+  {
+    "id": "e28b",
+    "subject": "en",
+    "track": ["1", "2"],
+    "group": "写作",
+    "title": "投诉信的事实与诉求",
+    "intro": "从题干提取承诺和实际差异，说明具体影响，再写出对方能执行、自己能核对的处理请求。",
+    "tags": ["投诉信", "事实陈述", "处理请求", "语气调整", "同伴互评"],
+    "minutes": 25,
+    "sections": [
+      {
+        "title": "审题先拆开事实和要求",
+        "body": "看到 complain about a service，先找出收信人能查到的记录，如订单号、课程名称、日期或场次。再分别写下原先承诺的内容和实际情况。把两项放在同一句或相邻两句中，读者就能判断差异。\n\n最后圈出题目指定的处理方式。a refund 指退款，a replacement 指换货或替换品，a written explanation 指书面说明。若题目同时要求解释和改进建议，两项都要写。若只要求补寄缺件，别擅自替写信人取消订单。"
+      },
+      {
+        "title": "用可观察的后果说明影响",
+        "body": "先问自己，如果读者只看到 very disappointing，他知道哪里出了问题吗？把情绪拆成事实和后果，例如 The file contained only the first ten pages, so I could not finish the last two exercises. 页数说明问题，做不完练习说明影响。\n\n过去发生的事可用一般过去时。若想突出问题至今仍未解决，可以写 I reported the error on Monday, but I have not received a reply yet. 先写明确日期，再写截至现在的状态，给读者一条清楚的时间线。"
+      },
+      {
+        "title": "例题 · 录音室预约没有兑现",
+        "body": "原创练习。你预订了媒体中心周二下午两点至三点的录音室，到场后发现房间正在维修，事先未接到通知。请给经理写约 100 词，说明对课程作业的影响，请求周五前免费另约一小时，并建议今后提前告知。署名 Li Ming。\n\nDear Manager,\n\nI am writing about my booking for Studio B from 2 to 3 p.m. on Tuesday. When my partner and I arrived, we found the studio closed for repairs. We had received no notice of the closure.\n\nWe had planned to record an interview for a class project that afternoon. Our guest had to leave for work, so we still need to record the entire interview.\n\nCould you arrange another hour for us before Friday at no extra charge? In the future, please email students as soon as you know a studio will be unavailable.\n\nYours sincerely,\nLi Ming\n\n先核对时间和地点，再找后果。受访者离开解释了为什么仍需整整一小时。末段分开写本次补约和今后通知，读者可以逐项答复。before Friday 表示周五之前，若允许周五当天完成，可写 by Friday。"
+      },
+      {
+        "title": "易错点 · 语气礼貌也要说清动作",
+        "body": "Please deal with it soon. 语气尚可，收信人却无法判断你想维修还是换货。可以写 Could you replace the damaged cable and confirm the shipping date by email? 其中 replace 指定处理方式，confirm 指定反馈内容。\n\n用动词时可写 complain to the manager about the delay，向谁投诉用 to，投诉何事用 about。用名词时可写 make a complaint about the delay。除非题干给出证据，不要把“没有收到回信”扩大成“你们故意无视我”。"
+      },
+      {
+        "title": "互评时请同伴扮演收信人",
+        "body": "让同伴只读信，写一张简短的处理单，填上需要查的记录、出现的问题、影响、希望采取的措施和时间要求。再对照题干，看看有没有遗漏、相互冲突或凭空添加的条件。\n\n如果同伴只能写“安抚顾客”，试着把结尾改为具体动词。再检查退款金额、换货数量和日期是否与前文一致。例如仅有一把椅子破损，要求换掉两把就需要另有依据。"
+      }
+    ],
+    "cards": [
+      {"front": "投诉对象和投诉内容在 complain 后分别用什么介词？", "back": "complain to somebody about something。例如 I complained to the clerk about the missing pages."},
+      {"front": "一句话如何并列承诺和实际情况？", "back": "The listing promised a room with a desk, but my room had only a bed and a chair."},
+      {"front": "如何表达“周一已经上报，到现在还没收到回复”？", "back": "I reported the problem on Monday, but I have not received a reply yet."},
+      {"front": "要求退款、换货、维修分别能用哪些搭配？", "back": "request a refund，ask for a replacement，arrange a repair。根据题目选定处理方式。"},
+      {"front": "before Friday 和 by Friday 在截止时间上有什么差别？", "back": "before Friday 不含周五，by Friday 通常允许周五当天完成。重要时可直接写明日期和具体时刻。"},
+      {"front": "怎样用同伴的复述检查投诉信结尾？", "back": "让对方说清要做什么、涉及多少、何时完成或回复。若答案含糊，补上题目要求的动作和条件。"}
+    ],
+    "questions": [
+      {
+        "stem": "题目要求 Explain what went wrong with the delivery and ask the shop to send the missing part. 哪个结尾最符合要求？",
+        "options": ["Could you cancel my order and return the full payment?", "The parcel arrived without the lamp base. Could you send me the missing base?", "The package was late. Please tell me how to return the lamp.", "The lamp is lovely. Could you recommend a second one?"],
+        "answer": [1],
+        "explain": "B 明确指出包裹缺少灯座，并请求补寄。A 将处理方式改为取消和退款，C 说的是迟到和退货，均偏离题意。",
+        "difficulty": 1
+      },
+      {
+        "stem": "预订确认单上写的是单人间，到店后却被安排进四人间。哪一句准确呈现了承诺与实际的差异，且没有增加未经证实的推断？",
+        "options": ["Your staff deliberately sold my room to another guest.", "The room was certainly the worst one in the building.", "I booked a shared room, but I expected to live alone.", "My confirmation listed a single room, but I was given a room for four."],
+        "answer": [3],
+        "explain": "D 用预订确认信息和实际分配情况构成对照。A 猜测动机，B 加入没有依据的排名，C 将预订内容写成了合住房。",
+        "difficulty": 1
+      },
+      {
+        "stem": "补全句子。I wrote to complain ___ the course director ___ the repeated changes to our timetable.",
+        "options": ["to / about", "about / to", "for / with", "at / of"],
+        "answer": [0],
+        "explain": "A 正确。the course director 是接收投诉的人，前面用 to。the repeated changes 是投诉的事情，前面用 about。B 颠倒了两个成分的关系。",
+        "difficulty": 1
+      },
+      {
+        "stem": "今天是周四。你周一提交了报修申请，到现在没收到回复。哪句最准确？",
+        "options": ["I have submitted the request on Monday and received a reply that day.", "I will submit the request on Monday, but nobody has replied yet.", "I submitted the request on Monday, but I have not received a reply yet.", "I had received no reply before I submitted the request on Monday."],
+        "answer": [2],
+        "explain": "C 用一般过去时叙述周一的动作，再用现在完成时说明截至今天仍没收到回复。D 只谈提交之前的状态，无法说明提交后是否得到答复。",
+        "difficulty": 2
+      },
+      {
+        "stem": "活动在周五上午开始，必须在周四下午 5 点或更早收到替换设备。哪项准确表达这个截止时间？",
+        "options": ["Please send the replacement by 5 p.m. on Thursday.", "Please make sure the replacement reaches us by 5 p.m. on Thursday.", "Please deliver the replacement after 5 p.m. on Thursday.", "Please confirm by Thursday that the replacement will arrive on Friday."],
+        "answer": [1],
+        "explain": "B 中 reaches us 约束到货时间，by 包含该截止时刻。A 的 send 只能保证寄出，D 把确认时间和到货时间混在一起，都会留下误解空间。",
+        "difficulty": 2
+      },
+      {
+        "stem": "题干只说明“连续两次预约被取消，未告知原因”。哪一句既能表达不满又准确保留已知信息？",
+        "options": ["Your receptionist canceled my visits because she dislikes students.", "You have never kept a single appointment with anyone.", "I was disappointed that both appointments were canceled without an explanation.", "I missed both appointments because I forgot to check my calendar."],
+        "answer": [2],
+        "explain": "C 交代两次取消和未解释原因，用 disappointed 表明感受。A 臆测个人动机，B 扩大到所有人，D 将情况改成了自己忘记赴约。",
+        "difficulty": 2
+      },
+      {
+        "stem": "你支付了 80 元参加四节单价相同的课，其中一节被取消。题目要求只退被取消那一节的费用，并请对方说明退款何时到账。哪句完整准确？",
+        "options": ["Could you refund the full 80 yuan and tell me when to expect it?", "Could you offer a new class worth 20 yuan next week?", "Could you refund 20 yuan and explain why the class was canceled?", "Could you refund 20 yuan for the canceled class and let me know when the money will reach my account?"],
+        "answer": [3],
+        "explain": "D 的金额为 80 除以 4，即 20 元，还明确询问到账时间。C 金额正确，却把第二个要求换成了解释停课原因。",
+        "difficulty": 2
+      },
+      {
+        "stem": "草稿为 The screen went blank during the online test. Please improve your service. 题干还说明最后两题无法提交，并要求重新开放这两题。哪条同伴反馈最有帮助？",
+        "options": ["补写 I could not submit my answers to the last two questions. 再把末句改为 Could you reopen those two questions for me?", "把 blank 改为 completely blank，保留其余内容", "补写 I demand a refund for the entire course. 让态度更强硬", "删掉第一句，以免显得在责怪工作人员"],
+        "answer": [0],
+        "explain": "A 同时补上实际后果和具体补救措施，并把范围限定为两题。B 加强程度却仍漏项，C 另提退费，D 删掉了需要核查的事实。",
+        "difficulty": 3
+      },
+      {
+        "stem": "改写练习。草稿为 You people are careless. Fix this immediately! 已知订单 P36 订了六本蓝色笔记本，包裹中只有四本，要求对方补寄其余两本并用邮件告知寄出日期。用 2 至 3 句英文重写。",
+        "solution": "I ordered six blue notebooks under order P36, but the package contained only four. Could you send the two missing notebooks and email me the shipping date?",
+        "explain": "练习互评共 6 分。订单号、预订数量与颜色、实收数量、要求补寄两本、要求邮件告知寄出日期、语气得体各得 1 分。若写 delivery date，表达的是送达日期，需改成 shipping date 或 the date you send them。",
+        "difficulty": 2
+      },
+      {
+        "stem": "原创写作。你买了上周六科学馆讲座的线上票，确认邮件承诺回放开放七天，实际两天后链接便失效。你因此未能看完讲座。给客服写约 100 词的英文投诉信，说明情况与影响，要求恢复剩余五天的观看权限，并请对方用邮件告知新的截止日期。自拟讲座名，署名 Li Ming。",
+        "solution": "Dear Customer Service Team,\n\nI bought an online ticket for last Saturday's science museum talk, Life Under the Ice. My confirmation email said the recording would be available for seven days, but the link stopped working after only two days.\n\nI watched the first half on Sunday and took notes for a class discussion. When I tried to finish the talk on Tuesday, the page said my access had expired. I still need to see the second half.\n\nCould you restore my access for the remaining five days and email me the new expiry date? Thank you for your help.\n\nYours sincerely,\nLi Ming",
+        "explain": "自评共 10 分。交代讲座名称和场次得 2 分，对照承诺七天与实际两天得 2 分，说明未能看完及具体影响得 2 分，要求恢复五天、邮件确认新截止日期各得 1 分，语气连贯和书信格式各得 1 分。互评时核对七减二等于五，注意恢复观看权限与索要退款是不同请求。",
+        "difficulty": 3
+      }
+    ]
+  }
+]

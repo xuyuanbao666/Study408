@@ -1,5 +1,14 @@
-import { useEffect, useMemo, useState } from 'react'
-import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw, SkipForward } from 'lucide-react'
+import { memo, type CSSProperties, useEffect, useMemo, useState } from 'react'
+import {
+  ChevronLeft,
+  ChevronRight,
+  Flag,
+  ArrowUpRight,
+  Pause,
+  Play,
+  RotateCcw,
+  SkipForward,
+} from 'lucide-react'
 
 const methods = [
   {
@@ -58,6 +67,7 @@ type Step = {
 
 const examples = [
   { name: '含重复值', values: [6, 3, 6, 2, 8, 1, 4] },
+  { name: '稳定性反例', values: [2, 2, 1] },
   { name: '基本有序', values: [1, 2, 3, 5, 4, 6, 7] },
   { name: '完全逆序', values: [7, 6, 5, 4, 3, 2, 1] },
   { name: '全部相等', values: [5, 5, 5, 5, 5, 5, 5] },
@@ -82,9 +92,12 @@ function traceSort(values: number[], method: Method) {
   let comparisons = 0
   let writes = 0
 
-  function record(title: string, detail: string, focus: number[] = [], info = '', gap = -1) {
+  function record(title: string, detail: string, focus: number[] = [], info = '', gap = -1, held?: Item) {
+    // 空位中的旧值无效，快照保留暂存项的身份，便于柱条连续跟随空位。
+    const snapshot = items.slice()
+    if (held && gap >= 0) snapshot[gap] = held
     steps.push({
-      items: items.slice(),
+      items: snapshot,
       title,
       detail,
       info,
@@ -283,6 +296,7 @@ function traceSort(values: number[], method: Method) {
         [],
         status(),
         hole,
+        held,
       )
       while (hole > 0) {
         const prev = items[hole - 1]
@@ -294,6 +308,7 @@ function traceSort(values: number[], method: Method) {
           [hole - 1],
           status(),
           hole,
+          held,
         )
         if (!shift) break
         items[hole] = prev
@@ -305,6 +320,7 @@ function traceSort(values: number[], method: Method) {
           [hole + 1],
           status(),
           hole,
+          held,
         )
       }
       if (hole !== i) {
@@ -346,6 +362,148 @@ function traceSort(values: number[], method: Method) {
   return { steps, comparisons, writes, order }
 }
 
+type Run = ReturnType<typeof traceSort>
+type Count = Pick<Step, 'comparisons' | 'writes'>
+
+function cost(count: Count, weight: number) {
+  return count.comparisons + weight * count.writes
+}
+
+// 每拍给各算法相同的预算。交换和整段写回在本次操作的成本付清后生效。
+function raceTrack(run: Run, weight: number) {
+  let index = 0
+  const total = cost(run, weight)
+  const positions = Array.from({ length: total + 1 }, (_, tick) => {
+    while (tick > 0 && index + 1 < run.steps.length && cost(run.steps[index + 1], weight) <= tick) index++
+    return index
+  })
+  return { total, positions }
+}
+
+const LaneChart = memo(function LaneChart({
+  frame,
+  previous,
+  source,
+  small = false,
+}: {
+  frame: Step
+  previous: Step
+  source: Item[]
+  small?: boolean
+}) {
+  const n = source.length
+  const maxValue = Math.max(1, ...source.map((item) => item.value))
+  const slotWidth = Math.max(...source.map((item) => item.label.length)) * 7 + (small ? 10 : 14)
+  const slots = source.map((item) => frame.items.findIndex((entry) => entry.key === item.key))
+  const movements = previous.items.flatMap((item, from) => {
+    const to = slots[item.key]
+    return from === to ? [] : [{ from, to, key: item.key }]
+  })
+  const centers = (i: number) => ((i + 0.5) * 600) / n
+  const focused = [...new Set(frame.gap >= 0 ? [...frame.focus, frame.gap] : frame.focus)]
+  const labels = frame.items.map((item, i) => (i === frame.gap ? '空位' : item.label)).join('，')
+  return (
+    <div className="l05-scroll">
+      <div
+        className={small ? 'l05-chart l05-mini' : 'l05-chart'}
+        style={{ minWidth: slotWidth * n }}
+        role="img"
+        aria-label={`当前序列，${labels}${frame.gap >= 0 ? '，暂存 ' + frame.items[frame.gap].label : ''}`}
+      >
+        {!small && (
+          <svg
+            className="l05-route"
+            viewBox="0 0 600 34"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+            fill="none"
+          >
+            {movements.map(({ from, to, key }) => {
+              const a = centers(from),
+                b = centers(to),
+                s = to > from ? 1 : -1
+              return (
+                <path
+                  key={`${key}-${from}-${to}`}
+                  className="l05-fly"
+                  stroke="var(--brand)"
+                  vectorEffect="non-scaling-stroke"
+                  strokeWidth="1.8"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  pathLength={1}
+                  opacity={movements.length > 2 ? 0.62 : 1}
+                  d={`M${a},17 C${a},${17 - 18 * s} ${b - 10 * s},${17 - 18 * s} ${b},17 m${-10 * s},${-3 * s} l${10 * s},${3 * s} l${s},${-8 * s}`}
+                />
+              )
+            })}
+            {!movements.length && focused.length === 2 && (
+              <path
+                stroke="var(--accent)"
+                strokeWidth="2"
+                strokeLinejoin="round"
+                vectorEffect="non-scaling-stroke"
+                d={`M${centers(focused[0])},27 V15 H${centers(focused[1])} V27`}
+              />
+            )}
+          </svg>
+        )}
+        {source.map((_, i) => (
+          <span
+            key={i}
+            className={`l05-slot${i >= frame.lo && i <= frame.hi ? ' l05-range' : ''}${i === frame.gap ? ' l05-gap' : ''}`}
+            style={{ left: `${(i * 100) / n}%`, width: `${100 / n}%` }}
+          >
+            {!small && i}
+          </span>
+        ))}
+        {small &&
+          [0, 1].map((slot) => (
+            <span
+              key={`pointer${slot}`}
+              className="l05-pointer"
+              aria-hidden="true"
+              style={{
+                width: `${100 / n}%`,
+                opacity: focused[slot] === undefined ? 0 : 1,
+                transform: `translateX(${(focused[slot] ?? focused[0] ?? 0) * 100}%)`,
+              }}
+            />
+          ))}
+        {source.map((item) => {
+          const i = slots[item.key]
+          const held = i === frame.gap
+          const state = held
+            ? 'held'
+            : frame.fixed.includes(i)
+              ? 'fixed'
+              : frame.focus.includes(i)
+                ? 'focus'
+                : 'normal'
+          const moving = movements.some((m) => m.key === item.key)
+          return (
+            <span
+              key={`item${item.key}`}
+              className="l05-bar"
+              data-state={state}
+              style={{
+                width: `${100 / n}%`,
+                height: 3 + (item.value / maxValue) * (small ? 52 : 104),
+                transform: `translate3d(${100 * i}%,${held ? (small ? -11 : -17) : 0}px,0)`,
+                zIndex: held ? 3 : moving ? 2 : 1,
+              }}
+              title={`${item.label} · 原下标 ${item.key} · ${held ? '暂存中' : '当前下标 ' + i}`}
+            >
+              <b>{item.label}</b>
+              <i />
+            </span>
+          )
+        })}
+      </div>
+    </div>
+  )
+})
+
 const styles = `
 .l05 {display:grid;grid-template-columns:minmax(0,1fr);gap:12px;min-width:0;container-type:inline-size;font-variant-numeric:tabular-nums}
 .l05 .l05-edit {display:flex;flex-wrap:wrap;align-items:center;gap:7px}
@@ -361,15 +519,30 @@ const styles = `
 .l05 .l05-summary strong {color:var(--brand)}
 .l05 .l05-summary span {font-size:13px}
 .l05 .l05-scroll {max-width:100%;overflow-x:auto}
-.l05 .l05-chart {position:relative;height:170px;margin:10px 0 5px}
-.l05 .l05-slot, .l05 .l05-bar {position:absolute;box-sizing:border-box;text-align:center;font-size:12px;line-height:20px}
-.l05 .l05-slot {top:0;bottom:0;display:grid;align-content:end;color:var(--muted)}
-.l05 .l05-slot::before {content:"";position:absolute;inset:0 0 23px;border-bottom:1px solid var(--line)}
-.l05 .l05-range::before {background:color-mix(in srgb,var(--soft) 65%,transparent)}
-.l05 .l05-gap::before {inset:30px 15% 23px;border:1px dashed var(--accent);border-radius:4px}
-.l05 .l05-bar {bottom:23px;transition:left .18s ease-out}
+.l05 .l05-lane {contain:layout paint}
+.l05[data-playing=true] .l05-bar,.l05[data-playing=true] .l05-pointer {will-change:transform}
+.l05 .l05-mini .l05-bar i {transition:none}
+
+.l05 .l05-chart {position:relative;isolation:isolate;height:202px;margin:5px 0;--base:23px;--roof:34px}
+.l05 .l05-mini {height:98px;--base:11px;--roof:0px}
+.l05 .l05-pointer {position:absolute;left:0;bottom:2px;display:flex;justify-content:center;transition:transform var(--l05-speed) ease-in-out,opacity .12s}
+.l05 .l05-pointer::before {content:"";border:4px solid transparent;border-top:0;border-bottom:6px solid var(--accent)}
+.l05 .l05-slot, .l05 .l05-bar {position:absolute;text-align:center;font-size:12px;line-height:20px;white-space:nowrap}
+.l05 .l05-slot {top:var(--roof);bottom:0;display:grid;align-content:end;color:var(--muted)}
+.l05 .l05-slot::before {content:"";position:absolute;inset:0 0 var(--base);border-bottom:1px solid var(--line)}
+.l05 .l05-range::before {background:color-mix(in srgb,var(--soft) 60%,transparent)}
+.l05 .l05-gap::before {inset:auto 15% var(--base);height:9px;border:1px dashed var(--accent);border-radius:3px}
+.l05 .l05-route {position:absolute;top:0;left:0;width:100%;height:34px}
+.l05 .l05-fly {stroke-dasharray:1;animation:l05-trace var(--l05-speed) ease-out}
+@keyframes l05-trace {from {stroke-dashoffset:1} to {stroke-dashoffset:0}}
+.l05 .l05-bar {left:0;bottom:var(--base);transition:transform var(--l05-speed) cubic-bezier(.32,.03,.18,1);--fill:color-mix(in srgb,var(--muted) 62%,var(--line))}
+.l05 .l05-bar[data-state=focus],.l05 .l05-bar[data-state=held] {--fill:var(--accent)}
+.l05 .l05-bar[data-state=fixed] {--fill:var(--brand)}
 .l05 .l05-bar b {position:absolute;left:0;right:0;bottom:100%;color:var(--ink);font-size:13px}
-.l05 .l05-bar i {display:block;width:68%;max-width:64px;height:100%;margin:auto;border-radius:4px 4px 0 0;transition:background .15s}
+.l05 .l05-mini b {font-size:12px;line-height:18px}
+.l05 .l05-bar i {display:block;width:68%;max-width:60px;height:100%;margin:auto;border-radius:4px 4px 0 0;transition:background .14s;background:var(--fill)}
+.l05 .l05-bar[data-state=held] i {border:1px dashed var(--accent);background:color-mix(in srgb,var(--accent) 22%,var(--paper));border-radius:4px}
+.l05 .l05-bar[data-state=fixed] b {color:var(--brand)}
 .l05 .l05-legends {gap:4px 13px;font-size:12px;color:var(--muted)}
 .l05 .l05-legends span {display:inline-flex;align-items:center;gap:5px}
 .l05 .l05-legends i {display:inline-block;width:10px;height:10px;border-radius:2px}
@@ -387,6 +560,35 @@ const styles = `
 .l05 .l05-stats thead th {font-weight:400;color:var(--muted)}
 .l05 .l05-stats tr[aria-current=true] {color:var(--brand);background:var(--soft)}
 .l05 .l05-meta {display:flex;gap:3px 14px;flex-wrap:wrap}
+
+.l05 .l05-toolbar,.l05 .l05-weight,.l05 .l05-tabs,.l05 .l05-lane-head,.l05 .l05-lane-foot {display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.l05 .l05-toolbar,.l05 .l05-lane-head,.l05 .l05-lane-foot {justify-content:space-between}
+.l05 .l05-tabs button {display:inline-flex;align-items:center;gap:5px;padding:6px 10px;white-space:nowrap}
+.l05 .l05-weight {font-size:13px}
+.l05 .l05-weight input[type=range] {width:86px;margin:0;cursor:pointer}
+.l05 .l05-weight b {color:var(--brand);min-width:1.6em}
+.l05 .l05-setup {display:grid;gap:5px}
+.l05 .l05-race {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.l05 .l05-lane {border:1px solid var(--line);border-radius:8px;background:var(--bg);padding:10px 12px}
+.l05 .l05-lane[data-winner=true] {border-color:var(--brand)}
+.l05 .l05-lane-head {gap:4px;font-size:13px}
+.l05 .l05-lane-head button {display:inline-flex;align-items:center;gap:2px;padding:2px 0;font-weight:600;font-size:14px;border:0;background:none;color:var(--brand);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.l05 .l05-lane-head button:hover {text-decoration-color:var(--brand)}
+.l05 .l05-lane-head b {display:inline-block;min-width:1.35em;text-align:right}
+.l05 .l05-lane-foot {font-size:12px;color:var(--muted)}
+.l05 .l05-lane-foot strong {color:var(--brand)}
+.l05 .l05-track {height:4px;border-radius:3px;background:var(--line);overflow:hidden;margin:4px 0}
+.l05 .l05-track i {display:block;height:100%;width:100%;background:var(--brand);transform-origin:left center;transition:transform var(--l05-speed) ease-out}
+.l05 .l05-legend-focus {background:var(--accent)}
+.l05 .l05-legend-fixed {background:var(--brand)}
+.l05 .l05-legend-held {border:1px dashed var(--accent)}
+.l05 .l05-winner {font-weight:700;color:var(--brand)}
+.l05 .l05-below {display:grid;gap:7px}
+@container (max-width:545px) {
+  .l05 .l05-race {grid-template-columns:minmax(0,1fr);gap:7px}
+  .l05 .l05-lane {padding:5px 9px}
+  .l05 .l05-mini {margin:0}
+}
 @container (max-width:420px) {
   .l05 .l05-methods button {font-size:13px;padding:8px 0}
   .l05 .l05-controls button {padding:6px 8px}
@@ -400,7 +602,8 @@ const styles = `
   .l05 .l05-controls button {padding:6px}
 }
 @media (prefers-reduced-motion:reduce) {
-  .l05 .l05-bar,.l05 .l05-bar i {transition:none}
+  .l05 .l05-bar,.l05 .l05-bar i,.l05 .l05-track i,.l05 .l05-pointer {transition:none}
+  .l05 .l05-fly {animation:none}
 }
 `
 
@@ -414,28 +617,31 @@ export default function SortingLab() {
   const [speed, setSpeed] = useState(1)
   const runs = useMemo(() => methods.map((m) => traceSort(values, m.id)), [values])
   const method = methods[selected]
-  const { steps } = runs[selected]
-  const last = steps.length - 1
-  const frame = steps[step]
-  const max = Math.max(1, ...values)
-  const width = 100 / values.length
-  const colors = {
-    normal: 'color-mix(in srgb, var(--muted) 60%, var(--line))',
-    focus: 'var(--accent)',
-    fixed: 'var(--brand)',
-  }
-
+  const [race, setRace] = useState(true)
+  const [resumeTick, setResumeTick] = useState<number | null>(null)
+  const [weight, setWeight] = useState(1)
+  const tracks = useMemo(() => runs.map((run) => raceTrack(run, weight)), [runs, weight])
+  const totals = tracks.map((track) => track.total)
+  const best = Math.min(...totals)
+  const winners = methods.filter((_, i) => totals[i] === best).map((m) => m.name)
+  const last = race ? Math.max(...totals) : runs[selected].steps.length - 1
+  const clock = race ? step : cost(runs[selected].steps[step], weight)
+  const indices = tracks.map(({ positions, total }) => positions[Math.min(clock, total)])
+  const current = race ? indices[selected] : step
+  const frame = runs[selected].steps[current]
+  const delay = (race ? 400 : 800) / speed
   useEffect(() => {
     if (!playing) return
     if (step >= last) {
       setPlaying(false)
       return
     }
-    const timer = window.setTimeout(() => setStep(step + 1), 800 / speed)
+    const timer = window.setTimeout(() => setStep(step + 1), delay)
     return () => window.clearTimeout(timer)
-  }, [playing, step, last, speed])
+  }, [playing, step, last, delay])
 
   function go(next: number) {
+    setResumeTick(null)
     setPlaying(false)
     setStep(Math.max(0, Math.min(last, next)))
   }
@@ -447,8 +653,20 @@ export default function SortingLab() {
     setError(false)
   }
 
+  function inspect(index: number) {
+    setResumeTick(clock)
+    setPlaying(false)
+    setSelected(index)
+    setStep(indices[index])
+    setRace(false)
+  }
+
   return (
-    <div className="l05">
+    <div
+      className="l05"
+      data-playing={playing}
+      style={{ '--l05-speed': `${Math.min(340, delay * 0.84)}ms` } as CSSProperties}
+    >
       <style>{styles}</style>
       <div>
         <form
@@ -505,177 +723,280 @@ export default function SortingLab() {
           </div>
         )}
       </div>
-      <div className="l05-methods" role="group" aria-label="排序算法">
-        {methods.map((m, index) => (
+      <div className="l05-setup">
+        <div className="l05-toolbar">
+          <div className="l05-tabs" role="group" aria-label="演示模式">
+            <button
+              type="button"
+              className={race ? 'active' : ''}
+              aria-pressed={race}
+              onClick={() => {
+                if (!race) {
+                  setPlaying(false)
+                  setStep(resumeTick ?? clock)
+                  setRace(true)
+                }
+              }}
+            >
+              <Flag size={15} />
+              四路竞速
+            </button>
+            <button
+              type="button"
+              className={race ? '' : 'active'}
+              aria-pressed={!race}
+              onClick={() => {
+                if (race) inspect(selected)
+              }}
+            >
+              逐步拆解
+            </button>
+          </div>
+          <label className="l05-weight">
+            写入权重
+            <input
+              type="range"
+              min={1}
+              max={3}
+              step={1}
+              value={weight}
+              aria-label="写入权重"
+              onChange={(event) => {
+                setResumeTick(null)
+                setWeight(Number(event.target.value))
+                if (race) go(0)
+              }}
+            />
+            <b>{weight}×</b>
+          </label>
+        </div>
+        {race && (
+          <div className="l05-small">
+            每次比较用 1 拍，每次主数组写入用 {weight} 拍。调权后重新起跑，点击算法名可查看当前步骤。
+          </div>
+        )}
+      </div>
+      {!race && (
+        <div className="l05-methods" role="group" aria-label="排序算法">
+          {methods.map((m, index) => (
+            <button
+              key={m.id}
+              type="button"
+              aria-pressed={index === selected}
+              className={index === selected ? 'active' : ''}
+              onClick={() => {
+                go(0)
+                setSelected(index)
+              }}
+            >
+              {m.name}
+            </button>
+          ))}
+        </div>
+      )}
+      <div className="l05-below">
+        <div className="l05-meter">
+          <input
+            type="range"
+            aria-label={race ? '竞速进度' : '排序进度'}
+            min={0}
+            max={last}
+            value={step}
+            onChange={(event) => go(Number(event.target.value))}
+          />
+          <span>
+            第 {step} / {last} {race ? '拍' : '步'}
+          </span>
+        </div>
+        <div className="l05-controls">
+          <button type="button" title="重置" aria-label="重置" onClick={() => go(0)}>
+            <RotateCcw size={16} />
+            <span className="l05-word">重置</span>
+          </button>
           <button
-            key={m.id}
             type="button"
-            aria-pressed={index === selected}
-            className={index === selected ? 'active' : ''}
+            title="上一步"
+            aria-label="上一步"
+            disabled={!step}
+            onClick={() => go(step - 1)}
+          >
+            <ChevronLeft size={16} />
+            <span className="l05-word">上一步</span>
+          </button>
+          <button
+            type="button"
+            className="primary"
             onClick={() => {
-              go(0)
-              setSelected(index)
+              setResumeTick(null)
+              if (step === last) setStep(0)
+              setPlaying(!playing)
             }}
           >
-            {m.name}
+            {playing ? <Pause size={16} /> : <Play size={16} />}
+            {playing ? '暂停' : step === last ? '重播' : '播放'}
           </button>
-        ))}
-      </div>
-      <div className="lab-stage l05-plot">
-        <div className="l05-summary">
-          <strong>{frame.title}</strong>
-          <span>
-            比较 <b>{frame.comparisons}</b> 次　写入 <b>{frame.writes}</b> 次
-          </span>
-        </div>
-        <div className="l05-scroll">
-          <div
-            className="l05-chart"
-            style={{ minWidth: values.length * 32 }}
-            role="img"
-            aria-label={`当前序列，${frame.items.map((it, i) => (i === frame.gap ? '空位' : it.label)).join('，')}`}
+          <button
+            type="button"
+            title="下一步"
+            aria-label="下一步"
+            disabled={step === last}
+            onClick={() => go(step + 1)}
           >
-            {frame.items.map((_, i) => (
-              <span
-                key={i}
-                className={`l05-slot${i >= frame.lo && i <= frame.hi ? ' l05-range' : ''}${i === frame.gap ? ' l05-gap' : ''}`}
-                style={{ left: `${i * width}%`, width: `${width}%` }}
-              >
-                {i}
-              </span>
+            <span className="l05-word">下一步</span>
+            <ChevronRight size={16} />
+          </button>
+          <button
+            type="button"
+            title="跳至末步"
+            aria-label="跳至末步"
+            disabled={step === last}
+            onClick={() => go(last)}
+          >
+            <SkipForward size={16} />
+          </button>
+          <select aria-label="播放速度" value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
+            {[0.5, 1, 2, 4].map((rate) => (
+              <option key={rate} value={rate}>
+                {rate}×
+              </option>
             ))}
-            {frame.items.map((item, i) =>
-              i === frame.gap ? null : (
-                <span
-                  key={`item${item.key}`}
-                  className="l05-bar"
-                  title={`下标 ${i}，原下标 ${item.key}`}
-                  style={{ left: `${i * width}%`, width: `${width}%`, height: 2 + (item.value / max) * 116 }}
-                >
-                  <b>{item.label}</b>
-                  <i
-                    style={{
-                      background: frame.fixed.includes(i)
-                        ? colors.fixed
-                        : frame.focus.includes(i)
-                          ? colors.focus
-                          : colors.normal,
-                    }}
-                  />
-                </span>
-              ),
-            )}
+          </select>
+        </div>
+      </div>
+      {race ? (
+        <div className="l05-race">
+          {methods.map((m, i) => {
+            const { total, positions } = tracks[i]
+            const { steps } = runs[i]
+            const pos = indices[i]
+            const snap = steps[pos]
+            const done = clock >= total
+            const elapsed = Math.min(clock, total)
+            const partial = elapsed - cost(snap, weight)
+            const pending = steps[pos + 1]
+            const rank = 1 + totals.filter((t) => t < total).length
+            const tie = totals.filter((t) => t === total).length > 1
+            return (
+              <div className="l05-lane" key={m.id} data-winner={done && total === best}>
+                <div className="l05-lane-head">
+                  <button type="button" title={`拆解${m.name}的当前步骤`} onClick={() => inspect(i)}>
+                    {m.name}
+                    <ArrowUpRight size={14} />
+                  </button>
+                  <span>
+                    比较 <b>{snap.comparisons}</b>　写入 <b>{snap.writes}</b>
+                  </span>
+                </div>
+                <LaneChart
+                  small
+                  source={steps[0].items}
+                  frame={snap}
+                  previous={steps[positions[Math.max(0, elapsed - 1)]]}
+                />
+                <div className="l05-track" aria-hidden="true">
+                  <i style={{ transform: `scaleX(${elapsed / total})` }} />
+                </div>
+                <div className="l05-lane-foot">
+                  {done ? (
+                    <strong>
+                      {tie ? '并列' : ''}第 {rank} 名
+                    </strong>
+                  ) : (
+                    <span>
+                      {partial > 0 && pending
+                        ? `${pending.title} · ${partial}/${cost(pending, weight) - cost(snap, weight)}`
+                        : snap.title}
+                    </span>
+                  )}
+                  <span>
+                    {elapsed} / {total} 拍
+                  </span>
+                </div>
+              </div>
+            )
+          })}
+        </div>
+      ) : (
+        <div className="lab-stage l05-plot">
+          <div className="l05-summary">
+            <strong>{frame.title}</strong>
+            <span>
+              比较 <b>{frame.comparisons}</b> 次　写入 <b>{frame.writes}</b> 次　共 <b>{clock}</b> 拍
+            </span>
+          </div>
+          <LaneChart
+            frame={frame}
+            source={runs[selected].steps[0].items}
+            previous={runs[selected].steps[Math.max(0, step - 1)]}
+          />
+          <div className="l05-info">
+            {frame.info || (step === last ? '所有元素已按升序排列' : '柱顶为数值，柱底为数组下标')}
           </div>
         </div>
-        <div className="l05-legends">
-          <span>
-            <i style={{ background: colors.focus }} />
-            当前操作
-          </span>
-          <span>
-            <i style={{ background: colors.fixed }} />
-            已归位
-          </span>
-          <span>
-            浅底为本轮区间 [{frame.lo}, {frame.hi}]
-          </span>
-        </div>
-        <div className="l05-info">
-          {frame.info || (step === last ? '所有元素已按升序排列' : '柱顶为数值，柱底为数组下标')}
-        </div>
-      </div>
-      <div className="l05-meter">
-        <input
-          type="range"
-          aria-label="排序进度"
-          min={0}
-          max={last}
-          value={step}
-          onChange={(event) => go(Number(event.target.value))}
-        />
+      )}
+      <div className="l05-legends">
         <span>
-          第 {step} / {last} 步
+          <i className="l05-legend-focus" />
+          当前操作
         </span>
-      </div>
-      <div className="l05-controls">
-        <button type="button" title="重置" aria-label="重置" onClick={() => go(0)}>
-          <RotateCcw size={16} />
-          <span className="l05-word">重置</span>
-        </button>
-        <button
-          type="button"
-          title="上一步"
-          aria-label="上一步"
-          disabled={!step}
-          onClick={() => go(step - 1)}
-        >
-          <ChevronLeft size={16} />
-          <span className="l05-word">上一步</span>
-        </button>
-        <button
-          type="button"
-          className="primary"
-          onClick={() => {
-            if (step === last) setStep(0)
-            setPlaying(!playing)
-          }}
-        >
-          {playing ? <Pause size={16} /> : <Play size={16} />}
-          {playing ? '暂停' : step === last ? '重播' : '播放'}
-        </button>
-        <button
-          type="button"
-          title="下一步"
-          aria-label="下一步"
-          disabled={step === last}
-          onClick={() => go(step + 1)}
-        >
-          <span className="l05-word">下一步</span>
-          <ChevronRight size={16} />
-        </button>
-        <button
-          type="button"
-          title="跳至末步"
-          aria-label="跳至末步"
-          disabled={step === last}
-          onClick={() => go(last)}
-        >
-          <SkipForward size={16} />
-        </button>
-        <select aria-label="播放速度" value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
-          {[0.5, 1, 2, 4].map((rate) => (
-            <option key={rate} value={rate}>
-              {rate}×
-            </option>
-          ))}
-        </select>
+        <span>
+          <i className="l05-legend-fixed" />
+          已归位
+        </span>
+        <span>
+          <i className="l05-legend-held" />
+          暂存项
+        </span>
+        <span>浅底为本轮区间 {!race && `[${frame.lo}, ${frame.hi}]`}</span>
+        {!race && <span>弧线标记本步移动方向</span>}
       </div>
       <div className="lab-note" aria-live={playing ? 'off' : 'polite'}>
-        {frame.detail}
+        {!race ? (
+          frame.detail
+        ) : clock >= best ? (
+          <>
+            <strong>
+              {winners.join('、')}
+              {winners.length > 1 ? '并列' : ''}第一
+            </strong>
+            ，用时 {best} 拍。
+            {step === last
+              ? '四路均已排好，试试改变写入权重或初始次序，比较排名变化。'
+              : `还有 ${totals.filter((t) => t > clock).length} 种算法在排序。`}
+          </>
+        ) : (
+          <>
+            四路使用同一序列。进度条表示已用拍数占各自总拍数的比例。交换和整段写回会在所需拍数走完后一次更新。
+          </>
+        )}
       </div>
-      <div className="l05-small l05-meta">
-        <span>平均时间 {method.average}</span>
-        <span>最坏时间 {method.worst}</span>
-        <span>辅助空间 {method.space}</span>
-      </div>
+      {!race && (
+        <div className="l05-small l05-meta">
+          <span>平均时间 {method.average}</span>
+          <span>最坏时间 {method.worst}</span>
+          <span>辅助空间 {method.space}</span>
+        </div>
+      )}
       <div className="l05-scroll">
         <table className="l05-stats">
-          <caption>同一输入下的完整排序统计</caption>
+          <caption>同一输入下的完整排序统计 · 总拍数＝比较＋写入×{weight}</caption>
           <thead>
             <tr>
               <th>算法</th>
               <th>比较</th>
               <th>写入</th>
+              <th>总拍数</th>
               <th>同值次序</th>
               <th>稳定性</th>
             </tr>
           </thead>
           <tbody>
             {methods.map((m, index) => (
-              <tr key={m.id} aria-current={index === selected}>
+              <tr key={m.id} aria-current={!race && index === selected}>
                 <th scope="row">{m.name}</th>
                 <td>{runs[index].comparisons}</td>
                 <td>{runs[index].writes}</td>
+                <td className={totals[index] === best ? 'l05-winner' : undefined}>{totals[index]}</td>
                 <td>{runs[index].order}</td>
                 <td>{m.stable ? '稳定' : '不稳定'}</td>
               </tr>
@@ -684,7 +1005,7 @@ export default function SortingLab() {
         </table>
       </div>
       <div className="l05-small">
-        只计关键字比较与主数组写入。交换不同下标计 2
+        拍数仅用于模拟操作成本，不能代表实际运行时间。只计关键字比较与主数组写入。交换不同下标计 2
         次写入，归并的暂存操作不计。稳定算法对所有输入都保持同值次序，单个样例保持次序不能证明稳定。
       </div>
     </div>

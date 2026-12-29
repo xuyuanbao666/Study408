@@ -1,0 +1,59 @@
+{
+  "id": "l56",
+  "goal": "找出主句谓语，连读主干，再沿句法树辨认从句和修饰关系。",
+  "steps": [
+    "选择第 1 句“档案里的河流”，点“播放”。先看 reveal 怎样连到主语和宾语，再点两个 that 片段，对比它们在从句中分别充当什么成分。",
+    "切到第 5 句“湿地调查”，拖动进度条到最后。点击解析中的“上层”，从 when 从句沿树枝回到 fields 所在的宾语从句。",
+    "选择第 6 句“车站噪声”，点“自己找主干”。点选助动词、主语、实义动词和宾语，点“核对主干”，对照还原后的陈述语序。",
+    "选择第 11 句“修复老照片”，点“返回拆解”。分别点击两处定语从句，判断哪一个关系词可以省略，再点“参考译文”核实理解。"
+  ],
+  "theory": [
+    {
+      "title": "先找主句的谓语",
+      "body": "先圈出带时态的动词或动词组，标明哪些受从属连词或关系词管辖。跳过这些从句，再检查剩余谓语与主语的数是否一致。比如 The lamps installed last spring made the text clearer. 中，灯被安装，installed 修饰灯，made 才是主句谓语。"
+    },
+    {
+      "title": "用成分空位辨认从句",
+      "body": "名词后出现 that 时，试着把前面的名词填回从句。若填入后补足了动词缺少的宾语，往往是定语从句。若句内主谓宾已经齐全，而这一整段恰好回答“假设的内容是什么”，便可判断为同位语从句。在图中沿连线回到上一层，可以确认该从句具体补充了哪一部分。"
+    },
+    {
+      "title": "易错辨析",
+      "body": "当 only 限定的状语移到句首时，主句常用部分倒装。Only then did the bell ring. 中，did 承担过去时，还原后为 The bell rang only then. 若句首是 Only the bell，only 修饰主语，语序保持不变。"
+    }
+  ],
+  "checks": [
+    {
+      "stem": "读句子 The letters that the curator found in a drawer describe a voyage that lasted six months. 去掉两处定语从句后，主干是哪一句？",
+      "options": [
+        "The curator found a drawer.",
+        "The letters lasted six months.",
+        "The letters describe a voyage.",
+        "A voyage lasted six months."
+      ],
+      "answer": 2,
+      "explain": "第一个 that 指代 letters，在从句中作 found 的宾语。第二个 that 指代 voyage，作 lasted 的主语。去掉这两段后，复数主语 letters 与 describe 搭配，宾语是 a voyage。"
+    },
+    {
+      "stem": "在 The claim that the bridge could carry two trucks surprised the inspector. 中，紧随 claim 的 that 从句起什么作用？",
+      "options": [
+        "说明 claim 的具体内容",
+        "限定 inspector 的身份",
+        "作 surprised 的宾语",
+        "说明检查员吃惊的时间"
+      ],
+      "answer": 0,
+      "explain": "从句内部已有主语 the bridge、谓语 could carry 和宾语 two trucks，不需要把 claim 填回去。这一整段说明了说法的具体内容，是同位语从句。主句谓语为 surprised。"
+    },
+    {
+      "stem": "将 Only after sunset did the researchers notice a second entrance. 改写为普通肯定句，哪一项同时保留原句的时态和时间限制？",
+      "options": [
+        "The researchers notice a second entrance only after sunset.",
+        "Only the researchers noticed a second entrance after sunset.",
+        "The researchers did noticed a second entrance only after sunset.",
+        "The researchers noticed a second entrance only after sunset."
+      ],
+      "answer": 3,
+      "explain": "把 only after sunset 一起移回句尾，only 仍然限定发现的时间。去掉用于倒装的 did，把过去时移到 notice 上得到 noticed。把 only 放到 the researchers 前会改变限定对象。"
+    }
+  ]
+}

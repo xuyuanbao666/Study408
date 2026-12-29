@@ -1,8 +1,9 @@
-import { useState } from 'react'
+import { useEffect, useId, useMemo, useState } from 'react'
+import { Pause, Play, RotateCcw } from 'lucide-react'
 
-type Entry = { page: number; frame: number }
+type Entry = { page: number; frame: number; dirty?: boolean }
 type Memory = { resident: Entry[]; tlb: Entry[] }
-type Phase = 'split' | 'tlb' | 'table' | 'fault' | 'load' | 'fill' | 'merge' | 'read'
+type Phase = 'split' | 'tlb' | 'table' | 'fault' | 'writeback' | 'load' | 'fill' | 'merge' | 'read'
 type Step = {
   phase: Phase
   title: string
@@ -10,6 +11,9 @@ type Step = {
   memory: Memory
   tlbReads: number
   tableReads: number
+  diskReads: number
+  diskWrites: number
+  victim?: Entry
   frame?: number
 }
 
@@ -27,9 +31,17 @@ const initial: Memory = {
     { page: 4, frame: 1 },
   ],
 }
+function fullMemory(dirty: boolean): Memory {
+  return {
+    resident: [{ ...initial.resident[0], dirty }, ...initial.resident.slice(1), { page: 5, frame: 7 }],
+    tlb: initial.tlb,
+  }
+}
+
 const indices = Array.from({ length: 8 }, (_, i) => i)
 const hex = (n: number, places = 4) => '0x' + n.toString(16).toUpperCase().padStart(places, '0')
 const bits = (n: number, width: number) => n.toString(2).padStart(width, '0')
+const dataByte = (page: number, offset: number) => (page * 37 + offset * 13 + 5) % 256
 const defaultAddress = '0x1ABC'
 
 function parseAddress(input: string, size: number) {
@@ -46,9 +58,12 @@ function trace(start: Memory, address: number, size: number) {
   let memory = start
   let tlbReads = 0
   let tableReads = 0
+  let diskReads = 0
+  let diskWrites = 0
+  let victim: Entry | undefined
   const steps: Step[] = []
   function add(phase: Phase, title: string, details: string, frame?: number) {
-    steps.push({ phase, title, details, memory, tlbReads, tableReads, frame })
+    steps.push({ phase, title, details, memory, tlbReads, tableReads, frame, diskReads, diskWrites, victim })
   }
 
   add(
@@ -101,22 +116,36 @@ function trace(start: Memory, address: number, size: number) {
       `在 ${hex(page * 4)} 读到虚页 ${page} 的存在位为 0。这个虚页合法，但当前没有可用映射，不能直接拼接物理地址。`,
     )
     const free = indices.find((f) => f !== 0 && !memory.resident.some((e) => e.frame === f))
-    const victim = free === undefined ? memory.resident[0] : undefined
+    victim = free === undefined ? memory.resident[0] : undefined
     const frame = free ?? memory.resident[0].frame
     add(
       'fault',
       '触发缺页异常',
-      `CPU 暂停这次读取，转入操作系统。${victim ? '没有空闲页框，按先进先出选中最早调入的虚页 ' + victim.page + '，将复用页框 ' + frame + '。' : '找到空闲页框 ' + frame + '，无需换出其他页面。'}`,
+      `CPU 暂停这次读取，转入操作系统。${victim ? '没有空闲页框，按先进先出选中最早调入的虚页 ' + victim.page + '，将复用页框 ' + frame + (victim.dirty ? '。修改位 D = 1，先写回。' : '。修改位 D = 0，可直接替换。') : '找到空闲页框 ' + frame + '，无需换出其他页面。'}`,
       frame,
     )
+    if (victim?.dirty) {
+      diskWrites++
+      memory = {
+        ...memory,
+        resident: memory.resident.map((e) => (e === victim ? { ...e, dirty: false } : e)),
+      }
+      add(
+        'writeback',
+        '先写回脏页',
+        `虚页 ${victim.page} 已修改，外存副本过期。将页框 ${frame} 的旧内容写回外存，清除修改位 D，然后才能用这个页框装入虚页 ${page}。`,
+        frame,
+      )
+    }
+    diskReads++
     memory = {
-      resident: [...memory.resident.filter((e) => e !== victim), { page, frame }],
+      resident: [...memory.resident.filter((e) => e.frame !== frame), { page, frame }],
       tlb: memory.tlb.filter((e) => e.frame !== frame),
     }
     add(
       'load',
       '调页并更新页表',
-      `${victim ? '撤销虚页 ' + victim.page + ' 的旧映射并清除对应的快表项。' : ''}从外存把虚页 ${page} 调入页框 ${frame}，在页表登记映射。重试指令时先查快表，再查页表并回填 TLB。`,
+      `${victim ? '撤销虚页 ' + victim.page + ' 的旧映射，若快表中有对应项也要清除。' : ''}从外存读入虚页 ${page} 到页框 ${frame}，将存在位置 1。现在重试原指令。`,
       frame,
     )
   }
@@ -129,7 +158,7 @@ function trace(start: Memory, address: number, size: number) {
     entry.frame,
   )
   // Keep the page's example data unchanged if it is paged back into another frame.
-  const byte = (page * 37 + offset * 13 + 5) % 256
+  const byte = dataByte(page, offset)
   add(
     'read',
     '读取目标字节',
@@ -137,6 +166,166 @@ function trace(start: Memory, address: number, size: number) {
     entry.frame,
   )
   return steps
+}
+
+type Station = Exclude<Phase, 'fill'>
+const station = (phase: Phase): Station => (phase === 'fill' ? 'tlb' : phase)
+
+const stops: { key: Station; label: string; compact: string }[] = [
+  { key: 'split', label: '虚拟地址', compact: '虚址' },
+  { key: 'tlb', label: '快表 TLB', compact: '快表' },
+  { key: 'merge', label: '物理地址', compact: '实址' },
+  { key: 'read', label: '目标字节', compact: '数据' },
+  { key: 'load', label: '外存调入', compact: '调入' },
+  { key: 'table', label: '一级页表', compact: '页表' },
+  { key: 'fault', label: '缺页异常', compact: '缺页' },
+  { key: 'writeback', label: '脏页写回', compact: '写回' },
+]
+
+// The two return lanes distinguish a clean page-in from a writeback followed by a page-in.
+const wires: [Station, Station, string][] = [
+  ['split', 'tlb', 'M90 36H110'],
+  ['tlb', 'merge', 'M190 36H210'],
+  ['merge', 'read', 'M290 36H310'],
+  ['tlb', 'table', 'M137 62V98'],
+  ['table', 'tlb', 'M163 98V62'],
+  ['table', 'fault', 'M190 124H210'],
+  ['fault', 'writeback', 'M290 124H310'],
+  ['fault', 'load', 'M250 150V158 Q250 166 242 166H72 Q64 166 64 158V150'],
+  ['writeback', 'load', 'M350 150V172 Q350 180 342 180H58 Q50 180 50 172V150'],
+  ['load', 'tlb', 'M50 98V88 Q50 80 58 80H112 Q120 80 120 72V62'],
+]
+
+function RouteMap({
+  steps,
+  index,
+  backward,
+  address,
+  size,
+  seek,
+}: {
+  steps: Step[]
+  index: number
+  backward: boolean
+  address: number
+  size: number
+  seek: (i: number) => void
+}) {
+  const id = useId()
+  const route = steps.map((s) => station(s.phase))
+  const current = route[index]
+  const active = stops.findIndex((s) => s.key === current)
+  const edgeEnd = backward ? index + 1 : index
+  const taken = steps.slice(0, index + 1).reverse()
+  const page = Math.floor(address / size)
+  const offset = address % size
+  function value(key: Station, last: Step | undefined) {
+    if (!last) return route.includes(key) ? '待处理' : '跳过'
+    switch (key) {
+      case 'split':
+        return hex(address)
+      case 'tlb':
+        return last.phase === 'fill' ? '已回填' : last.frame !== undefined ? '命中' : '未命中'
+      case 'merge':
+        return hex(last.frame! * size + offset)
+      case 'read':
+        return hex(dataByte(page, offset), 2)
+      case 'load':
+        return '页' + page + '→' + last.frame
+      case 'table':
+        return last.frame === undefined ? '存在 0' : '存在 1'
+      case 'fault':
+        return last.victim ? '换出 ' + last.victim.page : '空框 ' + last.frame
+      case 'writeback':
+        return '写页 ' + last.victim?.page
+    }
+  }
+
+  return (
+    <div
+      className="l13-map"
+      role="group"
+      aria-label="地址转换路径，点击节点可跳步，重复点击快表或页表可切换同一节点的不同步骤"
+    >
+      <svg viewBox="0 0 400 190" width="100%" height="190" preserveAspectRatio="none" aria-hidden="true">
+        <defs>
+          {['line', 'brand', 'accent'].map((ink) => (
+            <marker
+              id={id + ink}
+              key={ink}
+              orient="auto"
+              markerUnits="userSpaceOnUse"
+              markerWidth="7"
+              markerHeight="8"
+              refX="6"
+              refY="4"
+            >
+              <path d="M0 0L7 4L0 8Z" fill={'var(--' + ink + ')'} />
+            </marker>
+          ))}
+        </defs>
+        {wires.map(([from, to, path]) => {
+          const match = (i: number) => route[i - 1] === from && route[i] === to
+          const used = route.some((_, i) => i <= index && match(i))
+          const traveling = match(edgeEnd)
+          const color = used
+            ? from === 'fault' || to === 'fault' || from === 'writeback'
+              ? 'accent'
+              : 'brand'
+            : 'line'
+          return (
+            <g key={from + to}>
+              <path
+                d={path}
+                fill="none"
+                stroke={'var(--' + color + ')'}
+                strokeWidth={used ? 2 : 1.5}
+                markerEnd={'url(#' + id + color + ')'}
+              />
+              {traveling && (
+                <path
+                  key={index}
+                  d={path}
+                  fill="none"
+                  pathLength="1"
+                  strokeWidth="5"
+                  strokeLinecap="round"
+                  className={'l13-move' + (backward ? ' l13-reverse' : '')}
+                />
+              )}
+            </g>
+          )
+        })}
+      </svg>
+      <div
+        aria-hidden="true"
+        className="l13-cursor"
+        style={{ transform: 'translate(' + (active % 4) * 100 + '%, ' + (active >= 4 ? 88 : 0) + 'px)' }}
+      />
+      {stops.map(({ key, label, compact }, i) => {
+        const last = taken.find((s) => station(s.phase) === key)
+        const upcoming = route.indexOf(key, index + 1)
+        const jump = upcoming >= 0 ? upcoming : route.indexOf(key)
+        const caption = value(key, last)
+        return (
+          <button
+            type="button"
+            key={key}
+            disabled={jump < 0}
+            className={'l13-node' + (last ? ' l13-visited' : '') + (key === current ? ' l13-now' : '')}
+            style={{ left: 2.5 + (i % 4) * 25 + '%', top: i >= 4 ? 98 : 10 }}
+            aria-current={key === current ? 'step' : undefined}
+            aria-label={label + '，' + caption + (jump >= 0 ? '，跳至第 ' + (jump + 1) + ' 步' : '')}
+            onClick={() => seek(jump)}
+          >
+            <b className="l13-long">{label}</b>
+            <b className="l13-short">{compact}</b>
+            <span key={caption}>{caption}</span>
+          </button>
+        )
+      })}
+    </div>
+  )
 }
 
 const styles = `
@@ -187,6 +376,55 @@ const styles = `
   .l13 .l13-board, .l13 .l13-left { gap:5px }
   .l13 .l13-controls button, .l13 .l13-samples button { font-size:12px; padding:6px 7px }
 }
+.l13 .l13-tools button, .l13 .l13-controls button { display:inline-flex; align-items:center; justify-content:center; gap:4px; white-space:nowrap }
+.l13 .l13-controls select { padding:6px 7px }
+.l13 .l13-map { width:100%; height:190px; position:relative; border-radius:8px; background:var(--bg); overflow:hidden; isolation:isolate }
+.l13 .l13-map svg { display:block; position:absolute; inset:0 }
+.l13 .l13-node { position:absolute; width:20%; height:52px; padding:0; display:flex; flex-direction:column; align-items:center; justify-content:center; line-height:1.45; gap:2px; font-size:13px; white-space:nowrap; color:var(--muted); transition:background-color .24s, color .24s, border-color .24s }
+.l13 .l13-node:disabled { opacity:.72; border-style:dashed; background:transparent }
+.l13 .l13-node span { font-size:12px; animation:l13-deliver .35s ease-out }
+.l13 .l13-node.l13-visited { color:var(--brand); background:var(--soft); border-color:var(--brand) }
+.l13 .l13-node.l13-now, .l13 .l13-node.l13-now:hover:not(:disabled) { background:var(--brand); color:var(--paper); border-color:var(--brand) }
+.l13 .l13-short { display:none }
+.l13 .l13-cursor { position:absolute; pointer-events:none; left:0; top:65px; width:25%; display:flex; justify-content:center; transition:transform .55s cubic-bezier(.25,.8,.2,1) }
+.l13 .l13-cursor::after { display:block; content:""; width:28%; height:4px; border-radius:5px; background:var(--accent) }
+.l13 .l13-move { stroke:var(--accent); stroke-dasharray:.14 1; animation:l13-travel .68s ease-in-out forwards }
+.l13 .l13-reverse { animation-direction:reverse }
+.l13 .l13-new { display:inline-block; animation:l13-deliver .48s ease-out }
+.l13 .l13-offset input { width:85%; justify-self:center; margin:0 }
+.l13 .l13-meter { width:100%; height:3px; border-radius:2px; background:var(--line); overflow:hidden }
+.l13 .l13-meter div { width:100%; height:100%; background:var(--brand); transform-origin:left; transition:transform .45s ease }
+.l13 .l13-info { display:flex; justify-content:space-between; align-items:center; gap:4px 12px; flex-wrap:wrap; color:var(--muted); font-size:12px }
+.l13 .l13-info b { color:var(--brand) }
+.l13 .l13-dirty { color:var(--accent); font-weight:bold }
+.l13 .l13-evict { background:color-mix(in srgb,var(--accent) 13%,var(--paper)); color:var(--accent); font-weight:700 }
+.l13 .l13-count { gap:5px }
+.l13 .lab-note { padding:10px 12px; min-height:6.6em }
+@keyframes l13-travel {
+  0% { stroke-dashoffset:.14; opacity:0 }
+  15%, 82% { opacity:1 }
+  100% { stroke-dashoffset:-1; opacity:0 }
+}
+@keyframes l13-deliver {
+  from { transform:translateY(-7px); opacity:.1 }
+  to { transform:translateY(0); opacity:1 }
+}
+@container (max-width:390px) {
+  .l13 .l13-node { font-size:12px }
+  .l13 .l13-node span { font-size:clamp(10px, 4cqi, 12px); letter-spacing:0 }
+  .l13 .l13-long { display:none }
+  .l13 .l13-short { display:inline }
+  .l13 .l13-samples button, .l13 .l13-controls button { padding:6px 7px; font-size:12px }
+  .l13 .l13-head { padding:6px; font-size:12px }
+  .l13 .l13-count { padding:6px; font-size:12px }
+  .l13 .l13-count strong { font-size:12px }
+  .l13 .l13-field code { letter-spacing:0 }
+}
+@media (prefers-reduced-motion:reduce) {
+  .l13 .l13-node, .l13 .l13-cursor, .l13 .l13-meter div { transition:none }
+  .l13 .l13-new, .l13 .l13-node span, .l13 .l13-move { animation:none }
+  .l13 .l13-move { display:none }
+}
 `
 
 export default function L13() {
@@ -194,10 +432,13 @@ export default function L13() {
   const [input, setInput] = useState(defaultAddress)
   const [start, setStart] = useState(initial)
   const [index, setIndex] = useState(0)
+  const [playing, setPlaying] = useState(false)
+  const [backward, setBackward] = useState(false)
+  const [speed, setSpeed] = useState(1)
   const address = parseAddress(input, size)
   const page = Math.floor((address ?? 0) / size)
   const offset = (address ?? 0) % size
-  const steps = trace(start, address ?? 0, size)
+  const steps = useMemo(() => trace(start, address ?? 0, size), [start, address, size])
   const step = steps[index]
   const { phase, memory, frame } = step
   const done = phase === 'read'
@@ -215,15 +456,51 @@ export default function L13() {
     { name: '缺页', page: indices.find((p) => !nextStart.resident.some((e) => e.page === p))! },
   ]
 
-  function restart(text: string) {
+  const replacing = phase === 'fault' || phase === 'writeback'
+  const victim = replacing ? step.victim : undefined
+  const loadedPreset =
+    start.resident.length === 7 &&
+    start.resident[0].page === 1 &&
+    !start.resident.some((e) => e.page === 3) &&
+    page === 3 &&
+    address !== null &&
+    !done
+
+  useEffect(() => {
+    if (!playing || done) return
+    const timer = window.setTimeout(() => {
+      setIndex(index + 1)
+      if (index + 2 === steps.length) setPlaying(false)
+    }, 1900 / speed)
+    return () => window.clearTimeout(timer)
+  }, [playing, done, index, speed, steps])
+
+  function seek(at: number) {
+    setPlaying(false)
+    setBackward(at < index)
+    setIndex(at)
+  }
+
+  function play() {
+    setBackward(false)
+    if (done) setIndex(0)
+    setPlaying(!playing)
+  }
+
+  function restart(text: string, snapshot = nextStart) {
     setInput(text)
-    setStart(nextStart)
+    setStart(snapshot)
+    setPlaying(false)
+    setBackward(false)
     setIndex(0)
   }
 
   function reset() {
     setStart(initial)
     setInput(defaultAddress)
+    setPlaying(false)
+    setBackward(false)
+    setSpeed(1)
     setSize(4096)
     setIndex(0)
   }
@@ -251,9 +528,7 @@ export default function L13() {
             onChange={(e) => {
               const newSize = Number(e.target.value)
               setSize(newSize)
-              setStart(initial)
-              setInput(hex(page * newSize + (offset % newSize)))
-              setIndex(0)
+              restart(hex(page * newSize + (offset % newSize)), initial)
             }}
           >
             <option value={4096}>4 KiB</option>
@@ -262,6 +537,7 @@ export default function L13() {
           </select>
         </label>
         <button type="button" onClick={reset}>
+          <RotateCcw aria-hidden="true" />
           重置
         </button>
       </div>
@@ -277,10 +553,20 @@ export default function L13() {
           <button
             type="button"
             key={s.name}
-            className={!done && address !== null && page === s.page ? 'active' : ''}
+            className={!loadedPreset && !done && address !== null && page === s.page ? 'active' : ''}
             onClick={() => restart(hex(s.page * size + offset))}
           >
             {s.name} · 页 {s.page}
+          </button>
+        ))}
+        {[false, true].map((dirty) => (
+          <button
+            type="button"
+            key={String(dirty)}
+            className={loadedPreset && !!start.resident[0].dirty === dirty ? 'active' : ''}
+            onClick={() => restart(hex(3 * size + offset), fullMemory(dirty))}
+          >
+            {dirty ? '脏页写回' : '满载置换'}
           </button>
         ))}
       </div>
@@ -297,6 +583,14 @@ export default function L13() {
             <div className="l13-field l13-offset">
               页内偏移 {offset}
               <code>{bits(offset, Math.log2(size))}</code>
+              <input
+                type="range"
+                aria-label="页内偏移"
+                value={offset}
+                min={0}
+                max={size - 1}
+                onChange={(e) => restart(hex(page * size + Number(e.target.value)))}
+              />
               <span>低 {Math.log2(size)} 位不变</span>
             </div>
             <div className="l13-addrlabel">
@@ -304,26 +598,56 @@ export default function L13() {
             </div>
             <div className={mapped ? 'l13-field l13-mapped' : 'l13-field'}>
               页框号 {mapped ? frame : '？'}
-              <code>{mapped ? bits(frame!, 3) : '···'}</code>
+              <code key={String(mapped)} className={mapped ? 'l13-new' : ''}>
+                {mapped ? bits(frame!, 3) : '···'}
+              </code>
             </div>
           </div>
           <div className="l13-controls">
-            <button type="button" disabled={index === 0} onClick={() => setIndex(index - 1)}>
+            <button type="button" disabled={index === 0} onClick={() => seek(index - 1)}>
               上一步
             </button>
             <button
               type="button"
               className="primary"
-              onClick={() => (done ? restart(input) : setIndex(index + 1))}
+              onClick={() => (done ? restart(input) : seek(index + 1))}
             >
               {done ? '再读同址' : '下一步'}
             </button>
-            <button type="button" disabled={done} onClick={() => setIndex(steps.length - 1)}>
+            <button type="button" onClick={play} className={playing ? 'active' : ''}>
+              {playing ? <Pause aria-hidden="true" /> : <Play aria-hidden="true" />}
+              {playing ? '暂停' : done ? '重播' : '播放'}
+            </button>
+            <select aria-label="播放速度" value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
+              {[0.5, 1, 1.5, 2].map((rate) => (
+                <option key={rate} value={rate}>
+                  {rate}×
+                </option>
+              ))}
+            </select>
+            <button type="button" disabled={done} onClick={() => seek(steps.length - 1)}>
               直接完成
             </button>
             <span>
               {index + 1} / {steps.length}
             </span>
+          </div>
+          <div className="l13-meter" aria-hidden="true">
+            <div style={{ transform: 'scaleX(' + (index + 1) / steps.length + ')' }} />
+          </div>
+          <RouteMap
+            steps={steps}
+            index={index}
+            backward={backward}
+            address={address}
+            size={size}
+            seek={seek}
+          />
+          <div className="l13-info">
+            <span>点击节点跳步，重复点击可切换重访步骤</span>
+            <b>
+              访存 {step.tableReads + dataReads} 次 · 外存读 {step.diskReads} 页 / 写 {step.diskWrites} 页
+            </b>
           </div>
           <div className="lab-note" aria-live="polite" aria-atomic="true">
             <strong>{step.title}</strong>
@@ -347,9 +671,19 @@ export default function L13() {
                 {[0, 1].map((i) => {
                   const e = memory.tlb[i]
                   return (
-                    <div key={i} className={'l13-row' + (tlbActive && e?.page === page ? ' l13-focus' : '')}>
-                      <span>{e?.page ?? '—'}</span>
-                      <span>{e?.frame ?? '—'}</span>
+                    <div
+                      key={e?.page ?? 'empty'}
+                      className={
+                        'l13-row' +
+                        (tlbActive && e?.page === page
+                          ? ' l13-focus'
+                          : victim && e?.page === victim.page
+                            ? ' l13-evict'
+                            : '')
+                      }
+                    >
+                      <span className={phase === 'fill' ? 'l13-new' : ''}>{e?.page ?? '—'}</span>
+                      <span className={phase === 'fill' ? 'l13-new' : ''}>{e?.frame ?? '—'}</span>
                     </div>
                   )
                 })}
@@ -361,6 +695,10 @@ export default function L13() {
                 <b>{step.tableReads} 次</b>
                 <span>读数据</span>
                 <b>{dataReads} 次</b>
+                <span>外存读</span>
+                <b>{step.diskReads} 页</b>
+                <span>外存写</span>
+                <b>{step.diskWrites} 页</b>
                 <strong>访存合计</strong>
                 <strong>{step.tableReads + dataReads} 次</strong>
               </div>
@@ -371,22 +709,36 @@ export default function L13() {
               </div>
               <div className="l13-row l13-header">
                 <span>虚页</span>
-                <span>存在位</span>
+                <span title="存在位">存在</span>
+                <span title="修改位">D</span>
                 <span>页框</span>
               </div>
               {indices.map((p) => {
                 const e = memory.resident.find((v) => v.page === p)
-                const active = page === p && (pageTable || phase === 'fault')
+                const active = page === p && (pageTable || replacing)
                 return (
-                  <div key={p} className={'l13-row' + (active ? ' l13-focus' : '')}>
+                  <div
+                    key={p}
+                    className={'l13-row' + (active ? ' l13-focus' : victim?.page === p ? ' l13-evict' : '')}
+                  >
                     <span>{p}</span>
                     <span className={!e && active ? 'l13-warn' : ''}>{Number(!!e)}</span>
-                    <span>{e?.frame ?? '—'}</span>
+                    <span
+                      key={String(e?.dirty)}
+                      className={
+                        e?.dirty ? 'l13-dirty' : phase === 'writeback' && p === victim?.page ? 'l13-new' : ''
+                      }
+                    >
+                      {e ? Number(!!e.dirty) : '—'}
+                    </span>
+                    <span key={'f' + e?.frame} className={phase === 'load' && p === page ? 'l13-new' : ''}>
+                      {e?.frame ?? '—'}
+                    </span>
                   </div>
                 )
               })}
             </div>
-            <div className={'l13-panel' + (pageTable || done || phase === 'fault' ? ' l13-live' : '')}>
+            <div className={'l13-panel' + (pageTable || done || replacing ? ' l13-live' : '')}>
               <div className="l13-head">物理内存{done && <span>读数据</span>}</div>
               <div className="l13-row l13-header l13-memrow">
                 <span>页框</span>
@@ -395,18 +747,29 @@ export default function L13() {
               {indices.map((f) => {
                 const e = memory.resident.find((v) => v.frame === f)
                 const active =
-                  (f === 0 && pageTable) || (f === frame && (done || phase === 'load' || phase === 'fault'))
+                  (f === 0 && pageTable) || (f === frame && (done || phase === 'load' || replacing))
                 return (
-                  <div key={f} className={'l13-row l13-memrow' + (active ? ' l13-focus' : '')}>
+                  <div
+                    key={f}
+                    className={
+                      'l13-row l13-memrow' + (victim?.frame === f ? ' l13-evict' : active ? ' l13-focus' : '')
+                    }
+                  >
                     <span>{f}</span>
-                    <span>{f === 0 ? '页表' : e ? '虚页 ' + e.page : '空闲'}</span>
+                    <span
+                      key={e?.page ?? 'empty'}
+                      className={phase === 'load' && f === frame ? 'l13-new' : ''}
+                    >
+                      {f === 0 ? '页表' : e ? '虚页 ' + e.page : '空闲'}
+                    </span>
                   </div>
                 )
               })}
             </div>
           </div>
           <div className="l13-help">
-            完成后换地址或再读会保留新表项。中途换地址撤销本次演算，切换页大小恢复初始映射。
+            D
+            是修改位。满载置换、脏页写回会载入独立的满内存示例。完成后换地址或再读会保留新表项。中途换地址撤销本次演算，切换页大小恢复初始映射。
           </div>
           <details className="l13-help">
             <summary>为什么查快表不计入访存？</summary>

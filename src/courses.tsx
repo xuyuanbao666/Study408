@@ -1,4 +1,3 @@
-import { useState, useMemo, lazy, Suspense, useEffect, type ComponentType } from 'react'
 import {
   ChevronRight,
   ArrowRight,
@@ -6,51 +5,28 @@ import {
   SlidersHorizontal,
   FlaskConical,
   BookOpenText,
-  Layers3,
   Calculator,
   PenLine,
-  Network,
-  PanelsTopLeft,
-  Waypoints,
-  ListTree,
-  ChartSpline,
-  GitFork,
-  ArrowDownUp,
-  Cpu,
-  Binary,
-  Grid3X3,
-  GanttChart,
-  Coins,
-  Layers,
-  MemoryStick,
-  ArrowLeftRight,
-  Signal,
-  ChartArea,
-  Axis3D,
-  LineChart,
   History,
 } from 'lucide-react'
 import {
   collection,
   groupLong,
   groupNames,
-  labInfo,
-  meta,
   names,
   numerals,
   pad,
   pct,
   related,
   short,
-  shortGroup,
   subjects,
   trackLabel,
   type Subject,
 } from './data'
-import { useStudy, change } from './store'
-import { useUI, PageHead, Jump, Section, Back, SubjectMark, Progress, SubBar, Loading, NotFound } from './ui'
+import { useStudy } from './store'
+import { useUI, PageHead, Jump, Section, Back, SubjectMark, Progress, SubBar } from './ui'
 import { Illustration } from './art'
-import { day, nextLesson } from './plan'
+import { nextLesson } from './plan'
 import { SubjectCard } from './home'
 const guides: Record<Subject, string> = {
   math: '从极限、积分到矩阵与分布，按卷种筛选要学的章节。',
@@ -61,7 +37,7 @@ const guides: Record<Subject, string> = {
 export function ToolShelf({ sub }: { sub?: Subject }) {
   const list = [
     { sub: 'math', url: 'reference/math', title: '数学公式', icon: Calculator, desc: '条件、公式与易错点' },
-    { sub: 'en', url: 'words', title: '考研词汇', icon: BookOpenText, desc: '1,000 词与原文生词本' },
+    { sub: 'en', url: 'words', title: '考研词汇', icon: BookOpenText, desc: '3,000 词与原文生词本' },
     { sub: 'pol', url: 'reference/pol', title: '史纲时间线', icon: History, desc: '按时间梳理重要事件' },
     { sub: 'cs', url: 'labs', title: '交互实验', icon: FlaskConical, desc: '自己动手推演算法' },
   ].filter((t) => !sub || t.sub === sub)
@@ -236,110 +212,6 @@ function SubjectPage({ sub }: { sub: Subject }) {
             </div>
           )}
         </section>
-      </div>
-    </>
-  )
-}
-const code = import.meta.glob<{ default: ComponentType }>('./labs/*.tsx')
-const labIcons = [
-  Waypoints,
-  Layers3,
-  ListTree,
-  GitFork,
-  ArrowDownUp,
-  Network,
-  Binary,
-  Cpu,
-  Grid3X3,
-  GanttChart,
-  Coins,
-  Layers,
-  MemoryStick,
-  PanelsTopLeft,
-  ArrowLeftRight,
-  Signal,
-  ChartSpline,
-  ChartArea,
-  Axis3D,
-  LineChart,
-]
-export function Labs() {
-  const [pick, choose] = useState('全部')
-  const groups = ['全部', ...groupNames('cs'), '数学']
-  return (
-    <>
-      <PageHead
-        title="交互实验室"
-        desc="逐步运行，修改输入，再观察一次结果。每个实验都配有相关课程和练习。"
-      />
-      <div className="tab-bar">
-        {groups.map((g) => (
-          <button key={g} onClick={() => choose(g)} className={pick === g ? 'selected' : ''}>
-            {g}
-          </button>
-        ))}
-      </div>
-      <div className="lab-cards">
-        {labInfo.map((m, i) => {
-          const sub = meta[m.units[0]].subject
-          if (pick !== '全部' && (sub === 'math' ? '数学' : m.group) !== pick) return null
-          const Icon = labIcons[i]
-          return (
-            <a key={m.id} href={'#/lab/' + m.id} className={'panel lab-card ' + sub}>
-              <div className="lab-cap">
-                <span className="subject-mark">
-                  <Icon />
-                </span>
-                <span>{shortGroup(m.group)}</span>
-                <small>{pad(i + 1)}</small>
-              </div>
-              <h3>
-                {m.title}
-                <ChevronRight />
-              </h3>
-              <p className="muted">{m.intro}</p>
-            </a>
-          )
-        })}
-      </div>
-    </>
-  )
-}
-export function Lab({ id }: { id: string }) {
-  const m = labInfo.find((l) => l.id === id)
-  const Content = useMemo(() => (m ? lazy(code['./labs/' + id + '.tsx']) : null), [id])
-  useEffect(() => {
-    if (m)
-      change((s) => {
-        day(s).labs++
-      })
-  }, [id])
-  if (!m || !Content) return <NotFound />
-  return (
-    <>
-      <PageHead
-        title={m.title}
-        desc={m.group + '　·　' + m.intro}
-        back={<Back to="labs">返回实验室</Back>}
-        aside={
-          <a className="btn primary" href={'#/setup/' + m.units[0]}>
-            <PenLine />
-            随堂练习
-          </a>
-        }
-      />
-      <div className="panel lab-shell">
-        <Suspense fallback={<Loading />}>
-          <Content />
-        </Suspense>
-      </div>
-      <div className="related-links">
-        <b>相关课程</b>
-        {m.units.map((id) => (
-          <Jump key={id} to={'lesson/' + id}>
-            {meta[id].title}
-          </Jump>
-        ))}
       </div>
     </>
   )

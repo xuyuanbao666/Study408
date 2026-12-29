@@ -56,7 +56,7 @@ try {
   await p.reload()
   await p.locator('.explanation').waitFor()
   await p.setViewportSize({ width: 375, height: 850 })
-  for (let i = 1; i <= 20; i++) {
+  for (let i = 1; i <= 60; i++) {
     await go('lab/l' + String(i).padStart(2, '0'), '.lab-shell button')
     assert(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1))
   }
@@ -64,7 +64,7 @@ try {
   assert.equal(external.length, 0, 'unexpected connections: ' + external.slice(0, 2))
   assert.equal(errors.length, 0, 'page errors: ' + errors)
   console.log(
-    'Portable HTML passed: all four subjects, 20 labs, saved progress, quiz, report, zero network requests.',
+    'Portable HTML passed: all four subjects, 60 labs, saved progress, quiz, report, zero network requests.',
   )
 } finally {
   await browser.close()

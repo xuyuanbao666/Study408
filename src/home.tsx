@@ -9,6 +9,7 @@ import {
   FilePenLine,
   Clock3,
   NotebookPen,
+  Timer,
   LibraryBig,
   RefreshCw,
   Play,
@@ -122,15 +123,17 @@ export function dayActivity(s: Store, day: string) {
     daily,
     done,
     answers,
-    active: !!(
-      done ||
-      answers ||
-      daily.cards ||
-      daily.words ||
-      daily.labs ||
-      daily.read.length ||
-      daily.seconds >= 60
-    ),
+    active:
+      s.clock.history.some((v) => dayKey(new Date(v.time)) === day) ||
+      !!(
+        done ||
+        answers ||
+        daily.cards ||
+        daily.words ||
+        daily.labs ||
+        daily.read.length ||
+        daily.seconds >= 60
+      ),
   }
 }
 export function Calendar() {
@@ -350,6 +353,10 @@ export function Home() {
             </a>
           )}
           <div className="home-links">
+            <a href="#/focus">
+              <Timer />
+              番茄钟
+            </a>
             <a href="#/words">
               <LibraryBig />
               背单词

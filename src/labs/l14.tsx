@@ -1,11 +1,13 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
+import { ChevronLeft, ChevronRight, Pause, Play, RotateCcw } from 'lucide-react'
 
 const examples = [
   { label: '四等分', ip: '192.168.10.149', parent: 26, child: 28 },
   { label: '/20 示例', ip: '172.19.47.210', parent: 20, child: 22 },
+  { label: '跨段进位', ip: '172.19.40.201', parent: 21, child: 26 },
   { label: '点对点', ip: '10.0.0.2', parent: 30, child: 31 },
 ]
-const stages = ['算网络号', '划分子网', '查路由']
+const stages = ['算网络号', '划分子网', '查路由', 'VLSM 规划']
 const width = 2 ** 32
 const places = [24, 16, 8, 0]
 const digits = Array.from({ length: 8 }, (_, i) => i)
@@ -53,6 +55,81 @@ function makeTable(ip: number, parent: number, child: number) {
   return table
 }
 
+// Limit a single run even for a /0 split into 2^32 individual addresses.
+function useSequence(position: number, last: number, move: (n: number) => void) {
+  const [remaining, setRemaining] = useState(0)
+  const [speed, setSpeed] = useState(1)
+  const playing = remaining > 0 && position < last
+  useEffect(() => {
+    if (!playing) return
+    const timer = window.setTimeout(() => {
+      move(position + 1)
+      setRemaining((n) => n - 1)
+    }, 1500 / speed)
+    return () => window.clearTimeout(timer)
+  }, [playing, position, move, speed])
+  const jump = (n: number) => {
+    setRemaining(0)
+    move(Math.max(0, Math.min(n, last)))
+  }
+  const toggle = () => {
+    if (playing) setRemaining(0)
+    else {
+      const start = position === last ? 0 : position
+      if (position === last) move(0)
+      setRemaining(Math.min(16, last - start))
+    }
+  }
+  return { position, last, speed, setSpeed, jump, playing, toggle }
+}
+
+function Playback({ seq, unit }: { seq: ReturnType<typeof useSequence>; unit: string }) {
+  const { position, last, speed, setSpeed, jump, playing, toggle } = seq
+  return (
+    <div className="lab-bar controls" role="group" aria-label={unit + '演示控制'}>
+      <button type="button" disabled={position === 0} onClick={() => jump(position - 1)}>
+        <ChevronLeft aria-hidden />
+        上一步
+      </button>
+      <button type="button" className="primary" onClick={toggle}>
+        {playing ? <Pause aria-hidden /> : <Play aria-hidden />}
+        {playing ? '暂停' : '播放'}
+      </button>
+      <button type="button" disabled={position === last} onClick={() => jump(position + 1)}>
+        下一步
+        <ChevronRight aria-hidden />
+      </button>
+      <button type="button" onClick={() => jump(0)} aria-label={'重置' + unit + '演示'}>
+        <RotateCcw aria-hidden />
+        重置
+      </button>
+      <select aria-label={unit + '播放速度'} value={speed} onChange={(e) => setSpeed(Number(e.target.value))}>
+        {[0.5, 1, 1.5, 2].map((n) => (
+          <option key={n} value={n}>
+            {n}×
+          </option>
+        ))}
+      </select>
+      {last > 16 && <small className="remark">每次最多 16 步</small>}
+    </div>
+  )
+}
+
+function BitWheel({ bit, delay = 0 }: { bit: string; delay?: number }) {
+  return (
+    <i className="wheel" aria-hidden="true">
+      <i
+        style={{
+          transform: bit === '1' ? 'translateY(-50%)' : 'translateY(0)',
+          transitionDelay: delay + 'ms',
+        }}
+      >
+        0<br />1
+      </i>
+    </i>
+  )
+}
+
 function PrefixControl({
   label,
   value,
@@ -98,11 +175,13 @@ function Bits({
   prefix,
   child = prefix,
   mismatch = -1,
+  octet,
 }: {
   rows: [string, number][]
   prefix: number
   child?: number
   mismatch?: number
+  octet?: number
 }) {
   return (
     <div className="binary">
@@ -114,9 +193,9 @@ function Bits({
               <span>{name}</span>
               <b>{address(value)}</b>
             </div>
-            <div className="bytes" aria-label={bits.match(/.{8}/g)?.join(' ')}>
-              {places.map((shift) => (
-                <div className="byte" key={shift}>
+            <div className="bytes" role="img" aria-label={bits.match(/.{8}/g)?.join(' ')}>
+              {places.map((shift, index) => (
+                <div className={octet === index ? 'byte inspected' : 'byte'} key={shift}>
                   {digits.map((d) => {
                     const i = 24 - shift + d
                     return (
@@ -126,7 +205,7 @@ function Bits({
                           i === mismatch ? 'miss' : i < prefix ? 'network' : i < child ? 'borrow' : ''
                         }
                       >
-                        {bits[i]}
+                        <BitWheel bit={bits[i]} />
                       </span>
                     )
                   })}
@@ -136,6 +215,58 @@ function Bits({
           </div>
         )
       })}
+    </div>
+  )
+}
+
+function NetworkAnd({ ip, b }: { ip: number; b: Network }) {
+  const source = ip + '/' + b.prefix
+  const [selection, select] = useState({ source: '', octet: 0 })
+  const octet = selection.source === source ? selection.octet : Math.min(3, Math.floor(b.prefix / 8))
+  const seq = useSequence(octet, 3, (n) => select({ source, octet: n }))
+  const byte = (v: number) => address(v).split('.')[octet]
+  const keep = Math.max(0, Math.min(8, b.prefix - octet * 8))
+  return (
+    <div className="lab-stage">
+      <div className="strip-head">
+        <div className="legend">
+          <span className="network">网络前缀 {b.prefix} 位</span>
+          <span>主机 {32 - b.prefix} 位</span>
+        </div>
+        <strong>逐段相与 · {octet + 1} / 4</strong>
+      </div>
+      <Bits
+        rows={[
+          ['IPv4 地址', ip],
+          ['子网掩码', b.mask],
+          ['相与结果', b.net],
+        ]}
+        prefix={b.prefix}
+        octet={octet}
+      />
+      <div className="octets" role="group" aria-label="选取八位组">
+        {places.map((shift, i) => (
+          <button key={shift} type="button" aria-pressed={octet === i} onClick={() => seq.jump(i)}>
+            第 {i + 1} 段
+          </button>
+        ))}
+        <i aria-hidden style={{ transform: 'translateX(' + octet * 100 + '%)' }} />
+      </div>
+      <div className="strip-head" aria-live="polite">
+        <b className="hit">
+          {byte(ip)} AND {byte(b.mask)} = {byte(b.net)}
+        </b>
+        <span className="remark">
+          第 {octet + 1} 段
+          {keep === 8
+            ? '全部保留'
+            : keep === 0
+              ? '全部清零'
+              : '保留前 ' + keep + ' 位，后 ' + (8 - keep) + ' 位清零'}
+          。
+        </span>
+      </div>
+      <Playback seq={seq} unit="逐段相与" />
     </div>
   )
 }
@@ -193,6 +324,90 @@ function Details({ b, ip }: { b: Network; ip: number }) {
   )
 }
 
+function Carry({
+  seq,
+  before,
+  b,
+  base,
+}: {
+  seq: ReturnType<typeof useSequence>
+  before: number | null
+  b: Network
+  base: Network
+}) {
+  const { position: index, last, speed } = seq
+  const len = b.prefix - base.prefix
+  const bits = binary(index).slice(-len)
+  const old = before === null ? bits : binary(before).slice(-len)
+  const change = before !== null && Math.abs(index - before) === 1
+  const direction = before !== null && index < before ? -1 : 1
+  const pivot = bits.split('').findIndex((v, i) => v !== old[i])
+  const flips = len - pivot - 1
+  const delay = Math.min(130, 640 / Math.max(1, flips)) / speed
+  return (
+    <div className="counter">
+      <div className="strip-head">
+        <b>
+          借位计数器 · {fmt(index + 1)} / {fmt(last + 1)}
+        </b>
+        <span className="hit">{cidr(b)}</span>
+      </div>
+      <div
+        className="carry"
+        role="img"
+        aria-label={'子网号 ' + bits + '，从左往右为高位到低位'}
+        style={{ gridTemplateColumns: 'repeat(' + Math.min(8, len) + ', minmax(0,1fr))' }}
+      >
+        {bits.split('').map((bit, i) => {
+          const power = len - i - 1
+          const touched = change && bit !== old[i]
+          const lag = touched ? delay * power : 0
+          return (
+            <div className={touched ? 'digit changed' : 'digit'} key={power}>
+              <small>
+                2<sup>{power}</sup>
+              </small>
+              <BitWheel bit={bit} delay={lag} />
+              {touched && <i className="pulse" key={index} style={{ animationDelay: lag + 'ms' }} />}
+            </div>
+          )
+        })}
+      </div>
+      <input
+        type="range"
+        aria-label="跳转子网"
+        min={0}
+        max={last}
+        value={index}
+        aria-valuetext={'第 ' + (index + 1) + ' 个子网，' + cidr(b)}
+        onChange={(e) => seq.jump(Number(e.target.value))}
+      />
+      <Playback seq={seq} unit="子网进位" />
+      <div className="remark" aria-live="polite">
+        {change && before !== null ? (
+          <>
+            <b className="hit">
+              {address(base.net + before * b.size)} {direction > 0 ? '+' : '−'} {fmt(b.size)} →{' '}
+              {address(b.net)}
+            </b>
+            。
+            {flips === 0
+              ? '仅子网号最低位翻转。'
+              : direction > 0
+                ? '末尾 ' + flips + ' 个 1 清零，向左进位，将相邻的 0 变成 1。'
+                : '末尾 ' + flips + ' 个 0 变成 1，向左借位，将相邻的 1 清零。'}
+          </>
+        ) : (
+          <>
+            子网号 {bits}₂。
+            {index === last ? '已到父网末端，播放将从首个子网开始。' : '从右向左加 1，观察子网号如何进位。'}
+          </>
+        )}
+      </div>
+    </div>
+  )
+}
+
 function Split({
   ip,
   parent,
@@ -211,7 +426,12 @@ function Split({
   const count = base.size / b.size
   const index = (b.net - base.net) / b.size
   const start = Math.floor(index / 4) * 4
-  const jump = (i: number) => onSelect(base.net + i * b.size + (ip - b.net))
+  const [before, setBefore] = useState<number | null>(null)
+  const seq = useSequence(index, count - 1, (i) => {
+    setBefore(index)
+    onSelect(base.net + i * b.size + (ip - b.net))
+  })
+  const jump = seq.jump
   if (parent === 32)
     return <div className="lab-note">/32 只有一个地址，已没有可借用的主机位。缩短父前缀后可以继续划分。</div>
   const sibling = block(b.net + (index % 2 === 0 ? b.size : -b.size), child)
@@ -223,6 +443,7 @@ function Split({
         <b>{fmt(count)}</b> 个 /{child} 子网。每个子网占 2^{32 - child} = <b>{fmt(b.size)}</b> 个连续地址。
       </div>
       <div className="lab-stage">
+        <Carry seq={seq} before={before} b={b} base={base} />
         <div className="legend">
           <span className="network">父前缀 {parent} 位</span>
           <span className="borrow">借用 {child - parent} 位</span>
@@ -237,12 +458,6 @@ function Split({
           prefix={parent}
           child={child}
         />
-        <div className="strip-head">
-          <b>
-            第 {fmt(index + 1)} / {fmt(count)} 个子网
-          </b>
-          <span>子网号 {binary(ip).slice(parent, child)}₂</span>
-        </div>
         <div className="tiles">
           {Array.from({ length: Math.min(4, count) }, (_, i) => {
             const n = start + i
@@ -263,7 +478,7 @@ function Split({
         </div>
         {count > 4 && (
           <div className="lab-bar pager">
-            <button type="button" disabled={!start} onClick={() => jump(0)}>
+            <button type="button" disabled={index === 0} onClick={() => jump(0)}>
               首个
             </button>
             <button type="button" disabled={!start} onClick={() => jump(start - 4)}>
@@ -272,7 +487,7 @@ function Split({
             <button type="button" disabled={start + 4 >= count} onClick={() => jump(start + 4)}>
               后四个
             </button>
-            <button type="button" disabled={start + 4 >= count} onClick={() => jump(count - 1)}>
+            <button type="button" disabled={index === count - 1} onClick={() => jump(count - 1)}>
               末个
             </button>
           </div>
@@ -516,6 +731,171 @@ function Routing({
   )
 }
 
+const scenarios = [
+  { label: '三组混排', needs: '6, 26, 12', ip: '192.168.10.149', parent: 26, child: 28 },
+  { label: '恰好装满', needs: '120, 30, 60, 30', ip: '10.0.0.1', parent: 24, child: 26 },
+  { label: '多一台主机', needs: '120, 31, 60, 30', ip: '10.0.0.1', parent: 24, child: 26 },
+]
+
+function parseNeeds(raw: string) {
+  const parts = raw.trim().split(/\s*[,，、]\s*|\s+/)
+  if (parts.length > 6 || parts.some((n) => !/^[1-9]\d{0,9}$/.test(n) || Number(n) > width - 2)) return null
+  return parts.map(Number)
+}
+
+// Descending powers of two make every previous allocation a multiple of the next block size.
+function allocate(base: Network, needs: number[]) {
+  let cursor = 0
+  return needs
+    .map((n, i) => ({
+      name: String.fromCharCode(65 + i),
+      need: n,
+      size: 2 ** Math.ceil(Math.log2(n + 2)),
+    }))
+    .sort((a, b) => b.need - a.need)
+    .map((row) => {
+      const prefix = 32 - Math.log2(row.size)
+      const offset = cursor
+      cursor += row.size
+      const network = cursor <= base.size ? block(base.net + offset, prefix) : null
+      return { ...row, prefix, offset, network }
+    })
+}
+
+function Plan({ base, needs }: { base: Network; needs: number[] }) {
+  const rows = allocate(base, needs)
+  const failed = rows.findIndex((r) => !r.network)
+  const limit = failed < 0 ? rows.length : failed + 1
+  const [step, setStep] = useState(limit)
+  const seq = useSequence(step, limit, setStep)
+  const active = rows[step - 1]
+  const used = rows.slice(0, step).reduce((sum, r) => sum + (r.network?.size ?? 0), 0)
+  const total = rows.reduce((sum, r) => sum + r.size, 0)
+  const fixed = rows[0].size * rows.length
+  const percentage = (n: number) => (100 * n) / base.size + '%'
+  return (
+    <>
+      <div className="lab-stage">
+        <div className="strip-head">
+          <b>
+            {cidr(base)} · {fmt(base.size)} 个地址
+          </b>
+          <span className="remark">
+            已分配 {failed < 0 ? step : Math.min(failed, step)} / {rows.length} 组
+          </span>
+        </div>
+        <div
+          className="spectrum"
+          role="img"
+          aria-label={'按地址占比显示，已分配 ' + used + '，空闲 ' + (base.size - used)}
+        >
+          {rows.map(
+            (row, i) =>
+              row.network && (
+                <div
+                  key={row.name}
+                  className={'chunk' + (i === step - 1 ? ' latest' : '')}
+                  style={{
+                    left: percentage(row.offset),
+                    width: percentage(row.size),
+                    transform: i < step ? 'scaleX(1)' : 'scaleX(0)',
+                  }}
+                >
+                  {row.size / base.size >= 0.1 ? row.name : ''}
+                </div>
+              ),
+          )}
+          <i className="cursor" style={{ left: percentage(used) }} />
+        </div>
+        <div className="strip-head remark">
+          <span>{address(base.net)}</span>
+          <b>空闲 {fmt(base.size - used)}</b>
+          <span>{address(base.end)}</span>
+        </div>
+        <Playback seq={seq} unit="VLSM 分配" />
+        <div aria-live="polite" className={active && !active.network ? 'error' : 'remark'}>
+          {!active ? (
+            '先按主机数从大到小排序。每组都为网络和广播预留两个地址，从父网起点开始分配。'
+          ) : (
+            <>
+              <b>{active.name} 组</b> 需 {fmt(active.need)} + 2 个地址，向上取整到 2 的幂，得到{' '}
+              {fmt(active.size)} 个地址（/{active.prefix}）。
+              {active.network ? (
+                <>
+                  从偏移 {fmt(active.offset)} 开始，掩码 {address(active.network.mask)}，还能增加{' '}
+                  {fmt(active.size - active.need - 2)} 台主机。
+                </>
+              ) : (
+                <>
+                  余量仅 {fmt(base.size - used)}，本组还差 {fmt(active.size - (base.size - used))}{' '}
+                  个地址，在这里停止。
+                </>
+              )}
+            </>
+          )}
+        </div>
+      </div>
+      <div className="lab-note">
+        全部按 /{rows[0].prefix} 等长分配需 {fmt(fixed)} 个地址，VLSM 需 <b>{fmt(total)}</b> 个。
+        {total > base.size ? (
+          <span className="error">
+            父网还差 {fmt(total - base.size)} 个地址。
+            {total > width
+              ? '一个 IPv4 地址空间也无法容纳。'
+              : '试将父前缀缩短至 /' + (32 - Math.ceil(Math.log2(total))) + '。'}
+          </span>
+        ) : (
+          <>
+            节省 {fmt(fixed - total)} 个地址，全部分配后剩余 {fmt(base.size - total)} 个。
+          </>
+        )}
+      </div>
+      <div className="plan-table" tabIndex={0} role="region" aria-label="VLSM 分配明细，可横向滚动">
+        <table>
+          <thead>
+            <tr>
+              <th>组别</th>
+              <th>需求 / 可用</th>
+              <th>网络前缀</th>
+              <th>可用主机范围</th>
+              <th>广播地址</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((row, i) => {
+              const n = i < step && row.network
+              const status = i >= limit ? '未分配' : i >= step ? '待分配' : '容量不足'
+              return (
+                <tr key={row.name} className={i === step - 1 ? 'current' : ''}>
+                  <th>
+                    <button
+                      type="button"
+                      onClick={() => seq.jump(i + 1)}
+                      disabled={i >= limit}
+                      aria-label={'演算到 ' + row.name + ' 组'}
+                    >
+                      {row.name} 组
+                    </button>
+                  </th>
+                  <td>
+                    {fmt(row.need)} / {fmt(row.size - 2)}
+                  </td>
+                  <td>{n ? cidr(n) : '/' + row.prefix + ' · ' + status}</td>
+                  <td>{n ? address(n.net + 1) + ' – ' + address(n.end - 1) : '—'}</td>
+                  <td>{n ? address(n.end) : '—'}</td>
+                </tr>
+              )
+            })}
+          </tbody>
+        </table>
+      </div>
+      <div className="remark">
+        点组别可回看对应步骤。按普通局域网计算，每组至少分配 /30，仅按位模式计数，特殊用途地址另计。
+      </div>
+    </>
+  )
+}
+
 export default function IPv4Lab() {
   const [stage, setStage] = useState(0)
   const [input, setInput] = useState(examples[0].ip)
@@ -526,6 +906,8 @@ export default function IPv4Lab() {
   )
   const [version, setVersion] = useState(0)
   const [custom, setCustom] = useState(false)
+  const [requests, setRequests] = useState(scenarios[0].needs)
+  const needs = parseNeeds(requests)
   const ip = parseIp(input)
   const b = ip === null ? null : block(ip, parent)
   const apply = (sample: (typeof examples)[number]) => {
@@ -563,7 +945,7 @@ export default function IPv4Lab() {
       .l14 .lab-note b,.l14 .hit { color:var(--brand) }
       .l14 .examples button,.l14 .pager button { font-size:13px; padding:6px 10px }
       .l14 .examples button:last-child { margin-left:auto }
-      .l14 .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:6px }
+      .l14 .steps { display:grid; grid-template-columns:repeat(4,1fr); gap:6px }
       .l14 .steps button { padding:8px 2px; font-size:14px; font-weight:600 }
       .l14 .fields { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(100%,225px),1fr)); gap:10px 18px; align-items:center }
       .l14 .ip,.l14 .prefix { display:flex; align-items:center; gap:8px; white-space:nowrap }
@@ -604,6 +986,51 @@ export default function IPv4Lab() {
       .l14 .meter span { display:block; height:100%; border-radius:4px }
       .l14 .add-route input { min-width:0; flex:1 1 165px }
       .l14 .footer { justify-content:space-between }
+      .l14 .wheel,.l14 .wheel i { display:block; font-style:normal; text-align:center }
+      .l14 .wheel { height:1lh; overflow:hidden }
+      .l14 .wheel i { transition:transform .29s cubic-bezier(.2,.74,.2,1) }
+      .l14 .byte { position:relative }
+      .l14 .byte span { transition:background-color .22s,color .22s }
+      .l14 .byte.inspected::after { content:""; position:absolute; inset:0; border:1px solid var(--accent); border-radius:4px; pointer-events:none }
+      .l14 .octets { position:relative; display:grid; grid-template-columns:repeat(4,1fr); padding-bottom:3px; border-radius:6px; background:var(--paper) }
+      .l14 .octets button { padding:5px 0; background:transparent; border:0; color:var(--muted); font-size:13px }
+      .l14 .octets button[aria-pressed=true] { color:var(--brand); font-weight:700 }
+      .l14 .octets i { position:absolute; width:25%; height:3px; bottom:0; background:var(--brand); border-radius:4px; transition:transform .42s cubic-bezier(.25,.75,.25,1) }
+      .l14 .controls { gap:6px }
+      .l14 .controls button,.l14 .controls select { font-size:13px; display:flex; align-items:center; justify-content:center; gap:3px; padding:6px 9px }
+      .l14 .counter { display:grid; gap:10px; border-bottom:1px solid var(--line); padding-bottom:10px }
+      .l14 .counter input[type=range] { width:100%; cursor:pointer; margin:0; background:none; border:none }
+      .l14 .carry { display:grid; gap:5px; width:100% }
+      .l14 .digit { display:grid; justify-items:center; border:1px solid var(--line); background:var(--paper); border-radius:6px; padding:3px 0 6px; position:relative; overflow:hidden }
+      .l14 .digit small { color:var(--muted); font-size:12px; line-height:1.4 }
+      .l14 .digit sup { font-size:10px }
+      .l14 .digit .wheel { font:700 21px/1.3 Consolas,monospace; color:var(--brand) }
+      .l14 .digit.changed { border-color:color-mix(in srgb,var(--accent) 45%,var(--line)); background:color-mix(in srgb,var(--accent) 8%,var(--paper)) }
+      .l14 .changed .wheel { color:var(--accent) }
+      .l14 .digit .pulse { position:absolute; bottom:1px; left:0; width:60%; height:4px; border-radius:3px; background:var(--accent); animation:l14-transfer .38s ease-out both }
+      @keyframes l14-transfer { 0% { transform:translateX(165%); opacity:0 } 20%,75% {opacity:1} 100% { transform:translateX(-105%); opacity:0 } }
+      .l14 .requests input { flex:1 1 150px }
+      .l14 .spectrum { position:relative; height:40px; border:1px solid var(--line); background:var(--paper); border-radius:6px; overflow:hidden }
+      .l14 .chunk { position:absolute; inset-block:0; transform-origin:left; transition:transform .46s cubic-bezier(.2,.75,.2,1),background .2s; background:var(--soft); color:var(--brand); border-right:1px solid var(--paper); font-weight:700; display:grid; place-items:center; overflow:hidden }
+      .l14 .chunk.latest { color:var(--paper); background:var(--brand) }
+      .l14 .cursor { position:absolute; top:0; bottom:0; width:4px; margin-left:-2px; background:var(--accent); transition:left .46s cubic-bezier(.2,.75,.2,1) }
+      .l14 .plan-table { max-width:100%; overflow-x:auto; border:1px solid var(--line); border-radius:8px }
+      .l14 .plan-table table { width:100%; border-collapse:collapse; font-size:13px; white-space:nowrap }
+      .l14 .plan-table tr.current { background:var(--soft) }
+      .l14 .plan-table td,.l14 .plan-table th { text-align:left; padding:7px 10px; border-bottom:1px solid var(--line) }
+      .l14 .plan-table th button { font-size:13px; padding:5px 9px }
+      @media (prefers-reduced-motion:reduce) {
+        .l14 *, .l14 .wheel i, .l14 .octets i, .l14 .digit .pulse { animation:none !important; transition:none !important }
+        .l14 .digit .pulse { width:100% }
+      }
+      @container (max-width:520px) {
+        .l14 .steps { grid-template-columns:1fr 1fr }
+        .l14 .controls { display:grid; grid-template-columns:repeat(6,1fr) }
+        .l14 .controls button { grid-column:span 2; font-size:12px; padding:7px 1px; gap:1px }
+        .l14 .controls button:nth-child(4),.l14 .controls select { grid-column:span 3 }
+        .l14 .controls small { grid-column:1/-1 }
+        .l14 .carry { gap:3px }
+      }
       @container (max-width:610px) {
         .l14 .bit-row { grid-template-columns:1fr; gap:4px }
         .l14 .facts { grid-template-columns:1fr 1fr }
@@ -630,7 +1057,14 @@ export default function IPv4Lab() {
     `}</style>
       <div className="lab-bar examples">
         {examples.map((sample) => (
-          <button type="button" key={sample.ip} onClick={() => apply(sample)}>
+          <button
+            type="button"
+            key={sample.ip}
+            onClick={() => {
+              apply(sample)
+              if (sample.label === '跨段进位') setStage(1)
+            }}
+          >
             {sample.label}
           </button>
         ))}
@@ -638,6 +1072,7 @@ export default function IPv4Lab() {
           type="button"
           onClick={() => {
             apply(examples[0])
+            setRequests(scenarios[0].needs)
             setStage(0)
           }}
         >
@@ -668,12 +1103,15 @@ export default function IPv4Lab() {
             spellCheck={false}
             value={input}
             aria-invalid={ip === null}
-            onChange={(e) => changeIp(e.target.value)}
+            onChange={(e) => {
+              if (stage === 1) setVersion((n) => n + 1)
+              changeIp(e.target.value)
+            }}
           />
         </label>
         {stage !== 2 && (
           <PrefixControl
-            label={stage === 1 ? '父前缀' : '前缀长度'}
+            label={stage === 1 || stage === 3 ? '父前缀' : '前缀长度'}
             value={parent}
             min={0}
             onChange={changeParent}
@@ -689,30 +1127,7 @@ export default function IPv4Lab() {
         </div>
       ) : stage === 0 ? (
         <>
-          <div className="lab-stage">
-            <div className="legend">
-              <span className="network">网络前缀 {parent} 位</span>
-              <span>主机 {32 - parent} 位</span>
-            </div>
-            <Bits
-              rows={[
-                ['IPv4 地址', ip],
-                ['子网掩码', b.mask],
-                ['相与结果', b.net],
-              ]}
-              prefix={parent}
-            />
-            <div className="remark">
-              逐位与运算保留前 {parent} 位，将后 {32 - parent} 位清零。
-              {parent > 0 && parent < 32 && (
-                <>
-                  第 {Math.floor(parent / 8) + 1} 段为 {address(ip).split('.')[Math.floor(parent / 8)]} AND{' '}
-                  {address(b.mask).split('.')[Math.floor(parent / 8)]} ={' '}
-                  {address(b.net).split('.')[Math.floor(parent / 8)]}。
-                </>
-              )}
-            </div>
-          </div>
+          <NetworkAnd key={version} b={b} ip={ip} />
           <div className="lab-note">
             CIDR 用斜线后的数字表示网络前缀长度。<b>{cidr(b)}</b> 从 {address(b.net)} 到 {address(b.end)}，共
             2^{32 - parent} = <b>{fmt(b.size)}</b> 个地址。
@@ -721,13 +1136,14 @@ export default function IPv4Lab() {
         </>
       ) : stage === 1 ? (
         <Split
+          key={[version, parent, child].join('-')}
           ip={ip}
           parent={parent}
           child={child}
           onSelect={setIp}
           onCombine={() => (child === parent + 1 ? setStage(0) : changeChild(child - 1))}
         />
-      ) : (
+      ) : stage === 2 ? (
         <Routing
           key={version}
           ip={ip}
@@ -742,22 +1158,58 @@ export default function IPv4Lab() {
             setTable(makeTable(ip, parent, child))
           }}
         />
+      ) : (
+        <>
+          <div className="lab-bar pager">
+            {scenarios.map((scenario) => (
+              <button
+                type="button"
+                key={scenario.label}
+                onClick={() => {
+                  apply(scenario)
+                  setRequests(scenario.needs)
+                }}
+              >
+                {scenario.label}
+              </button>
+            ))}
+          </div>
+          <label className="lab-bar requests">
+            各组主机数
+            <input
+              type="text"
+              autoComplete="off"
+              value={requests}
+              maxLength={80}
+              aria-invalid={!needs}
+              onChange={(e) => setRequests(e.target.value)}
+            />
+            <span className="remark">逗号分隔，依次为 A 至 F 组</span>
+          </label>
+          {needs ? (
+            <Plan key={cidr(b) + ':' + requests + ':' + version} base={b} needs={needs} />
+          ) : (
+            <div className="error" role="alert">
+              请填写 1 至 6 组正整数，不加前导零，每组最多 {fmt(width - 2)} 台。
+            </div>
+          )}
+        </>
       )}
       <div className="lab-bar footer">
         <button type="button" disabled={stage === 0} onClick={() => setStage(stage - 1)}>
-          上一步
+          上一项
         </button>
         <span>
           {stage + 1} / {stages.length}
         </span>
-        {stage < 2 ? (
+        {stage < stages.length - 1 ? (
           <button
             type="button"
             className="primary"
             disabled={ip === null}
             onClick={() => setStage(stage + 1)}
           >
-            下一步
+            下一项
           </button>
         ) : (
           <button type="button" onClick={() => setStage(0)}>
