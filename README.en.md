@@ -54,3 +54,5 @@ The browser tests require Playwright and a supported browser. Use `BROWSER_PATH`
 Study408’s original application source, interactive lab implementations and build scripts are licensed under the [MIT License](LICENSE).
 
 Lesson content, question banks, explanations, vocabulary lists and teaching materials are outside this software grant. See the [third-party notices](public/notices.txt). Users retain their rights in imported materials and study records.
+
+KaTeX font files have their own [copyright, reserved names and SIL OFL 1.1 terms](scripts/katex-font-notices.txt). The build includes them in the [hosted notices](https://xuyuanbao666.github.io/Study408/notices.txt) and in the offline HTML. Check the embedded font records again when updating KaTeX.

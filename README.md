@@ -89,3 +89,5 @@ npm run preview
 研途 408 的原创应用源码、交互实验实现和构建脚本采用 [MIT 许可证](LICENSE)。
 
 课程正文、题库、解析、词表与配套教学素材不在此次软件授权范围内。第三方组件详见 [许可声明](public/notices.txt)。用户导入的资料和学习记录归相应权利人。
+
+公式字体与 KaTeX 程序采用不同许可。 [字体版权与 SIL OFL 1.1](scripts/katex-font-notices.txt) 记录了 12 组保留字体名，构建时会合并到 [在线声明](https://xuyuanbao666.github.io/Study408/notices.txt) 和单文件版。更新 KaTeX 时请一并核对字体元数据。
