@@ -1,10 +1,26 @@
-# 研途 408
+<h1 align="center">研途 408 · 考研自习室</h1>
 
-面向计算机考研的四科自习室。直接打开 [在线网站](https://xuyuanbao666.github.io/Study408/) 即可选课、刷题、做实验或定计划，无需注册。
+<p align="center">选一节课，做一组题，再动手跑一次实验。数学、英语、政治与计算机 408 共用一份本机复习记录。</p>
 
-[学科课程](https://xuyuanbao666.github.io/Study408/#/courses) · [刷题中心](https://xuyuanbao666.github.io/Study408/#/quiz) · [交互实验室](https://xuyuanbao666.github.io/Study408/#/labs) · [复习本](https://xuyuanbao666.github.io/Study408/#/review) · [学习计划](https://xuyuanbao666.github.io/Study408/#/plan)
+<p align="center">
+  <a href="https://xuyuanbao666.github.io/Study408/">进入自习室</a> &nbsp;·&nbsp; <a href="https://xuyuanbao666.github.io/Study408/#/labs">60 个实验</a> &nbsp;·&nbsp; <a href="https://xuyuanbao666.github.io/Study408/Study408.html">单文件版</a> &nbsp;·&nbsp; <a href="https://github.com/xuyuanbao666/Study408/actions/workflows/pages.yml">发布记录</a> &nbsp;·&nbsp; <a href="README.en.md">English</a>
+</p>
 
-## 从哪里开始
+<p align="center">
+  <a href="https://xuyuanbao666.github.io/Study408/#/courses"><img src="docs/readme/course-map.svg" width="100%" alt="四科共 248 个单元、2,751 道原创练习。数学 808 道，英语 606 道，政治 510 道，计算机 408 共 827 道。"></a>
+</p>
+
+## 按今天的目标开始
+
+| 想做的事 | 直接打开 | 第一步 |
+| --- | --- | --- |
+| 复习一个知识点 | [学科课程](https://xuyuanbao666.github.io/Study408/#/courses) | 在偏好里选择卷种，再按章节进入 |
+| 检验掌握情况 | [刷题中心](https://xuyuanbao666.github.io/Study408/#/quiz) | 先做一小组，答错或猜对的题留到复习本 |
+| 看算法怎么运行 | [二叉树遍历](https://xuyuanbao666.github.io/Study408/#/lab/l03) | 换前序、中序、后序，比较同一结点的访问次序 |
+| 复习薄弱项 | [复习本](https://xuyuanbao666.github.io/Study408/#/review) | 独立回忆后再展开答案 |
+| 安排本周 | [学习计划](https://xuyuanbao666.github.io/Study408/#/plan) | 设置考试日期与每天可以学习的时长 |
+
+### 卷种、答题与搜索
 
 - 在“偏好与数据”里选择数学一、二、三和英语一、二。卷种分别切换，保留历史记录。还没确定时可先浏览全部。
 - 在“调整计划”中设置考试日期和每周各天的学习时间。首页可继续上次学习，也可在任务列表手动标记完成。
@@ -12,7 +28,7 @@
 - 复习本保留错题、看提示或猜对的题、笔记和收藏。卡片按独立回忆结果调整复习间隔。
 - 按 `/` 搜索课程、题目、单词、实验和笔记。词汇发音使用设备的浏览器语音服务，可用语音因设备而异。
 
-## V1.1 课程范围
+## 四科课程范围
 
 | 科目 | 单元 | 原创练习 | 知识卡 | 专项内容 |
 | --- | ---: | ---: | ---: | --- |
@@ -36,17 +52,24 @@
 
 电脑也可在“偏好与数据 → 离线学习”中下载[单文件版](https://xuyuanbao666.github.io/Study408/Study408.html)。保存 HTML 文件后用现代浏览器直接打开，无需启动本地服务器。该文件包含四科课程、词卡、题库、实验和必要的界面资源。在线站和本地文件各自保存进度，移动文件前请导出备份。
 
-V1 使用浏览器本机存储，没有账号和跨设备自动同步。首次联网下载完成后，在“偏好与数据”里确认离线资源已就绪。支持安装到主屏幕的浏览器可从菜单安装。外部资料和部分语音服务仍需要网络。
+学习记录使用浏览器本机存储，没有账号和跨设备自动同步。首次联网下载完成后，在“偏好与数据”里确认离线资源已就绪。支持安装到主屏幕的浏览器可从菜单安装。外部资料和部分语音服务仍需要网络。
 
 换设备、清理浏览器数据前，先导出 JSON 备份。导入会替换目标浏览器的当前记录。也可以单独导出 Markdown 版笔记与错题。不同域名、浏览器和无痕窗口的记录彼此独立。
 
 ## 本地开发
+
+[课程内容](content/) · [交互实验源码](src/labs/) · [验证脚本](scripts/) · [发布工作流](.github/workflows/pages.yml)
 
 使用 Node.js 24 和 npm。依赖版本锁定在 `package-lock.json`。
 
 ```sh
 npm ci
 npm run dev
+```
+
+开发结束后先停止开发服务器，再构建并预览发布目录。
+
+```sh
 npm run build
 npm run preview
 ```

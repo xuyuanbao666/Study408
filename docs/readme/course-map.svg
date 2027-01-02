@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 252" width="1080" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Study408 · Practice by subject</title>
+    <desc id="desc">The collection has 808 mathematics, 606 English, 510 politics and 827 computer science questions. Lab quizzes are separate.</desc>
+  <defs>
+    <linearGradient id="base" x2="100%" y2="0">
+    <stop stop-color="#f9f6ee"/>
+    <stop offset="1" stop-color="#eff4ef"/>
+    </linearGradient>
+    <clipPath id="frame">
+    <rect width="1080" height="252" rx="18"/>
+    </clipPath>
+
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1080" height="252" fill="url(#base)"/>
+    <text x="47" y="49" fill="#4d6966" font-family="Arial,Helvetica,sans-serif" font-size="17" font-weight="700" text-anchor="start" letter-spacing="3">STUDY 408    /    COURSE MAP</text>
+    <text x="44" y="112" fill="#1a4e4c" font-family="Arial,Helvetica,sans-serif" font-size="55" font-weight="600" text-anchor="start" letter-spacing="0">2,751</text>
+    <text x="48" y="147" fill="#365651" font-family="Arial,Helvetica,sans-serif" font-size="23" font-weight="500" text-anchor="start" letter-spacing="0">practice questions</text>
+    <text x="47" y="203" fill="#435e5a" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">248 units  /  60 labs</text>
+    <text x="365" y="58" fill="#354d53" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">Math</text>
+    <rect x="496" y="40" width="443" height="20" rx="8" fill="#dce5df" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="496" y="40" width="433" height="20" rx="8" fill="#477c7a" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="1021" y="58" fill="#203a40" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="end" letter-spacing="0">808</text>
+    <text x="365" y="107" fill="#354d53" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">English</text>
+    <rect x="496" y="89" width="443" height="20" rx="8" fill="#dce5df" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="496" y="89" width="325" height="20" rx="8" fill="#a3583a" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="1021" y="107" fill="#203a40" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="end" letter-spacing="0">606</text>
+    <text x="365" y="156" fill="#354d53" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">Politics</text>
+    <rect x="496" y="138" width="443" height="20" rx="8" fill="#dce5df" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="496" y="138" width="273" height="20" rx="8" fill="#7d638d" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="1021" y="156" fill="#203a40" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="end" letter-spacing="0">510</text>
+    <text x="365" y="205" fill="#354d53" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="600" text-anchor="start" letter-spacing="0">CS 408</text>
+    <rect x="496" y="187" width="443" height="20" rx="8" fill="#dce5df" stroke="none" stroke-width="1" opacity="1"/>
+    <rect x="496" y="187" width="443" height="20" rx="8" fill="#355b88" stroke="none" stroke-width="1" opacity="1"/>
+    <text x="1021" y="205" fill="#203a40" font-family="Consolas,DejaVu Sans Mono,monospace" font-size="23" font-weight="700" text-anchor="end" letter-spacing="0">827</text>
+  </g>
+</svg>
