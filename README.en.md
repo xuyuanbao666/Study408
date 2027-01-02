@@ -48,3 +48,9 @@ npm run test:portable
 The browser tests require Playwright and a supported browser. Use `BROWSER_PATH` to point to Chrome or Edge when needed. The build produces `dist/` and `dist/Study408.html`.
 
 [Course material](content/) · [Lab source](src/labs/) · [Checks](scripts/) · [Third-party notices](public/notices.txt)
+
+## License
+
+Study408’s original application source, interactive lab implementations and build scripts are licensed under the [MIT License](LICENSE).
+
+Lesson content, question banks, explanations, vocabulary lists and teaching materials are outside this software grant. See the [third-party notices](public/notices.txt). Users retain their rights in imported materials and study records.
